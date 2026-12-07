@@ -1,6 +1,6 @@
 # Evolutionary Arms Races Across Unalignable Mammalian Host–Virus Interfaces
 
-Sergei L. Kosakovsky Pond, Darren P. Martin, Steven Weaver, and Anton Nekrutenko
+Sergei L. Kosakovsky Pond, Steven Weaver, Anton Nekrutenko, and Darren P. Martin
 
 Companion study demonstrating unified statistical homology alignment, reticulate Ohmic Wheatstone gene-conversion routing, pseudogene admission, and regularized biophysical selection (`WALRUS` and `S-PRIME` in [HyPhy 3](https://github.com/veg/hyphy-3)) across **25 pre-registered Tier-1 mammalian loci** with experimental PDB co-structures and **7,045 canonical Tier-2 TOGA2 mammalian orthogroups**.
 

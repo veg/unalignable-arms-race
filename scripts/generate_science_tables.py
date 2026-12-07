@@ -63,14 +63,14 @@ def main():
     t1_lines = [
         r"\begin{table}[htbp]",
         r"\centering",
-        r"\caption{Multi-scale selection, structural localization, and indel plasticity across mammalian study cohorts. Values report group means or pooled counts from executed Tier-1 and Tier-2 analyses; two-sided statistical comparisons test antiviral or receptor interfaces against hijacked cellular host hubs.}",
+        r"\caption{Multi-scale selection, structural localization, and indel plasticity across mammalian study cohorts. Values report group means or pooled counts from executed Tier-1 and Tier-2 analyses; two-sided statistical comparisons test antiviral or receptor interfaces against hijacked cellular hubs.}",
         r"\label{tab:arms_summary}",
         r"\footnotesize",
         r"\setlength{\tabcolsep}{4.5pt}",
         r"\begin{adjustbox}{max width=\textwidth}",
         r"\begin{tabular}{@{}l r r r r r r@{}}",
         r"\toprule",
-        r"Cohort or structural stratum & Loci ($n$) & Taxa (med.) & Gap (\%) & Selected (\%) & BUSTED-E $p \le 0.10$ (\%) & Strict S-PRIME / POA art. \\",
+        r"Cohort or structural stratum & Loci ($n$) & Taxa (med.) & Gap (\%) & Selected (\%) & BUSTED-E $p \le 0.10$ (\%) & Strict S-PRIME / Align.\ art. \\",
         r"\midrule",
     ]
     arm_meta = [
@@ -97,16 +97,16 @@ def main():
     ph = agg["hijacked_hub_pdb_pooled"]
     t1_lines.extend([
         r"\midrule",
-        f"Tier 1 PDB conflict contacts ($\\le 4.5$\\,\\AA) & 13 (299 res.) & 22--72 & {pc['per_gene_contact_gap_pct_mean']:.2f} & {pc['contact_4p5A_innov_pct']:.1f} & --- & {pc['contact_4p5A_prime_strict_pct']:.2f}\\% strict (OR $4.11\\times$) \\\\",
-        f"Tier 1 PDB conflict core ($>8.0$\\,\\AA) & 13 (3,643 res.) & 22--72 & {pc['per_gene_scaffold_gap_pct_mean']:.2f} & {pc['scaffold_gt8A_innov_pct']:.1f} & --- & {pc['scaffold_gt8A_prime_strict_pct']:.2f}\\% strict \\\\",
-        f"Tier 1 PDB hub contacts ($\\le 4.5$\\,\\AA) & 5 (102 res.) & 72 & {ph['per_gene_contact_gap_pct_mean']:.2f} & {ph['contact_4p5A_innov_pct']:.1f} & --- & 0.00\\% strict (OR $14.32\\times$ vs.\\ hubs) \\\\",
+        f"Tier 1 PDB defense/receptor contacts ($\\le 4.5$\\,\\AA) & 13 (299 res.) & 22--72 & {pc['per_gene_contact_gap_pct_mean']:.2f} & {pc['contact_4p5A_innov_pct']:.1f} & --- & {pc['contact_4p5A_prime_strict_pct']:.2f}\\% strict (OR $4.11\\times$) \\\\",
+        f"Tier 1 PDB defense/receptor core ($>8.0$\\,\\AA) & 13 (3,643 res.) & 22--72 & {pc['per_gene_scaffold_gap_pct_mean']:.2f} & {pc['scaffold_gt8A_innov_pct']:.1f} & --- & {pc['scaffold_gt8A_prime_strict_pct']:.2f}\\% strict \\\\",
+        f"Tier 1 PDB hijacked hub contacts ($\\le 4.5$\\,\\AA) & 5 (102 res.) & 72 & {ph['per_gene_contact_gap_pct_mean']:.2f} & {ph['contact_4p5A_innov_pct']:.1f} & --- & 0.00\\% strict (OR $14.32\\times$ vs.\\ hubs) \\\\",
         r"\midrule",
     ])
     g2 = t2["groups"]
     for lbl, gk in [
-        ("Tier 2: Antiviral effectors (KW-0051)", "Antiviral_Sensors_Effectors"),
+        ("Tier 2: Antiviral effectors and sensors", "Antiviral_Sensors_Effectors"),
         ("Tier 2: Proteome background", "Proteome_Background"),
-        ("Tier 2: Hijacked hubs (KW-0945 excl. KW-0051)", "Hijacked_Host_Hubs"),
+        ("Tier 2: Hijacked cellular hubs", "Hijacked_Host_Hubs"),
     ]:
         obj = g2[gk]
         t1_lines.append(
@@ -138,10 +138,10 @@ def main():
         r"\midrule",
     ])
     arm_headers = [
-        ("Antiviral_Effector_Sensor", r"\multicolumn{10}{@{}l}{\textit{Antiviral effectors and innate sensors ($n = 14$)}} \\"),
+        ("Antiviral_Effector_Sensor", r"\multicolumn{10}{@{}l}{\textit{Antiviral effectors and sensors ($n = 14$)}} \\"),
         ("Viral_Entry_Receptor", r"\multicolumn{10}{@{}l}{\textit{Viral entry receptors ($n = 5$)}} \\"),
         ("Tandem_Repeat_Control", r"\multicolumn{10}{@{}l}{\textit{Tandem-repeat meiotic benchmark ($n = 1$)}} \\"),
-        ("Hijacked_Cellular_Hub", r"\multicolumn{10}{@{}l}{\textit{Hijacked cellular host hubs ($n = 5$)}} \\"),
+        ("Hijacked_Cellular_Hub", r"\multicolumn{10}{@{}l}{\textit{Hijacked cellular hubs ($n = 5$)}} \\"),
     ]
     for ak, hdr in arm_headers:
         supp.append(hdr)
@@ -175,10 +175,10 @@ def main():
         r"\midrule",
     ])
     for ak, hdr_text in [
-        ("Antiviral_Effector_Sensor", r"\multicolumn{7}{@{}l}{\textit{Conflict complexes: antiviral effectors and sensors ($n = 8$)}} \\"),
-        ("Viral_Entry_Receptor", r"\multicolumn{7}{@{}l}{\textit{Conflict complexes: viral entry receptors ($n = 5$)}} \\"),
+        ("Antiviral_Effector_Sensor", r"\multicolumn{7}{@{}l}{\textit{Antiviral effectors and sensors ($n = 8$)}} \\"),
+        ("Viral_Entry_Receptor", r"\multicolumn{7}{@{}l}{\textit{Viral entry receptors ($n = 5$)}} \\"),
         ("Tandem_Repeat_Control", r"\multicolumn{7}{@{}l}{\textit{Tandem-repeat DNA complex ($n = 1$)}} \\"),
-        ("Hijacked_Cellular_Hub", r"\multicolumn{7}{@{}l}{\textit{Hijacked cellular hub controls ($n = 5$)}} \\"),
+        ("Hijacked_Cellular_Hub", r"\multicolumn{7}{@{}l}{\textit{Hijacked cellular hubs ($n = 5$)}} \\"),
     ]:
         sub = [r for r in by_arm[ak] if r["pdb_atomic_audit"] is not None]
         supp.append(hdr_text)
@@ -196,8 +196,8 @@ def main():
             )
         supp.append(r"\midrule")
     supp.extend([
-        f"Pooled conflict ($n=13$) & Within-complex ($\\le 4.5$\\,\\AA\\ vs.\\ core) & {pc['contact_4p5A_innov']}/{pc['contact_4p5A_total']} ({pc['contact_4p5A_innov_pct']:.1f}\\%) & {pc['scaffold_gt8A_innov']}/{pc['scaffold_gt8A_total']} ({pc['scaffold_gt8A_innov_pct']:.1f}\\%) & {pc['pooled_fisher_or_innov']:.2f}$\\times$ & {fmt_p(pc['pooled_fisher_p_innov'])} & {pc['per_gene_contact_gap_pct_mean']:.1f}\\% / {pc['per_gene_unmodeled_gap_pct_mean']:.1f}\\% \\\\",
-        f"Pooled hubs ($n=5$) & Controls ($\\le 4.5$\\,\\AA\\ vs.\\ core) & {ph['contact_4p5A_innov']}/{ph['contact_4p5A_total']} ({ph['contact_4p5A_innov_pct']:.1f}\\%) & {ph['scaffold_gt8A_innov']}/{ph['scaffold_gt8A_total']} ({ph['scaffold_gt8A_innov_pct']:.1f}\\%) & {ph['pooled_fisher_or_innov']:.2f}$\\times$ & {fmt_p(ph['pooled_fisher_p_innov'])} & {ph['per_gene_contact_gap_pct_mean']:.1f}\\% / {ph['per_gene_unmodeled_gap_pct_mean']:.1f}\\% \\\\",
+        f"Pooled defense/receptor ($n=13$) & Within-complex ($\\le 4.5$\\,\\AA\\ vs.\\ core) & {pc['contact_4p5A_innov']}/{pc['contact_4p5A_total']} ({pc['contact_4p5A_innov_pct']:.1f}\\%) & {pc['scaffold_gt8A_innov']}/{pc['scaffold_gt8A_total']} ({pc['scaffold_gt8A_innov_pct']:.1f}\\%) & {pc['pooled_fisher_or_innov']:.2f}$\\times$ & {fmt_p(pc['pooled_fisher_p_innov'])} & {pc['per_gene_contact_gap_pct_mean']:.1f}\\% / {pc['per_gene_unmodeled_gap_pct_mean']:.1f}\\% \\\\",
+        f"Pooled hijacked hubs ($n=5$) & Controls ($\\le 4.5$\\,\\AA\\ vs.\\ core) & {ph['contact_4p5A_innov']}/{ph['contact_4p5A_total']} ({ph['contact_4p5A_innov_pct']:.1f}\\%) & {ph['scaffold_gt8A_innov']}/{ph['scaffold_gt8A_total']} ({ph['scaffold_gt8A_innov_pct']:.1f}\\%) & {ph['pooled_fisher_or_innov']:.2f}$\\times$ & {fmt_p(ph['pooled_fisher_p_innov'])} & {ph['per_gene_contact_gap_pct_mean']:.1f}\\% / {ph['per_gene_unmodeled_gap_pct_mean']:.1f}\\% \\\\",
         r"\bottomrule",
         r"\end{tabular}",
         r"\end{adjustbox}",
@@ -218,7 +218,7 @@ def main():
     supp.extend([
         r"\begin{table}[htbp]",
         r"\centering",
-        r"\caption{All 10 statistically routed Ohmic Wheatstone gene-conversion tracts detected across the 25 Tier-1 loci before site selection evaluation.}",
+        r"\caption{All 10 statistically routed gene-conversion tracts detected via Ohmic conductance scanning across the 25 Tier-1 loci before site selection evaluation.}",
         r"\label{tab:s3_wheatstone}",
         r"\footnotesize",
         r"\setlength{\tabcolsep}{4.5pt}",

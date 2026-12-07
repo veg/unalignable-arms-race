@@ -9,7 +9,7 @@
 \toprule
 Gene & Taxa & Ref/MSA & Ins. & Gap\% & Sel.\% & BUSTED-E $p$ & Art. & pI (M/S) & LoF (Ps) / Coev \\
 \midrule
-\multicolumn{10}{@{}l}{\textit{Antiviral effectors and innate sensors ($n = 14$)}} \\
+\multicolumn{10}{@{}l}{\textit{Antiviral effectors and sensors ($n = 14$)}} \\
 \quad \texttt{TRIM5} & 67 & 493/595 & 92 & 16.4 & 21.9 & $1.000$ & 6 & 16/0 & 1 (+1) / 25 \\
 \quad \texttt{MX1} & 80 & 662/955 & 121 & 31.1 & 15.1 & $1.3\times 10^{-12}$ & 7 & 18/0 & 10 (+4) / 25 \\
 \quad \texttt{APOBEC3G} & 22 & 384/411 & 20 & 7.0 & 33.6 & $9.4\times 10^{-49}$ & 0 & 4/0 & 1 / 15 \\
@@ -35,7 +35,7 @@ Gene & Taxa & Ref/MSA & Ins. & Gap\% & Sel.\% & BUSTED-E $p$ & Art. & pI (M/S) &
 \multicolumn{10}{@{}l}{\textit{Tandem-repeat meiotic benchmark ($n = 1$)}} \\
 \quad \texttt{PRDM9} & 50 & 894/1334 & 319 & 37.1 & 13.1 & $4.2\times 10^{-35}$ & 48 & 40/3 & 6 (+2) / 25 \\
 \midrule
-\multicolumn{10}{@{}l}{\textit{Hijacked cellular host hubs ($n = 5$)}} \\
+\multicolumn{10}{@{}l}{\textit{Hijacked cellular hubs ($n = 5$)}} \\
 \quad \texttt{PPIA} & 72 & 165/224 & 24 & 26.6 & 6.7 & $0.115$ & 6 & 0/0 & 6 / 0 \\
 \quad \texttt{ELOB} & 72 & 118/199 & 67 & 37.5 & 3.0 & $1.000$ & 14 & 0/0 & 3 / 25 \\
 \quad \texttt{ANP32A} & 72 & 249/268 & 15 & 7.3 & 12.3 & $1.000$ & 2 & 0/0 & 6 / 2 \\
@@ -57,7 +57,7 @@ Gene & Taxa & Ref/MSA & Ins. & Gap\% & Sel.\% & BUSTED-E $p$ & Art. & pI (M/S) &
 \toprule
 Gene & Partner complex (PDB) & Contact ($\le 4.5$\,\AA) & Core ($>8.0$\,\AA) & OR & Fisher $p$ & Gap$_{\le 4.5}$ / Gap$_{\text{unmod}}$ \\
 \midrule
-\multicolumn{7}{@{}l}{\textit{Conflict complexes: antiviral effectors and sensors ($n = 8$)}} \\
+\multicolumn{7}{@{}l}{\textit{Antiviral effectors and sensors ($n = 8$)}} \\
 \quad \texttt{APOBEC3G} & HIV-1 Vif (8CX0) & 6/13 (46.1\%) & 117/340 (34.4\%) & 1.63$\times$ & $0.277$ & 0.0\% / 30.1\% \\
 \quad \texttt{APOBEC3H} & HIV-1 Vif (8FVI) & 7/13 (53.9\%) & 32/144 (22.2\%) & 4.08$\times$ & $0.019$ & 1.0\% / 69.6\% \\
 \quad \texttt{ISG15} & FluB NS1B / PLpro (3SDL, 5TL6) & 11/42 (26.2\%) & 23/68 (33.8\%) & 0.69$\times$ & $0.854$ & 3.5\% / 29.6\% \\
@@ -67,7 +67,7 @@ Gene & Partner complex (PDB) & Contact ($\le 4.5$\,\AA) & Core ($>8.0$\,\AA) & O
 \quad \texttt{TRIM25} & FluA NS1 (5NT1) & 11/20 (55.0\%) & 56/125 (44.8\%) & 1.51$\times$ & $0.271$ & 0.0\% / 3.2\% \\
 \quad \texttt{OAS1} & dsRNA (4IG8) & 14/37 (37.8\%) & 89/253 (35.2\%) & 1.12$\times$ & $0.442$ & 3.8\% / 62.8\% \\
 \midrule
-\multicolumn{7}{@{}l}{\textit{Conflict complexes: viral entry receptors ($n = 5$)}} \\
+\multicolumn{7}{@{}l}{\textit{Viral entry receptors ($n = 5$)}} \\
 \quad \texttt{ACE2} & SARS-CoV-2 RBD (6M0J) & 10/21 (47.6\%) & 159/545 (29.2\%) & 2.21$\times$ & $0.062$ & 1.4\% / 0.2\% \\
 \quad \texttt{DPP4} & MERS-CoV RBD (4L72) & 13/23 (56.5\%) & 185/674 (27.4\%) & 3.44$\times$ & $0.0038$ & 0.5\% / 1.6\% \\
 \quad \texttt{CD4} & HIV-1 gp120 (1GC1) & 11/24 (45.8\%) & 54/138 (39.1\%) & 1.32$\times$ & $0.344$ & 7.9\% / 3.6\% \\
@@ -77,15 +77,15 @@ Gene & Partner complex (PDB) & Contact ($\le 4.5$\,\AA) & Core ($>8.0$\,\AA) & O
 \multicolumn{7}{@{}l}{\textit{Tandem-repeat DNA complex ($n = 1$)}} \\
 \quad \texttt{PRDM9} & Hotspot DNA (5EGB) & 20/50 (40.0\%) & 2/24 (8.3\%) & 7.33$\times$ & $0.0040$ & 17.1\% / 11.4\% \\
 \midrule
-\multicolumn{7}{@{}l}{\textit{Hijacked cellular hub controls ($n = 5$)}} \\
+\multicolumn{7}{@{}l}{\textit{Hijacked cellular hubs ($n = 5$)}} \\
 \quad \texttt{PPIA} & HIV-1 CA (1AK4) & 1/20 (5.0\%) & 14/119 (11.8\%) & 0.40$\times$ & $0.915$ & 0.2\% / --- \\
 \quad \texttt{ELOB} & HIV-1 Vif (2MA9, 4N9F) & 1/5 (20.0\%) & 4/107 (3.7\%) & 6.44$\times$ & $0.208$ & 1.7\% / --- \\
 \quad \texttt{ANP32A} & FluA Pol (8RN0) & 3/36 (8.3\%) & 8/81 (9.9\%) & 0.83$\times$ & $0.719$ & 0.2\% / 5.8\% \\
 \quad \texttt{RAE1} & SARS-CoV-2 Orf6 (7VPG) & 0/23 (0.0\%) & 1/273 (0.4\%) & 0.00$\times$ & $1.000$ & 0.0\% / 0.2\% \\
 \quad \texttt{YWHAZ} & SARS-CoV-2 N (7ZIT) & 0/18 (0.0\%) & 0/179 (0.0\%) & --- & $1.000$ & 0.8\% / 1.4\% \\
 \midrule
-Pooled conflict ($n=13$) & Within-complex ($\le 4.5$\,\AA\ vs.\ core) & 127/299 (42.5\%) & 1063/3643 (29.2\%) & 1.79$\times$ & $1.9\times 10^{-6}$ & 2.5\% / 16.5\% \\
-Pooled hubs ($n=5$) & Controls ($\le 4.5$\,\AA\ vs.\ core) & 5/102 (4.9\%) & 27/759 (3.6\%) & 1.40$\times$ & $0.326$ & 0.6\% / 2.5\% \\
+Pooled defense/receptor ($n=13$) & Within-complex ($\le 4.5$\,\AA\ vs.\ core) & 127/299 (42.5\%) & 1063/3643 (29.2\%) & 1.79$\times$ & $1.9\times 10^{-6}$ & 2.5\% / 16.5\% \\
+Pooled hijacked hubs ($n=5$) & Controls ($\le 4.5$\,\AA\ vs.\ core) & 5/102 (4.9\%) & 27/759 (3.6\%) & 1.40$\times$ & $0.326$ & 0.6\% / 2.5\% \\
 \bottomrule
 \end{tabular}
 \end{adjustbox}
@@ -93,7 +93,7 @@ Pooled hubs ($n=5$) & Controls ($\le 4.5$\,\AA\ vs.\ core) & 5/102 (4.9\%) & 27/
 
 \begin{table}[htbp]
 \centering
-\caption{All 10 statistically routed Ohmic Wheatstone gene-conversion tracts detected across the 25 Tier-1 loci before site selection evaluation.}
+\caption{All 10 statistically routed gene-conversion tracts detected via Ohmic conductance scanning across the 25 Tier-1 loci before site selection evaluation.}
 \label{tab:s3_wheatstone}
 \footnotesize
 \setlength{\tabcolsep}{4.5pt}
