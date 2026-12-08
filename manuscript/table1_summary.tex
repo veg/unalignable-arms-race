@@ -1,26 +1,25 @@
 \begin{table}[htbp]
 \centering
-\caption{Multi-scale selection, structural localization, and indel plasticity across mammalian study cohorts. Values report group means or pooled counts from executed Tier-1 and Tier-2 analyses; two-sided statistical comparisons test antiviral or receptor interfaces against hijacked cellular hubs.}
+\caption{Adaptive site selection, structural contact enrichment, and insertion--deletion gap density across 80 mammalian host--virus interface genes and 74 solved three-dimensional (3D) human--viral complexes. Gene-cohort rows report false-discovery-controlled site selection ($q \le 0.10$; Materials and methods), 80-gene Benjamini--Hochberg-adjusted gene-wide episodic selection ($q \le 0.05$), and strict two-stage amino-acid property-shifting sites ($\lambda = 0.5$). Structural rows partition 23,943 resolved human residues by minimum heavy-atom distance to the viral partner ($d_{\min}$) and unbound relative solvent accessibility ($\mathrm{RSA}$); all $p$-values are two-sided.}
 \label{tab:arms_summary}
 \footnotesize
-\setlength{\tabcolsep}{4.5pt}
+\setlength{\tabcolsep}{3.6pt}
 \begin{adjustbox}{max width=\textwidth}
-\begin{tabular}{@{}l r r r r r r@{}}
+\begin{tabular}{@{}l r r r r r l@{}}
 \toprule
-Cohort or structural stratum & Loci ($n$) & Taxa (med.) & Gap (\%) & Selected (\%) & BUSTED-E $p \le 0.10$ (\%) & Strict S-PRIME / Align.\ art. \\
+Host--virus cohort or 3D structural zone & Loci ($n$) & Species (med.) & Gap (\%) & Selected sites (\%) & Gene-wide (\%) & Property shifts / Key contrast \\
 \midrule
-Tier 1: Antiviral effectors and sensors & 14 & 72 & 28.4 & 22.0 & 92.9 & 31 strict pI / 198 pruned \\
-Tier 1: Viral entry receptors & 5 & 72 & 9.9 & 27.4 & 100.0 & 7 strict pI / 11 pruned \\
-Tier 1: Tandem-repeat array (PRDM9) & 1 & 50 & 37.1 & 13.1 & 100.0 & 3 strict pI / 48 pruned \\
-Tier 1: Hijacked cellular hubs (controls) & 5 & 72 & 18.4 & 4.5 & 0.0 & 0 strict pI / 22 pruned \\
+80-gene panel: Antiviral effectors and sensors & 24 & 72 & 23.10 & 1.28 & 83.3 & 104 shift sites (40 charge) / 5 verified pseudogenes \\
+80-gene panel: Viral entry receptors & 24 & 72 & 16.75 & 1.63 & 70.8 & 154 shift sites (35 charge) / 154 artifacts pruned \\
+80-gene panel: Hijacked cellular hubs & 32 & 72 & 10.35 & 0.30 & 18.8 & 4 shift sites (0 charge) / 0 verified pseudogenes \\
 \midrule
-Tier 1 PDB defense/receptor contacts ($\le 4.5$\,\AA) & 13 (299 res.) & 22--72 & 2.48 & 42.5 & --- & 4.68\% strict (OR $4.11\times$) \\
-Tier 1 PDB defense/receptor core ($>8.0$\,\AA) & 13 (3,643 res.) & 22--72 & 1.40 & 29.2 & --- & 1.18\% strict \\
-Tier 1 PDB hijacked hub contacts ($\le 4.5$\,\AA) & 5 (102 res.) & 72 & 0.57 & 4.9 & --- & 0.00\% strict (OR $14.32\times$ vs.\ hubs) \\
-\midrule
-Tier 2: Antiviral effectors and sensors & 49 & 441 & 15.02 & 12.55 (ep.) & 69.4 & 36.20\% toggle/conv \\
-Tier 2: Proteome background & 6,817 & 819 & 9.73 & 7.59 (ep.) & 57.3 & 37.72\% toggle/conv \\
-Tier 2: Hijacked cellular hubs & 179 & 839 & 6.73 & 6.09 (ep.) & 39.1 & 28.34\% toggle/conv \\
+3D complexes: Viral entry receptor contacts ($\le 4.5$\,\AA) & 24 (619 res.) & 72 & 1.12 & 3.07 & --- & 2.42\% shifts (RSA-adjusted $2.19\times$, $p=0.014$; selection $1.69\times$) \\
+3D complexes: Viral-antagonist effector contacts ($\le 4.5$\,\AA) & 10 (203 res.) & 72 & 1.76 & 2.46 & --- & 0.49\% shifts (stratified contact $2.06\times$; RSA-adjusted $2.25\times$) \\
+3D complexes: All viral-protein defense/receptor ($\le 4.5$\,\AA) & 33 (809 res.) & 72 & 1.10 & 2.97 & --- & 1.98\% shifts (stratified $1.63\times$, $p=0.049$; RSA-adjusted $1.80\times$, $p=0.015$) \\
+3D complexes: Innate nucleic-acid sensor grooves ($\le 4.5$\,\AA) & 8 (366 res.) & 71.5 & 0.72 & 2.46 & --- & 1.37\% shifts (conserved groove $0.88\times$, $p=0.73$ vs.\ 2.85\% outer surface) \\
+3D complexes: Accessible surface ($>8.0$\,\AA, RSA $\ge 20\%$) & 41 (5,228 res.) & 72 & 1.01 & 2.72 & --- & 1.72\% shifts (all 42 defense/receptor contacts: 2.78\%, $33/1{,}188$) \\
+3D complexes: Buried structural core ($>8.0$\,\AA, RSA $< 20\%$) & 41 (5,029 res.) & 72 & 0.52 & 1.47 & --- & 0.48\% shifts (2-test rate selection: 0.08\%) \\
+3D complexes: Hijacked hub viral contacts ($\le 4.5$\,\AA) & 32 (923 res.) & 72 & 0.29 & 0.33 & --- & 0.11\% shifts ($3/923$ selected vs.\ $33/1{,}188$, gene-perm $p=0.0009$; $0/862$ on 30 cofactors) \\
 \bottomrule
 \end{tabular}
 \end{adjustbox}

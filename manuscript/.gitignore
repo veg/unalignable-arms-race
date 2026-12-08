@@ -11,3 +11,6 @@
 
 # OS files
 .DS_Store
+
+# Local adversarial review logs (archived in zenodo/prompts/)
+BARS_review*.md
