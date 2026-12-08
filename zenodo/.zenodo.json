@@ -1,0 +1,56 @@
+{
+  "upload_type": "dataset",
+  "title": "Replication Package for: Evolutionary arms races across unalignable mammalian host-virus interfaces",
+  "creators": [
+    {
+      "name": "Kosakovsky Pond, Sergei L.",
+      "affiliation": "Institute for Genomics and Evolutionary Medicine, Department of Biology, Temple University, Philadelphia, PA, USA",
+      "orcid": "0000-0003-4817-4029"
+    },
+    {
+      "name": "Weaver, Steven",
+      "affiliation": "Institute for Genomics and Evolutionary Medicine, Department of Biology, Temple University, Philadelphia, PA, USA"
+    },
+    {
+      "name": "Nekrutenko, Anton",
+      "affiliation": "Department of Biochemistry and Molecular Biology, The Pennsylvania State University, University Park, PA, USA"
+    },
+    {
+      "name": "Martin, Darren P.",
+      "affiliation": "Computational Biology Division, Department of Integrative Biomedical Sciences, Institute of Infectious Disease and Molecular Medicine, University of Cape Town, Cape Town, South Africa"
+    }
+  ],
+  "description": "<p>Complete computational replication package, curated unaligned mammalian coding sequences across 80 mammalian host&ndash;virus gene families (5,526 coding sequences, 56,020 aligned codon columns; 24 antiviral effectors and innate sensors, 24 viral entry receptors, and 32 hijacked intracellular hubs), heavy-atom contact and unbound Shrake&ndash;Rupley relative solvent accessibility (RSA) maps across 74 three-dimensional human&ndash;viral Protein Data Bank complexes (23,943 resolved human residues, 2,111 direct &le;4.5 &Aring; viral contacts), neutral, Grantham-purifying, and planted positive-selection/toggling indel simulation benchmarks (75 simulated alignments), analysis and figure/table generation scripts, manuscript LaTeX sources, and agentic workflow/adversarial-review prompts for <em>Evolutionary arms races across unalignable mammalian host&ndash;virus interfaces</em>.</p><p>Code components are licensed under MIT; curated datasets, structural annotations, manuscript text, and figures are licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).</p>",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "molecular evolution",
+    "host-virus arms race",
+    "statistical alignment",
+    "codon models",
+    "HyPhy",
+    "WALRUS",
+    "S-PRIME",
+    "antiviral immunity",
+    "viral entry receptors",
+    "viral mimicry",
+    "mammalian comparative genomics",
+    "Protein Data Bank"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/veg/unalignable-arms-race",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/veg/hyphy-3",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}

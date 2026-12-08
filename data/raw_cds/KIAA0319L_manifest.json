@@ -1,0 +1,567 @@
+{
+  "gene": "KIAA0319L",
+  "human_gene_id": 79932,
+  "uniprot": "Q8IZA0",
+  "arm": "Viral_Entry_Receptor",
+  "human_uniprot_aa_len": 1049,
+  "human_cds_nt_len": 3150,
+  "human_aa_match_to_uniprot": 1.0,
+  "total_taxa": 55,
+  "intact_taxa": 55,
+  "pseudogene_stop_taxa": [],
+  "min_nt": 2913,
+  "max_nt": 3168,
+  "records": [
+    {
+      "taxon": "Homo_sapiens",
+      "species": "Homo sapiens",
+      "order": "Primates",
+      "family": "Hominidae",
+      "accession": "NM_024874.5",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_RefSeq_Homo_sapiens",
+      "aa_match_to_uniprot": 1.0
+    },
+    {
+      "taxon": "Chrysochloris_asiatica",
+      "species": "Chrysochloris asiatica",
+      "order": "Afrosoricida",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_006867522.1",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Echinops_telfairi",
+      "species": "Echinops telfairi",
+      "order": "Afrosoricida",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_045298890.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Tenrec_ecaudatus",
+      "species": "Tenrec ecaudatus",
+      "order": "Afrosoricida",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_075553782.1",
+      "nt_len": 3144,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Phacochoerus_africanus",
+      "species": "Phacochoerus africanus",
+      "order": "Artiodactyla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_047793307.1",
+      "nt_len": 3147,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Sus_scrofa",
+      "species": "Sus scrofa",
+      "order": "Artiodactyla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_021095911.2",
+      "nt_len": 3147,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Vicugna_pacos",
+      "species": "Vicugna pacos",
+      "order": "Artiodactyla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_015246478.3",
+      "nt_len": 3141,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Lutra_lutra",
+      "species": "Lutra lutra",
+      "order": "Carnivora",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_047724769.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Mustela_putorius",
+      "species": "Mustela putorius furo",
+      "order": "Carnivora",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_004740814.3",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Neogale_vison",
+      "species": "Neogale vison",
+      "order": "Carnivora",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_044237784.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Physeter_macrocephalus",
+      "species": "Physeter macrocephalus",
+      "order": "Cetacea",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_024125266.3",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Pseudorca_crassidens",
+      "species": "Pseudorca crassidens",
+      "order": "Cetacea",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_067725450.1",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Stenella_coeruleoalba",
+      "species": "Stenella coeruleoalba",
+      "order": "Cetacea",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_079946570.1",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Tursiops_truncatus",
+      "species": "Tursiops truncatus",
+      "order": "Cetacea",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_033838121.2",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Furipterus_horrens",
+      "species": "Furipterus horrens",
+      "order": "Chiroptera",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_090269094.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Molossus_molossus",
+      "species": "Molossus molossus",
+      "order": "Chiroptera",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_036255181.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Saccopteryx_leptura",
+      "species": "Saccopteryx leptura",
+      "order": "Chiroptera",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_066375829.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Sturnira_hondurensis",
+      "species": "Sturnira hondurensis",
+      "order": "Chiroptera",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_037061450.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Dasypus_novemcinctus",
+      "species": "Dasypus novemcinctus",
+      "order": "Cingulata",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_004472229.4",
+      "nt_len": 3144,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Erinaceus_europaeus",
+      "species": "Erinaceus europaeus",
+      "order": "Eulipotyphla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_060205870.1",
+      "nt_len": 3147,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Suncus_etruscus",
+      "species": "Suncus etruscus",
+      "order": "Eulipotyphla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_049774654.1",
+      "nt_len": 3144,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Talpa_occidentalis",
+      "species": "Talpa occidentalis",
+      "order": "Eulipotyphla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_037500609.2",
+      "nt_len": 3141,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Lepus_europaeus",
+      "species": "Lepus europaeus",
+      "order": "Lagomorpha",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_062190941.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Ochotona_princeps",
+      "species": "Ochotona princeps",
+      "order": "Lagomorpha",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_058678731.1",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Oryctolagus_cuniculus",
+      "species": "Oryctolagus cuniculus",
+      "order": "Lagomorpha",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_008273694.5",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Aethalodelphis_obliquidens",
+      "species": "Aethalodelphis obliquidens",
+      "order": "Other",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_027109134.1",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Megascapheus_bottae",
+      "species": "Megascapheus bottae",
+      "order": "Other",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_090335247.1",
+      "nt_len": 3135,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Orycteropus_afer",
+      "species": "Orycteropus afer afer",
+      "order": "Other",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_007947661.2",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Ceratotherium_simum",
+      "species": "Ceratotherium simum simum",
+      "order": "Perissodactyla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_014784134.2",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Diceros_bicornis",
+      "species": "Diceros bicornis minor",
+      "order": "Perissodactyla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_058553650.1",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Equus_quagga",
+      "species": "Equus quagga",
+      "order": "Perissodactyla",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_046661360.1",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Manis_javanica",
+      "species": "Manis javanica",
+      "order": "Pholidota",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_073233620.1",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Manis_pentadactyla",
+      "species": "Manis pentadactyla",
+      "order": "Pholidota",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_036911932.2",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Choloepus_didactylus",
+      "species": "Choloepus didactylus",
+      "order": "Pilosa",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_037827749.1",
+      "nt_len": 3156,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Tamandua_tetradactyla",
+      "species": "Tamandua tetradactyla",
+      "order": "Pilosa",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_077150349.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Nycticebus_coucang",
+      "species": "Nycticebus coucang",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_053576726.1",
+      "nt_len": 3159,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Otolemur_garnettii",
+      "species": "Otolemur garnettii",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_003788184.3",
+      "nt_len": 3159,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Pan_troglodytes",
+      "species": "Pan troglodytes",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_009453609.4",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Papio_anubis",
+      "species": "Papio anubis",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_009204654.2",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Piliocolobus_tephrosceles",
+      "species": "Piliocolobus tephrosceles",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_023232258.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Pongo_abelii",
+      "species": "Pongo abelii",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "NM_001131077.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Propithecus_coquereli",
+      "species": "Propithecus coquereli",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_012642215.1",
+      "nt_len": 2913,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Rhinopithecus_roxellana",
+      "species": "Rhinopithecus roxellana",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_010360393.2",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Saimiri_boliviensis",
+      "species": "Saimiri boliviensis",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_074380501.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Sapajus_apella",
+      "species": "Sapajus apella",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_032246904.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Symphalangus_syndactylus",
+      "species": "Symphalangus syndactylus",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_055254696.2",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Theropithecus_gelada",
+      "species": "Theropithecus gelada",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_086734991.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Trachypithecus_francoisi",
+      "species": "Trachypithecus francoisi",
+      "order": "Primates",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_033227139.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Elephas_maximus",
+      "species": "Elephas maximus indicus",
+      "order": "Proboscidea",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_049878721.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Loxodonta_africana",
+      "species": "Loxodonta africana",
+      "order": "Proboscidea",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_064281693.1",
+      "nt_len": 3153,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Onychomys_torridus",
+      "species": "Onychomys torridus",
+      "order": "Rodentia",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_036178729.1",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Peromyscus_maniculatus",
+      "species": "Peromyscus maniculatus bairdii",
+      "order": "Rodentia",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_006991149.4",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Rattus_norvegicus",
+      "species": "Rattus norvegicus",
+      "order": "Rodentia",
+      "family": "NCBI_RefSeq",
+      "accession": "NM_001159655.4",
+      "nt_len": 3150,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Tupaia_belangeri",
+      "species": "Tupaia belangeri chinensis",
+      "order": "Scandentia",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_006148693.3",
+      "nt_len": 3144,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    },
+    {
+      "taxon": "Trichechus_manatus",
+      "species": "Trichechus manatus latirostris",
+      "order": "Sirenia",
+      "family": "NCBI_RefSeq",
+      "accession": "XM_004371957.2",
+      "nt_len": 3168,
+      "internal_stops": 0,
+      "source": "NCBI_Datasets_79932"
+    }
+  ]
+}

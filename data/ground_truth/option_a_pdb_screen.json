@@ -1,0 +1,2643 @@
+{
+  "counts": {
+    "Hijacked_Cellular_Hub": 77,
+    "Viral_Entry_Receptor": 20,
+    "Antiviral_Effector_Sensor": 21
+  },
+  "arms": {
+    "Hijacked_Cellular_Hub": [
+      {
+        "gene": "ACBD3",
+        "uniprot": "Q9H3P7",
+        "protein_name": "Golgi resident protein GCP60 (Acyl-CoA-binding domain-containing protein 3) (Golgi complex-associated protein 1) (GOCAP1) (Golgi phosphoprotein 1) (GOLPH1) (PBR- and PKA-associated protein 7) (Peripheral benzodiazepine receptor-associated protein PAP7) [Cleaved into: Golgi resident protein GCP60, N-terminally processed]",
+        "aa_length": 528,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6HLN",
+          "resolution_A": 2.1,
+          "partner_mode": "viral",
+          "partner_organism": "enterovirus D68",
+          "partner_desc": "genome polyprotein",
+          "n_resolved": 129,
+          "n_contact_4p5A": 33,
+          "n_proximal_4p5_8p0A": 37,
+          "n_gt8A": 59,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ANP32A",
+        "uniprot": "P39687",
+        "protein_name": "Acidic leucine-rich nuclear phosphoprotein 32 family member A (Acidic nuclear phosphoprotein pp32) (pp32) (Leucine-rich acidic nuclear protein) (LANP) (Mapmodulin) (Potent heat-stable protein phosphatase 2A inhibitor I1PP2A) (Putative HLA-DR-associated protein I) (PHAPI)",
+        "aa_length": 249,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8RN0",
+          "resolution_A": 3.13,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus (A/Zhejiang/DTID-ZJU01/2013(H7N9))",
+          "partner_desc": "rna-directed rna polymerase catalytic subunit",
+          "n_resolved": 157,
+          "n_contact_4p5A": 36,
+          "n_proximal_4p5_8p0A": 40,
+          "n_gt8A": 81,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ANP32B",
+        "uniprot": "Q92688",
+        "protein_name": "Acidic leucine-rich nuclear phosphoprotein 32 family member B (Acidic protein rich in leucines) (Putative HLA-DR-associated protein I-2) (PHAPI2) (Silver-stainable protein SSP29)",
+        "aa_length": 251,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8R1L",
+          "resolution_A": 3.1,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus",
+          "partner_desc": "polymerase basic protein 2",
+          "n_resolved": 159,
+          "n_contact_4p5A": 26,
+          "n_proximal_4p5_8p0A": 35,
+          "n_gt8A": 98,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "AP1G2",
+        "uniprot": "O75843",
+        "protein_name": "AP-1 complex subunit gamma-like 2 (Gamma2-adaptin) (G2ad)",
+        "aa_length": 785,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3ZHF",
+          "resolution_A": 1.7,
+          "partner_mode": "viral",
+          "partner_organism": "Hepatitis B virus",
+          "partner_desc": "large envelope protein",
+          "n_resolved": 121,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 13,
+          "n_gt8A": 93,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "BIN1",
+        "uniprot": "O00499",
+        "protein_name": "Myc box-dependent-interacting protein 1 (Amphiphysin II) (Amphiphysin-like protein) (Box-dependent myc-interacting protein 1) (Bridging integrator 1)",
+        "aa_length": 593,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5I22",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Chikungunya virus",
+          "partner_desc": "chikv nsp3 peptide",
+          "n_resolved": 81,
+          "n_contact_4p5A": 14,
+          "n_proximal_4p5_8p0A": 14,
+          "n_gt8A": 53,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "BRD4",
+        "uniprot": "O60885",
+        "protein_name": "Bromodomain-containing protein 4 (Protein HUNK1)",
+        "aa_length": 1362,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2N3K",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Moloney murine leukemia virus",
+          "partner_desc": "mlv integrase",
+          "n_resolved": 79,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 37,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CASP8",
+        "uniprot": "Q14790",
+        "protein_name": "Caspase-8 (CASP-8) (EC 3.4.22.61) (Apoptotic cysteine protease) (Apoptotic protease Mch-5) (CAP4) (FADD-homologous ICE/ced-3-like protease) (FADD-like ICE) (FLICE) (ICE-like apoptotic protease 5) (MORT1-associated ced-3 homolog) (MACH) [Cleaved into: Caspase-8 subunit p18; Caspase-8 subunit p10]",
+        "aa_length": 479,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1I4E",
+          "resolution_A": 3.0,
+          "partner_mode": "viral",
+          "partner_organism": "Autographa californica nucleopolyhedrovirus",
+          "partner_desc": "early 35 kda protein",
+          "n_resolved": 243,
+          "n_contact_4p5A": 31,
+          "n_proximal_4p5_8p0A": 35,
+          "n_gt8A": 177,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CBX5",
+        "uniprot": "P45973",
+        "protein_name": "Chromobox protein homolog 5 (Antigen p25) (Heterochromatin protein 1 homolog alpha) (HP1 alpha)",
+        "aa_length": 191,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9CMT",
+          "resolution_A": 3.17,
+          "partner_mode": "viral",
+          "partner_organism": "JC polyomavirus",
+          "partner_desc": "agnoprotein",
+          "n_resolved": 64,
+          "n_contact_4p5A": 22,
+          "n_proximal_4p5_8p0A": 12,
+          "n_gt8A": 30,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CCNT1",
+        "uniprot": "O60563",
+        "protein_name": "Cyclin-T1 (CycT1) (Cyclin-T)",
+        "aa_length": 726,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3MI9",
+          "resolution_A": 2.1,
+          "partner_mode": "viral",
+          "partner_organism": "HIV-1 M:B_HXB2R",
+          "partner_desc": "protein tat",
+          "n_resolved": 247,
+          "n_contact_4p5A": 37,
+          "n_proximal_4p5_8p0A": 50,
+          "n_gt8A": 160,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CDK9",
+        "uniprot": "P50750",
+        "protein_name": "Cyclin-dependent kinase 9 (EC 2.7.11.22) (EC 2.7.11.23) (C-2K) (Cell division cycle 2-like protein kinase 4) (Cell division protein kinase 9) (Serine/threonine-protein kinase PITALRE) (Tat-associated kinase complex catalytic subunit)",
+        "aa_length": 372,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3MI9",
+          "resolution_A": 2.1,
+          "partner_mode": "viral",
+          "partner_organism": "HIV-1 M:B_HXB2R",
+          "partner_desc": "protein tat",
+          "n_resolved": 329,
+          "n_contact_4p5A": 10,
+          "n_proximal_4p5_8p0A": 9,
+          "n_gt8A": 310,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CPSF4",
+        "uniprot": "O95639",
+        "protein_name": "Cleavage and polyadenylation specificity factor subunit 4 (Cleavage and polyadenylation specificity factor 30 kDa subunit) (CPSF 30 kDa subunit) (NS1 effector domain-binding protein 1) (Neb-1) (No arches homolog)",
+        "aa_length": 269,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2RHK",
+          "resolution_A": 1.95,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus",
+          "partner_desc": "non-structural protein 1",
+          "n_resolved": 60,
+          "n_contact_4p5A": 19,
+          "n_proximal_4p5_8p0A": 15,
+          "n_gt8A": 26,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CUL5",
+        "uniprot": "Q93034",
+        "protein_name": "Cullin-5 (CUL-5) (Vasopressin-activated calcium-mobilizing receptor 1) (VACM-1)",
+        "aa_length": 780,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8FVI",
+          "resolution_A": 3.24,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "virion infectivity factor",
+          "n_resolved": 126,
+          "n_contact_4p5A": 6,
+          "n_proximal_4p5_8p0A": 9,
+          "n_gt8A": 111,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CX3CL1",
+        "uniprot": "P78423",
+        "protein_name": "Fractalkine (C-X3-C motif chemokine 1) (CX3C membrane-anchored chemokine) (Neurotactin) (Small-inducible cytokine D1) [Cleaved into: Processed fractalkine]",
+        "aa_length": 397,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3ONA",
+          "resolution_A": 2.6,
+          "partner_mode": "viral",
+          "partner_organism": "Ectromelia virus",
+          "partner_desc": "tumour necrosis factor receptor",
+          "n_resolved": 66,
+          "n_contact_4p5A": 12,
+          "n_proximal_4p5_8p0A": 11,
+          "n_gt8A": 43,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DAXX",
+        "uniprot": "Q9UER7",
+        "protein_name": "Death domain-associated protein 6 (Daxx) (hDaxx) (ETS1-associated protein 1) (EAP1) (Fas death domain-associated protein)",
+        "aa_length": 740,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5KDM",
+          "resolution_A": 3.5,
+          "partner_mode": "viral",
+          "partner_organism": "Epstein-barr virus strain ag876",
+          "partner_desc": "major tegument protein",
+          "n_resolved": 205,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 18,
+          "n_gt8A": 174,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DDB1",
+        "uniprot": "Q16531",
+        "protein_name": "DNA damage-binding protein 1 (DDB p127 subunit) (DNA damage-binding protein a) (DDBa) (Damage-specific DNA-binding protein 1) (HBV X-associated protein 1) (XAP-1) (UV-damaged DNA-binding factor) (UV-damaged DNA-binding protein 1) (UV-DDB 1) (XPE-binding factor) (XPE-BF) (Xeroderma pigmentosum group E-complementing protein) (XPCe)",
+        "aa_length": 1140,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9J6K",
+          "resolution_A": 2.68,
+          "partner_mode": "viral",
+          "partner_organism": "Hepatitis B virus",
+          "partner_desc": "protein x",
+          "n_resolved": 1115,
+          "n_contact_4p5A": 23,
+          "n_proximal_4p5_8p0A": 44,
+          "n_gt8A": 1048,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DLG1",
+        "uniprot": "Q12959",
+        "protein_name": "MAGUK scaffold protein DLG1 (Disks large homolog 1) (Inactive membrane-associated guanylate kinase DLG1) (Synapse-associated protein 97) (SAP-97) (SAP97) (hDlg)",
+        "aa_length": 904,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8CN1",
+          "resolution_A": 2.09,
+          "partner_mode": "viral",
+          "partner_organism": "Human T-cell leukemia virus type I",
+          "partner_desc": "glu-thr-glu-val",
+          "n_resolved": 102,
+          "n_contact_4p5A": 22,
+          "n_proximal_4p5_8p0A": 37,
+          "n_gt8A": 43,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DPP4",
+        "uniprot": "P27487",
+        "protein_name": "Dipeptidyl peptidase 4 (EC 3.4.14.5) (ADABP) (Adenosine deaminase complexing protein 2) (ADCP-2) (Dipeptidyl peptidase IV) (DPP IV) (T-cell activation antigen CD26) (TP103) (CD antigen CD26) [Cleaved into: Dipeptidyl peptidase 4 membrane form (Dipeptidyl peptidase IV membrane form); Dipeptidyl peptidase 4 soluble form (Dipeptidyl peptidase IV soluble form)]",
+        "aa_length": 766,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2BGR",
+          "resolution_A": 2.0,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "hiv-1 tat protein derived n-terminal nonapeptide",
+          "n_resolved": 729,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 30,
+          "n_gt8A": 686,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DYNLL1",
+        "uniprot": "P63167",
+        "protein_name": "Dynein light chain 1, cytoplasmic (8 kDa dynein light chain) (DLC8) (Dynein light chain LC8-type 1) (Protein inhibitor of neuronal nitric oxide synthase) (PIN)",
+        "aa_length": 89,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7D35",
+          "resolution_A": 2.4,
+          "partner_mode": "viral",
+          "partner_organism": "Ebola virus",
+          "partner_desc": "peptide from polymerase cofactor vp35",
+          "n_resolved": 86,
+          "n_contact_4p5A": 19,
+          "n_proximal_4p5_8p0A": 17,
+          "n_gt8A": 50,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ELOB",
+        "uniprot": "Q15370",
+        "protein_name": "Elongin-B (Elongin 18 kDa subunit) (RNA polymerase II transcription factor SIII subunit B) (SIII p18) (Transcription elongation factor B polypeptide 2)",
+        "aa_length": 118,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2MA9",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus type 1 (NEW YORK-5 ISOLATE)",
+          "partner_desc": "virion infectivity factor",
+          "n_resolved": 118,
+          "n_contact_4p5A": 5,
+          "n_proximal_4p5_8p0A": 6,
+          "n_gt8A": 107,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ELOC",
+        "uniprot": "Q15369",
+        "protein_name": "Elongin-C (EloC) (Elongin 15 kDa subunit) (RNA polymerase II transcription factor SIII subunit C) (SIII p15) (Transcription elongation factor B polypeptide 1)",
+        "aa_length": 112,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8CX0",
+          "resolution_A": 2.7,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "virion infectivity factor",
+          "n_resolved": 96,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 54,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "FYN",
+        "uniprot": "P06241",
+        "protein_name": "Tyrosine-protein kinase Fyn (EC 2.7.10.2) (Proto-oncogene Syn) (Proto-oncogene c-Fyn) (Src-like kinase) (SLK) (p59-Fyn)",
+        "aa_length": 537,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4U1P",
+          "resolution_A": 1.4,
+          "partner_mode": "viral",
+          "partner_organism": "Alphapolyomavirus mauratus",
+          "partner_desc": "middle t antigen",
+          "n_resolved": 100,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 58,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "G3BP1",
+        "uniprot": "Q13283",
+        "protein_name": "Ras GTPase-activating protein-binding protein 1 (G3BP-1) (EC 3.6.4.12) (EC 3.6.4.13) (ATP-dependent DNA helicase VIII) (hDH VIII) (GAP SH3 domain-binding protein 1)",
+        "aa_length": 466,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8TH1",
+          "resolution_A": 1.8,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "nucleoprotein",
+          "n_resolved": 139,
+          "n_contact_4p5A": 19,
+          "n_proximal_4p5_8p0A": 29,
+          "n_gt8A": 91,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "G3BP2",
+        "uniprot": "Q9UN86",
+        "protein_name": "Ras GTPase-activating protein-binding protein 2 (G3BP-2) (GAP SH3 domain-binding protein 2)",
+        "aa_length": 482,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5DRV",
+          "resolution_A": 2.75,
+          "partner_mode": "viral",
+          "partner_organism": "Semliki Forest virus",
+          "partner_desc": "non-structural protein 3",
+          "n_resolved": 129,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 91,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "GNAI1",
+        "uniprot": "P63096",
+        "protein_name": "Guanine nucleotide-binding protein G(i) subunit alpha-1 (EC 3.6.5.-) (Adenylate cyclase-inhibiting G alpha protein)",
+        "aa_length": 354,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8K4P",
+          "resolution_A": 2.81,
+          "partner_mode": "viral",
+          "partner_organism": "Human gammaherpesvirus 8",
+          "partner_desc": "g protein-coupled receptor",
+          "n_resolved": 232,
+          "n_contact_4p5A": 20,
+          "n_proximal_4p5_8p0A": 26,
+          "n_gt8A": 186,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "GTF2B",
+        "uniprot": "Q00403",
+        "protein_name": "Transcription initiation factor IIB (EC 2.3.1.48) (General transcription factor TFIIB) (S300-II)",
+        "aa_length": 316,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2PHG",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human alphaherpesvirus 1 strain 17",
+          "partner_desc": "alpha trans-inducing protein",
+          "n_resolved": 205,
+          "n_contact_4p5A": 22,
+          "n_proximal_4p5_8p0A": 28,
+          "n_gt8A": 155,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "HCK",
+        "uniprot": "P08631",
+        "protein_name": "Tyrosine-protein kinase HCK (EC 2.7.10.2) (Hematopoietic cell kinase) (Hemopoietic cell kinase) (p59-HCK/p60-HCK) (p59Hck) (p61Hck)",
+        "aa_length": 526,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4U5W",
+          "resolution_A": 1.86,
+          "partner_mode": "viral",
+          "partner_organism": "HIV-1 M:B_ARV2/SF2",
+          "partner_desc": "protein nef",
+          "n_resolved": 163,
+          "n_contact_4p5A": 26,
+          "n_proximal_4p5_8p0A": 32,
+          "n_gt8A": 105,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IKBKG",
+        "uniprot": "Q9Y6K9",
+        "protein_name": "NF-kappa-B essential modulator (NEMO) (FIP-3) (IkB kinase-associated protein 1) (IKKAP1) (Inhibitor of nuclear factor kappa-B kinase subunit gamma) (I-kappa-B kinase subunit gamma) (IKK-gamma) (IKKG) (IkB kinase subunit gamma) (NF-kappa-B essential modifier)",
+        "aa_length": 419,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3CL3",
+          "resolution_A": 3.2,
+          "partner_mode": "viral",
+          "partner_organism": "Human gammaherpesvirus 8",
+          "partner_desc": "orf k13",
+          "n_resolved": 61,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 6,
+          "n_gt8A": 37,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IL6ST",
+        "uniprot": "P40189",
+        "protein_name": "Interleukin-6 receptor subunit beta (IL-6 receptor subunit beta) (IL-6R subunit beta) (IL-6R-beta) (IL-6RB) (CDw130) (Interleukin-6 signal transducer) (Membrane glycoprotein 130) (gp130) (Oncostatin-M receptor subunit alpha) (CD antigen CD130)",
+        "aa_length": 918,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1I1R",
+          "resolution_A": 2.4,
+          "partner_mode": "viral",
+          "partner_organism": "Human gammaherpesvirus 8",
+          "partner_desc": "viral il-6",
+          "n_resolved": 301,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 17,
+          "n_gt8A": 269,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IPO5",
+        "uniprot": "O00410",
+        "protein_name": "Importin-5 (Imp5) (Importin subunit beta-3) (Karyopherin beta-3) (Ran-binding protein 5) (RanBP5)",
+        "aa_length": 1097,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9IM6",
+          "resolution_A": 3.21,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus (A/Puerto Rico/8/1934(H1N1))",
+          "partner_desc": "rna-directed rna polymerase catalytic subunit",
+          "n_resolved": 1095,
+          "n_contact_4p5A": 68,
+          "n_proximal_4p5_8p0A": 123,
+          "n_gt8A": 904,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KAT2B",
+        "uniprot": "Q92831",
+        "protein_name": "Histone acetyltransferase KAT2B (EC 2.3.1.48) (Histone acetyltransferase PCAF) (Histone acetylase PCAF) (Lysine acetyltransferase 2B) (P300/CBP-associated factor) (P/CAF) (Spermidine acetyltransferase KAT2B) (EC 2.3.1.57)",
+        "aa_length": 832,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1JM4",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus type 1 group M subtype B (isolate BRU/LAI)",
+          "partner_desc": "hiv-1 tat peptide",
+          "n_resolved": 114,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 15,
+          "n_gt8A": 82,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KDR",
+        "uniprot": "P35968",
+        "protein_name": "Vascular endothelial growth factor receptor 2 (VEGFR-2) (EC 2.7.10.1) (Fetal liver kinase 1) (FLK-1) (Kinase insert domain receptor) (KDR) (Protein-tyrosine kinase receptor flk-1) (CD antigen CD309)",
+        "aa_length": 1356,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3V6B",
+          "resolution_A": 3.21,
+          "partner_mode": "viral",
+          "partner_organism": "Orf virus",
+          "partner_desc": "vegf-e",
+          "n_resolved": 186,
+          "n_contact_4p5A": 20,
+          "n_proximal_4p5_8p0A": 24,
+          "n_gt8A": 142,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KIAA0319L",
+        "uniprot": "Q8IZA0",
+        "protein_name": "Dyslexia-associated protein KIAA0319-like protein (Adeno-associated virus receptor) (AAVR)",
+        "aa_length": 1049,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6NZ0",
+          "resolution_A": 2.4,
+          "partner_mode": "viral",
+          "partner_organism": "Adeno-associated virus 2 Srivastava/1982",
+          "partner_desc": "capsid protein vp1",
+          "n_resolved": 95,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 22,
+          "n_gt8A": 58,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KPNA1",
+        "uniprot": "P52294",
+        "protein_name": "Importin subunit alpha-5 (Karyopherin subunit alpha-1) (Nucleoprotein interactor 1) (NPI-1) (RAG cohort protein 2) (SRP1-beta) [Cleaved into: Importin subunit alpha-5, N-terminally processed]",
+        "aa_length": 538,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2JDQ",
+          "resolution_A": 2.2,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus",
+          "partner_desc": "polymerase basic protein 2",
+          "n_resolved": 426,
+          "n_contact_4p5A": 62,
+          "n_proximal_4p5_8p0A": 83,
+          "n_gt8A": 281,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KPNA4",
+        "uniprot": "O00629",
+        "protein_name": "Importin subunit alpha-3 (Importin alpha Q1) (Qip1) (Karyopherin subunit alpha-4)",
+        "aa_length": 521,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6BW9",
+          "resolution_A": 1.6,
+          "partner_mode": "viral",
+          "partner_organism": "Hendra virus horse/Australia/Hendra/1994",
+          "partner_desc": "protein w",
+          "n_resolved": 416,
+          "n_contact_4p5A": 56,
+          "n_proximal_4p5_8p0A": 77,
+          "n_gt8A": 283,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KPNA5",
+        "uniprot": "O15131",
+        "protein_name": "Importin subunit alpha-6 (Karyopherin subunit alpha-5)",
+        "aa_length": 539,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4U2X",
+          "resolution_A": 3.15,
+          "partner_mode": "viral",
+          "partner_organism": "Ebola virus - Mayinga, Zaire, 1976",
+          "partner_desc": "membrane-associated protein vp24",
+          "n_resolved": 175,
+          "n_contact_4p5A": 23,
+          "n_proximal_4p5_8p0A": 29,
+          "n_gt8A": 123,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "KPNA6",
+        "uniprot": "O60684",
+        "protein_name": "Importin subunit alpha-7 (Karyopherin subunit alpha-6)",
+        "aa_length": 536,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4UAD",
+          "resolution_A": 2.42,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus (A/Victoria/3/1975(H3N2))",
+          "partner_desc": "polymerase basic protein 2",
+          "n_resolved": 425,
+          "n_contact_4p5A": 54,
+          "n_proximal_4p5_8p0A": 85,
+          "n_gt8A": 286,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "LCK",
+        "uniprot": "P06239",
+        "protein_name": "Tyrosine-protein kinase Lck (EC 2.7.10.2) (Leukocyte C-terminal Src kinase) (LSK) (Lymphocyte cell-specific protein-tyrosine kinase) (Protein YT16) (Proto-oncogene Lck) (T cell-specific protein-tyrosine kinase) (p56-LCK)",
+        "aa_length": 509,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1LCJ",
+          "resolution_A": 1.8,
+          "partner_mode": "viral",
+          "partner_organism": "Hamster polyomavirus",
+          "partner_desc": "phosphopeptide epq(phospho)yeeipiyl",
+          "n_resolved": 104,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 24,
+          "n_gt8A": 63,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "LYN",
+        "uniprot": "P07948",
+        "protein_name": "Tyrosine-protein kinase Lyn (EC 2.7.10.2) (Lck/Yes-related novel protein tyrosine kinase) (V-yes-1 Yamaguchi sarcoma viral related oncogene homolog) (p53Lyn) (p56Lyn)",
+        "aa_length": 512,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1WA7",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Saimiriine gammaherpesvirus 2",
+          "partner_desc": "hypothetical 28.7 kda protein in dhfr 3'region (or",
+          "n_resolved": 60,
+          "n_contact_4p5A": 16,
+          "n_proximal_4p5_8p0A": 15,
+          "n_gt8A": 29,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "MAPK1",
+        "uniprot": "P28482",
+        "protein_name": "Mitogen-activated protein kinase 1 (MAP kinase 1) (MAPK 1) (EC 2.7.11.24) (ERT1) (Extracellular signal-regulated kinase 2) (ERK-2) (MAP kinase isoform p42) (p42-MAPK) (Mitogen-activated protein kinase 2) (MAP kinase 2) (MAPK 2)",
+        "aa_length": 360,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5V61",
+          "resolution_A": 2.2,
+          "partner_mode": "viral",
+          "partner_organism": "HIV-1 M:B_HXB2R",
+          "partner_desc": "ribosomal protein s6 kinase alpha-1,protein tat",
+          "n_resolved": 350,
+          "n_contact_4p5A": 22,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 303,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "MDM2",
+        "uniprot": "Q00987",
+        "protein_name": "E3 ubiquitin-protein ligase Mdm2 (EC 2.3.2.27) (Double minute 2 protein) (Hdm2) (Oncoprotein Mdm2) (RING-type E3 ubiquitin transferase Mdm2) (p53-binding protein Mdm2)",
+        "aa_length": 491,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6AAW",
+          "resolution_A": 2.0,
+          "partner_mode": "viral",
+          "partner_organism": "Inovirus M13",
+          "partner_desc": "ace-leu-thr-phe-stq-glu-tyr-dtr-gln-leu-cba-mk8-se",
+          "n_resolved": 86,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 23,
+          "n_gt8A": 46,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "MICB",
+        "uniprot": "Q29980",
+        "protein_name": "MHC class I polypeptide-related sequence B (MIC-B)",
+        "aa_length": 383,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2WY3",
+          "resolution_A": 1.8,
+          "partner_mode": "viral",
+          "partner_organism": "Human herpesvirus 5 strain AD169",
+          "partner_desc": "uncharacterized protein ul16",
+          "n_resolved": 174,
+          "n_contact_4p5A": 27,
+          "n_proximal_4p5_8p0A": 29,
+          "n_gt8A": 118,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "MSN",
+        "uniprot": "P26038",
+        "protein_name": "Moesin (Membrane-organizing extension spike protein)",
+        "aa_length": 577,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8XZ5",
+          "resolution_A": 1.8,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "spike protein s2'",
+          "n_resolved": 294,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 27,
+          "n_gt8A": 252,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "MXRA8",
+        "uniprot": "Q9BRK3",
+        "protein_name": "Matrix remodeling-associated protein 8 (Limitrin)",
+        "aa_length": 442,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6JO8",
+          "resolution_A": 3.5,
+          "partner_mode": "viral",
+          "partner_organism": "Chikungunya virus",
+          "partner_desc": "togavirin",
+          "n_resolved": 258,
+          "n_contact_4p5A": 46,
+          "n_proximal_4p5_8p0A": 56,
+          "n_gt8A": 156,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "NRP1",
+        "uniprot": "O14786",
+        "protein_name": "Neuropilin-1 (Vascular endothelial cell growth factor 165 receptor) (CD antigen CD304)",
+        "aa_length": 923,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7JJC",
+          "resolution_A": 2.36,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "spike protein s1",
+          "n_resolved": 155,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 18,
+          "n_gt8A": 124,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "NRP2",
+        "uniprot": "O60462",
+        "protein_name": "Neuropilin-2 (Vascular endothelial cell growth factor 165 receptor 2)",
+        "aa_length": 931,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7T4S",
+          "resolution_A": 3.1,
+          "partner_mode": "viral",
+          "partner_organism": "Human betaherpesvirus 5",
+          "partner_desc": "envelope glycoprotein h",
+          "n_resolved": 363,
+          "n_contact_4p5A": 14,
+          "n_proximal_4p5_8p0A": 20,
+          "n_gt8A": 329,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PABPC1",
+        "uniprot": "P11940",
+        "protein_name": "Polyadenylate-binding protein 1 (PABP-1) (Poly(A)-binding protein 1)",
+        "aa_length": 636,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7BN3",
+          "resolution_A": 1.93,
+          "partner_mode": "viral",
+          "partner_organism": "Human coronavirus 229E",
+          "partner_desc": "nucleoprotein from human coronavirus 229e",
+          "n_resolved": 80,
+          "n_contact_4p5A": 21,
+          "n_proximal_4p5_8p0A": 27,
+          "n_gt8A": 32,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PAIP1",
+        "uniprot": "Q9H074",
+        "protein_name": "Polyadenylate-binding protein-interacting protein 1 (PABP-interacting protein 1) (PAIP-1) (Poly(A)-binding protein-interacting protein 1)",
+        "aa_length": 479,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6YXJ",
+          "resolution_A": 3.5,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome-related coronavirus",
+          "partner_desc": "non-structural protein 3",
+          "n_resolved": 218,
+          "n_contact_4p5A": 20,
+          "n_proximal_4p5_8p0A": 34,
+          "n_gt8A": 164,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PALS1",
+        "uniprot": "Q8N3R9",
+        "protein_name": "Protein PALS1 (MAGUK p55 subfamily member 5) (Membrane protein, palmitoylated 5) (Protein associated with Lin-7 1)",
+        "aa_length": 675,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7NTJ",
+          "resolution_A": 1.74,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome-related coronavirus",
+          "partner_desc": "envelope small membrane protein",
+          "n_resolved": 81,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 24,
+          "n_gt8A": 44,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PDCD6IP",
+        "uniprot": "Q8WUM4",
+        "protein_name": "Programmed cell death 6-interacting protein (PDCD6-interacting protein) (ALG-2-interacting protein 1) (ALG-2-interacting protein X) (Hp95)",
+        "aa_length": 868,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2XS1",
+          "resolution_A": 2.3,
+          "partner_mode": "viral",
+          "partner_organism": "Simian immunodeficiency virus",
+          "partner_desc": "gag polyprotein",
+          "n_resolved": 697,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 36,
+          "n_gt8A": 644,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PDGFRA",
+        "uniprot": "P16234",
+        "protein_name": "Platelet-derived growth factor receptor alpha (PDGF-R-alpha) (PDGFR-alpha) (EC 2.7.10.1) (Alpha platelet-derived growth factor receptor) (Alpha-type platelet-derived growth factor receptor) (CD140 antigen-like family member A) (CD140a antigen) (Platelet-derived growth factor alpha receptor) (Platelet-derived growth factor receptor 2) (PDGFR-2) (CD antigen CD140a)",
+        "aa_length": 1089,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7LBF",
+          "resolution_A": 2.8,
+          "partner_mode": "viral",
+          "partner_organism": "Human herpesvirus 5 strain Merlin",
+          "partner_desc": "envelope glycoprotein l",
+          "n_resolved": 274,
+          "n_contact_4p5A": 46,
+          "n_proximal_4p5_8p0A": 52,
+          "n_gt8A": 176,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PILRA",
+        "uniprot": "Q9UKJ1",
+        "protein_name": "Paired immunoglobulin-like type 2 receptor alpha (Cell surface receptor FDF03) (Inhibitory receptor PILR-alpha)",
+        "aa_length": 303,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5XO2",
+          "resolution_A": 2.2,
+          "partner_mode": "viral",
+          "partner_organism": "Human alphaherpesvirus 1 strain KOS",
+          "partner_desc": "peptide from envelope glycoprotein b",
+          "n_resolved": 119,
+          "n_contact_4p5A": 8,
+          "n_proximal_4p5_8p0A": 22,
+          "n_gt8A": 89,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PLCG1",
+        "uniprot": "P19174",
+        "protein_name": "1-phosphatidylinositol 4,5-bisphosphate phosphodiesterase gamma-1 (EC 3.1.4.11) (PLC-148) (Phosphoinositide phospholipase C-gamma-1) (Phospholipase C-II) (PLC-II) (Phospholipase C-gamma-1) (PLC-gamma-1)",
+        "aa_length": 1290,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7NXE",
+          "resolution_A": 2.1,
+          "partner_mode": "viral",
+          "partner_organism": "Human herpesvirus 8 strain GK18",
+          "partner_desc": "protein k15",
+          "n_resolved": 219,
+          "n_contact_4p5A": 28,
+          "n_proximal_4p5_8p0A": 43,
+          "n_gt8A": 148,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PPIA",
+        "uniprot": "P62937",
+        "protein_name": "Peptidyl-prolyl cis-trans isomerase A (PPIase A) (EC 5.2.1.8) (Cyclophilin A) (Cyclosporin A-binding protein) (Rotamase A) [Cleaved into: Peptidyl-prolyl cis-trans isomerase A, N-terminally processed]",
+        "aa_length": 165,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1M9X",
+          "resolution_A": 1.7,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "hiv-1 capsid",
+          "n_resolved": 165,
+          "n_contact_4p5A": 28,
+          "n_proximal_4p5_8p0A": 38,
+          "n_gt8A": 99,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PPP1CA",
+        "uniprot": "P62136",
+        "protein_name": "Serine/threonine-protein phosphatase PP1-alpha catalytic subunit (PP-1A) (EC 3.1.3.16)",
+        "aa_length": 330,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9NB9",
+          "resolution_A": 3.03,
+          "partner_mode": "viral",
+          "partner_organism": "African swine fever virus",
+          "partner_desc": "protein dp71l",
+          "n_resolved": 295,
+          "n_contact_4p5A": 45,
+          "n_proximal_4p5_8p0A": 60,
+          "n_gt8A": 190,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PPP2R1A",
+        "uniprot": "P30153",
+        "protein_name": "Serine/threonine-protein phosphatase 2A 65 kDa regulatory subunit A alpha isoform (PP2Aa) (Medium tumor antigen-associated 61 kDa protein) (PP2A subunit A isoform PR65-alpha) (PP2A subunit A isoform R1-alpha)",
+        "aa_length": 589,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2PKG",
+          "resolution_A": 3.3,
+          "partner_mode": "viral",
+          "partner_organism": "Betapolyomavirus macacae",
+          "partner_desc": "small t antigen",
+          "n_resolved": 579,
+          "n_contact_4p5A": 20,
+          "n_proximal_4p5_8p0A": 29,
+          "n_gt8A": 530,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PSIP1",
+        "uniprot": "O75475",
+        "protein_name": "PC4 and SFRS1-interacting protein (CLL-associated antigen KW-7) (Dense fine speckles 70 kDa protein) (DFS 70) (Lens epithelium-derived growth factor) (Transcriptional coactivator p75/p52)",
+        "aa_length": 530,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2B4J",
+          "resolution_A": 2.02,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "integrase (in)",
+          "n_resolved": 80,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 12,
+          "n_gt8A": 55,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "PTPRC",
+        "uniprot": "P08575",
+        "protein_name": "Receptor-type tyrosine-protein phosphatase C (EC 3.1.3.48) (Leukocyte common antigen) (L-CA) (T200) (CD antigen CD45)",
+        "aa_length": 1306,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "1YGU",
+          "resolution_A": 2.9,
+          "partner_mode": "viral",
+          "partner_organism": "Murine polyomavirus (strain A2)",
+          "partner_desc": "polyoma middle t antigen",
+          "n_resolved": 583,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 26,
+          "n_gt8A": 539,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "RAE1",
+        "uniprot": "P78406",
+        "protein_name": "mRNA export factor RAE1 (Rae1 protein homolog) (mRNA-associated protein mrnp 41)",
+        "aa_length": 368,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7F90",
+          "resolution_A": 2.39,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome-related coronavirus",
+          "partner_desc": "orf6 protein",
+          "n_resolved": 328,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 30,
+          "n_gt8A": 281,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "RB1",
+        "uniprot": "P06400",
+        "protein_name": "Retinoblastoma-associated protein (p105-Rb) (p110-RB1) (pRb) (Rb) (pp110)",
+        "aa_length": 928,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2R7G",
+          "resolution_A": 1.67,
+          "partner_mode": "viral",
+          "partner_organism": "Human adenovirus 5",
+          "partner_desc": "early e1a 32 kda protein",
+          "n_resolved": 337,
+          "n_contact_4p5A": 34,
+          "n_proximal_4p5_8p0A": 59,
+          "n_gt8A": 244,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "RHOA",
+        "uniprot": "P61586",
+        "protein_name": "Transforming protein RhoA (EC 3.6.5.2) (Rho cDNA clone 12) (h12)",
+        "aa_length": 193,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8T1C",
+          "resolution_A": 3.49,
+          "partner_mode": "viral",
+          "partner_organism": "Human betaherpesvirus 5",
+          "partner_desc": "transient receptor potential cation channel subfam",
+          "n_resolved": 174,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 19,
+          "n_gt8A": 140,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "SRPK1",
+        "uniprot": "Q96SB4",
+        "protein_name": "SRSF protein kinase 1 (EC 2.7.11.1) (SFRS protein kinase 1) (Serine/arginine-rich protein-specific kinase 1) (SR-protein-specific kinase 1)",
+        "aa_length": 655,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6FAD",
+          "resolution_A": 2.8,
+          "partner_mode": "viral",
+          "partner_organism": "Human alphaherpesvirus 1 strain 17",
+          "partner_desc": "mrna export factor",
+          "n_resolved": 359,
+          "n_contact_4p5A": 23,
+          "n_proximal_4p5_8p0A": 30,
+          "n_gt8A": 306,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "SUMO1",
+        "uniprot": "P63165",
+        "protein_name": "Small ubiquitin-related modifier 1 (SUMO-1) (GAP-modifying protein 1) (GMP1) (SMT3 homolog 3) (Sentrin) (Ubiquitin-homology domain protein PIC1) (Ubiquitin-like protein SMT3C) (Smt3C) (Ubiquitin-like protein UBL1)",
+        "aa_length": 101,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6JXU",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human alphaherpesvirus 1",
+          "partner_desc": "viral protein",
+          "n_resolved": 77,
+          "n_contact_4p5A": 12,
+          "n_proximal_4p5_8p0A": 20,
+          "n_gt8A": 45,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "SUMO2",
+        "uniprot": "P61956",
+        "protein_name": "Small ubiquitin-related modifier 2 (SUMO-2) (HSMT3) (SMT3 homolog 2) (SUMO-3) (Sentrin-2) (Ubiquitin-like protein SMT3B) (Smt3B)",
+        "aa_length": 95,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6JXW",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human alphaherpesvirus 1",
+          "partner_desc": "sls4-sim from ubiquitin e3 ligase icp0",
+          "n_resolved": 77,
+          "n_contact_4p5A": 16,
+          "n_proximal_4p5_8p0A": 17,
+          "n_gt8A": 44,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TMPRSS2",
+        "uniprot": "O15393",
+        "protein_name": "Transmembrane protease serine 2 (EC 3.4.21.122) (Serine protease 10) [Cleaved into: Transmembrane protease serine 2 non-catalytic chain; Transmembrane protease serine 2 catalytic chain]",
+        "aa_length": 492,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9Z3J",
+          "resolution_A": 2.8,
+          "partner_mode": "viral",
+          "partner_organism": "Human coronavirus NL63",
+          "partner_desc": "hcov-nl63 s2' peptide",
+          "n_resolved": 341,
+          "n_contact_4p5A": 25,
+          "n_proximal_4p5_8p0A": 41,
+          "n_gt8A": 275,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TOMM70",
+        "uniprot": "O94826",
+        "protein_name": "Mitochondrial import receptor subunit TOM70 (Mitochondrial precursor proteins import receptor) (Translocase of outer membrane 70 kDa subunit) (Translocase of outer mitochondrial membrane protein 70)",
+        "aa_length": 608,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7DHG",
+          "resolution_A": 2.2,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "orf9b protein",
+          "n_resolved": 470,
+          "n_contact_4p5A": 47,
+          "n_proximal_4p5_8p0A": 101,
+          "n_gt8A": 322,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TP53",
+        "uniprot": "P04637",
+        "protein_name": "Cellular tumor antigen p53 (Antigen NY-CO-13) (Phosphoprotein p53) (Tumor suppressor p53)",
+        "aa_length": 393,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4XR8",
+          "resolution_A": 2.25,
+          "partner_mode": "viral",
+          "partner_organism": "Human papillomavirus 16",
+          "partner_desc": "protein e6",
+          "n_resolved": 199,
+          "n_contact_4p5A": 32,
+          "n_proximal_4p5_8p0A": 51,
+          "n_gt8A": 116,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TRAF3",
+        "uniprot": "Q13114",
+        "protein_name": "TNF receptor-associated factor 3 (EC 2.3.2.27) (CD40 receptor-associated factor 1) (CRAF1) (CD40-binding protein) (CD40BP) (LMP1-associated protein 1) (LAP1) (RING-type E3 ubiquitin transferase TRAF3)",
+        "aa_length": 568,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8T5P",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "orf3a protein",
+          "n_resolved": 190,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 21,
+          "n_gt8A": 154,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TSG101",
+        "uniprot": "Q99816",
+        "protein_name": "Tumor susceptibility gene 101 protein (ESCRT-I complex subunit TSG101)",
+        "aa_length": 390,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7NLC",
+          "resolution_A": 1.4,
+          "partner_mode": "viral",
+          "partner_organism": "Paslahepevirus balayani",
+          "partner_desc": "protein orf3",
+          "n_resolved": 144,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 16,
+          "n_gt8A": 111,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "UBE3A",
+        "uniprot": "Q05086",
+        "protein_name": "Ubiquitin-protein ligase E3A (EC 2.3.2.26) (E6AP ubiquitin-protein ligase) (HECT-type ubiquitin transferase E3A) (Human papillomavirus E6-associated protein) (Oncogenic protein-associated protein E6-AP) (Renal carcinoma antigen NY-REN-54)",
+        "aa_length": 875,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8JRN",
+          "resolution_A": 2.6,
+          "partner_mode": "viral",
+          "partner_organism": "Human papillomavirus 16",
+          "partner_desc": "protein e6",
+          "n_resolved": 689,
+          "n_contact_4p5A": 43,
+          "n_proximal_4p5_8p0A": 59,
+          "n_gt8A": 587,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "UNG",
+        "uniprot": "P13051",
+        "protein_name": "Uracil-DNA glycosylase (UDG) (EC 3.2.2.27)",
+        "aa_length": 313,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5JK7",
+          "resolution_A": 3.49,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus type 1 (NEW YORK-5 ISOLATE)",
+          "partner_desc": "protein vpr",
+          "n_resolved": 221,
+          "n_contact_4p5A": 26,
+          "n_proximal_4p5_8p0A": 31,
+          "n_gt8A": 164,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "USP7",
+        "uniprot": "Q93009",
+        "protein_name": "Ubiquitin C-terminal hydrolase 7 (EC 3.4.19.12) (Deubiquitinating enzyme 7) (Herpesvirus-associated ubiquitin-specific protease) (Ubiquitin thioesterase 7) (Ubiquitin-specific-processing protease 7)",
+        "aa_length": 1102,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4YSI",
+          "resolution_A": 1.02,
+          "partner_mode": "viral",
+          "partner_organism": "Human gammaherpesvirus 8",
+          "partner_desc": "ser-pro-gly-glu-gly-pro-ser-gly",
+          "n_resolved": 138,
+          "n_contact_4p5A": 14,
+          "n_proximal_4p5_8p0A": 17,
+          "n_gt8A": 107,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "VLDLR",
+        "uniprot": "P98155",
+        "protein_name": "Very low-density lipoprotein receptor (VLDL receptor) (VLDL-R)",
+        "aa_length": 873,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9DQZ",
+          "resolution_A": 2.9,
+          "partner_mode": "viral",
+          "partner_organism": "Western equine encephalitis virus",
+          "partner_desc": "capsid protein",
+          "n_resolved": 78,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 27,
+          "n_gt8A": 33,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "WDR5",
+        "uniprot": "P61964",
+        "protein_name": "WD repeat-containing protein 5 (BMP2-induced 3-kb gene protein)",
+        "aa_length": 334,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7BCY",
+          "resolution_A": 1.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human herpesvirus 8 type M",
+          "partner_desc": "orf 73",
+          "n_resolved": 304,
+          "n_contact_4p5A": 25,
+          "n_proximal_4p5_8p0A": 48,
+          "n_gt8A": 231,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "XRCC5",
+        "uniprot": "P13010",
+        "protein_name": "DNA repair protein Ku80 (EC 4.2.99.18) (EC 5.6.2.4) (86 kDa subunit of Ku antigen) (ATP-dependent DNA helicase 2 subunit 2) (ATP-dependent DNA helicase II 80 kDa subunit) (CTC box-binding factor 85 kDa subunit) (CTC85) (CTCBF) (DNA repair protein XRCC5) (Ku80) (Ku86) (Lupus Ku autoantigen protein p86) (Nuclear factor IV) (Thyroid-lupus autoantigen) (TLAA) (X-ray repair complementing defective repair in Chinese hamster cells 5 (double-strand-break rejoining)) (X-ray repair cross-complementing protein 5)",
+        "aa_length": 732,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8AG4",
+          "resolution_A": 2.46,
+          "partner_mode": "viral",
+          "partner_organism": "Vaccinia virus Western Reserve",
+          "partner_desc": "protein c10",
+          "n_resolved": 537,
+          "n_contact_4p5A": 29,
+          "n_proximal_4p5_8p0A": 44,
+          "n_gt8A": 464,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "YWHAZ",
+        "uniprot": "P63104",
+        "protein_name": "14-3-3 protein zeta/delta (Protein kinase C inhibitor protein 1) (KCIP-1)",
+        "aa_length": 245,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7ZIT",
+          "resolution_A": 1.79,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "nucleoprotein",
+          "n_resolved": 230,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 33,
+          "n_gt8A": 179,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ZMYND11",
+        "uniprot": "Q15326",
+        "protein_name": "Zinc finger MYND domain-containing protein 11 (Adenovirus 5 E1A-binding protein) (Bone morphogenetic protein receptor-associated molecule 1) (Protein BS69)",
+        "aa_length": 602,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5HDA",
+          "resolution_A": 2.39,
+          "partner_mode": "viral",
+          "partner_organism": "Human herpesvirus 4 strain B95-8",
+          "partner_desc": "epstein-barr nuclear antigen 2",
+          "n_resolved": 121,
+          "n_contact_4p5A": 12,
+          "n_proximal_4p5_8p0A": 17,
+          "n_gt8A": 92,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ZYG11B",
+        "uniprot": "Q9C0D3",
+        "protein_name": "Protein zyg-11 homolog B",
+        "aa_length": 744,
+        "arm": "Hijacked_Cellular_Hub",
+        "keywords": [
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9BIE",
+          "resolution_A": 3.4,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "putative orf10 protein",
+          "n_resolved": 721,
+          "n_contact_4p5A": 28,
+          "n_proximal_4p5_8p0A": 46,
+          "n_gt8A": 647,
+          "used_assembly1": false
+        }
+      }
+    ],
+    "Viral_Entry_Receptor": [
+      {
+        "gene": "ACE2",
+        "uniprot": "Q9BYF1",
+        "protein_name": "Angiotensin-converting enzyme 2 (EC 3.4.17.23) (Angiotensin-converting enzyme homolog) (ACEH) (Angiotensin-converting enzyme-related carboxypeptidase) (ACE-related carboxypeptidase) (EC 3.4.17.-) (Metalloprotease MPROT15) [Cleaved into: Processed angiotensin-converting enzyme 2]",
+        "aa_length": 805,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8XSF",
+          "resolution_A": 2.16,
+          "partner_mode": "viral",
+          "partner_organism": "Severe acute respiratory syndrome coronavirus 2",
+          "partner_desc": "spike protein s1",
+          "n_resolved": 596,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 29,
+          "n_gt8A": 549,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ANPEP",
+        "uniprot": "P15144",
+        "protein_name": "Aminopeptidase N (AP-N) (hAPN) (EC 3.4.11.2) (Alanyl aminopeptidase) (Aminopeptidase M) (AP-M) (Microsomal aminopeptidase) (Myeloid plasma membrane glycoprotein CD13) (gp150) (CD antigen CD13)",
+        "aa_length": 967,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6U7G",
+          "resolution_A": 2.35,
+          "partner_mode": "viral",
+          "partner_organism": "Human coronavirus 229E",
+          "partner_desc": "spike protein",
+          "n_resolved": 900,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 22,
+          "n_gt8A": 861,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CD4",
+        "uniprot": "P01730",
+        "protein_name": "T-cell surface glycoprotein CD4 (T-cell surface antigen T4/Leu-3) (CD antigen CD4)",
+        "aa_length": 458,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9OAJ",
+          "resolution_A": 2.91,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "envelope glycoprotein gp120",
+          "n_resolved": 98,
+          "n_contact_4p5A": 22,
+          "n_proximal_4p5_8p0A": 21,
+          "n_gt8A": 55,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CD46",
+        "uniprot": "P15529",
+        "protein_name": "Membrane cofactor protein (TLX) (Trophoblast leukocyte common antigen) (CD antigen CD46)",
+        "aa_length": 392,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8QK3",
+          "resolution_A": 3.2,
+          "partner_mode": "viral",
+          "partner_organism": "Human adenovirus 11",
+          "partner_desc": "fiber protein",
+          "n_resolved": 126,
+          "n_contact_4p5A": 22,
+          "n_proximal_4p5_8p0A": 32,
+          "n_gt8A": 72,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CD55",
+        "uniprot": "P08174",
+        "protein_name": "Complement decay-accelerating factor (CD antigen CD55)",
+        "aa_length": 381,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7VY6",
+          "resolution_A": 3.02,
+          "partner_mode": "viral",
+          "partner_organism": "Coxsackievirus B3",
+          "partner_desc": "capsid protein vp4",
+          "n_resolved": 121,
+          "n_contact_4p5A": 17,
+          "n_proximal_4p5_8p0A": 17,
+          "n_gt8A": 87,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CD80",
+        "uniprot": "P33681",
+        "protein_name": "T-lymphocyte activation antigen CD80 (Activation B7-1 antigen) (BB1) (CTLA-4 counter-receptor B7.1) (B7) (CD antigen CD80)",
+        "aa_length": 288,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8FXW",
+          "resolution_A": 2.7,
+          "partner_mode": "viral",
+          "partner_organism": "Cowpox virus (Brighton Red)",
+          "partner_desc": "cpxv040 protein",
+          "n_resolved": 106,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 16,
+          "n_gt8A": 72,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CD86",
+        "uniprot": "P42081",
+        "protein_name": "T-lymphocyte activation antigen CD86 (Activation B7-2 antigen) (B70) (BU63) (CTLA-4 counter-receptor B7.2) (FUN-1) (CD antigen CD86)",
+        "aa_length": 329,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8HXB",
+          "resolution_A": 2.7,
+          "partner_mode": "viral",
+          "partner_organism": "Monkeypox virus",
+          "partner_desc": "nfkb inhibitor",
+          "n_resolved": 106,
+          "n_contact_4p5A": 21,
+          "n_proximal_4p5_8p0A": 28,
+          "n_gt8A": 57,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CDHR3",
+        "uniprot": "Q6ZTQ4",
+        "protein_name": "Cadherin-related family member 3 (Cadherin-like protein 28)",
+        "aa_length": 885,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6PSF",
+          "resolution_A": 3.5,
+          "partner_mode": "viral",
+          "partner_organism": "Rhinovirus C",
+          "partner_desc": "capsid protein vp4",
+          "n_resolved": 108,
+          "n_contact_4p5A": 24,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 59,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CR2",
+        "uniprot": "P20023",
+        "protein_name": "Complement receptor type 2 (Cr2) (Complement C3d receptor) (Epstein-Barr virus receptor) (EBV receptor) (CD antigen CD21)",
+        "aa_length": 1033,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8ZNI",
+          "resolution_A": 3.29,
+          "partner_mode": "viral",
+          "partner_organism": "human gammaherpesvirus 4",
+          "partner_desc": "bllf1",
+          "n_resolved": 120,
+          "n_contact_4p5A": 21,
+          "n_proximal_4p5_8p0A": 28,
+          "n_gt8A": 71,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CXADR",
+        "uniprot": "P78310",
+        "protein_name": "Coxsackievirus and adenovirus receptor (CAR) (hCAR) (CVB3-binding protein) (Coxsackievirus B-adenovirus receptor) (HCVADR)",
+        "aa_length": 365,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "2J12",
+          "resolution_A": 1.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human adenovirus D37",
+          "partner_desc": "fiber protein",
+          "n_resolved": 120,
+          "n_contact_4p5A": 24,
+          "n_proximal_4p5_8p0A": 23,
+          "n_gt8A": 73,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "EFNB2",
+        "uniprot": "P52799",
+        "protein_name": "Ephrin-B2 (EPH-related receptor tyrosine kinase ligand 5) (LERK-5) (HTK ligand) (HTK-L)",
+        "aa_length": 333,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4UF7",
+          "resolution_A": 1.7,
+          "partner_mode": "viral",
+          "partner_organism": "Ghana virus",
+          "partner_desc": "glycoprotein",
+          "n_resolved": 137,
+          "n_contact_4p5A": 37,
+          "n_proximal_4p5_8p0A": 35,
+          "n_gt8A": 65,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "EPHA2",
+        "uniprot": "P29317",
+        "protein_name": "Ephrin type-A receptor 2 (EC 2.7.10.1) (Epithelial cell kinase) (Tyrosine-protein kinase receptor ECK)",
+        "aa_length": 976,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7B7N",
+          "resolution_A": 2.69,
+          "partner_mode": "viral",
+          "partner_organism": "Human gammaherpesvirus 8",
+          "partner_desc": "envelope glycoprotein l",
+          "n_resolved": 158,
+          "n_contact_4p5A": 24,
+          "n_proximal_4p5_8p0A": 27,
+          "n_gt8A": 107,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "F11R",
+        "uniprot": "Q9Y624",
+        "protein_name": "Junctional adhesion molecule A (JAM-A) (Junctional adhesion molecule 1) (JAM-1) (Platelet F11 receptor) (Platelet adhesion molecule 1) (PAM-1) (CD antigen CD321)",
+        "aa_length": 299,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4ODB",
+          "resolution_A": 3.2,
+          "partner_mode": "viral",
+          "partner_organism": "Mammalian orthoreovirus 1 Lang",
+          "partner_desc": "outer capsid protein sigma-1",
+          "n_resolved": 102,
+          "n_contact_4p5A": 23,
+          "n_proximal_4p5_8p0A": 18,
+          "n_gt8A": 61,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ICAM1",
+        "uniprot": "P05362",
+        "protein_name": "Intercellular adhesion molecule 1 (ICAM-1) (Major group rhinovirus receptor) (CD antigen CD54)",
+        "aa_length": 532,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7BG7",
+          "resolution_A": 2.4,
+          "partner_mode": "viral",
+          "partner_organism": "rhinovirus B14",
+          "partner_desc": "genome polyprotein",
+          "n_resolved": 84,
+          "n_contact_4p5A": 21,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 38,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "NECTIN1",
+        "uniprot": "Q15223",
+        "protein_name": "Nectin-1 (Herpes virus entry mediator C) (Herpesvirus entry mediator C) (HveC) (Herpesvirus Ig-like receptor) (HIgR) (Nectin cell adhesion molecule 1) (Poliovirus receptor-related protein 1) (CD antigen CD111)",
+        "aa_length": 517,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4MYW",
+          "resolution_A": 3.19,
+          "partner_mode": "viral",
+          "partner_organism": "Human herpesvirus 2 strain 333",
+          "partner_desc": "envelope glycoprotein d",
+          "n_resolved": 303,
+          "n_contact_4p5A": 41,
+          "n_proximal_4p5_8p0A": 53,
+          "n_gt8A": 209,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "NECTIN4",
+        "uniprot": "Q96NY8",
+        "protein_name": "Nectin-4 (Ig superfamily receptor LNIR) (Nectin cell adhesion molecule 4) (Poliovirus receptor-related protein 4) [Cleaved into: Processed poliovirus receptor-related protein 4]",
+        "aa_length": 510,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4GJT",
+          "resolution_A": 3.1,
+          "partner_mode": "viral",
+          "partner_organism": "Measles virus strain Ichinose-B95a",
+          "partner_desc": "hemagglutinin glycoprotein",
+          "n_resolved": 114,
+          "n_contact_4p5A": 33,
+          "n_proximal_4p5_8p0A": 21,
+          "n_gt8A": 60,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "NPC1",
+        "uniprot": "O15118",
+        "protein_name": "NPC intracellular cholesterol transporter 1 (Niemann-Pick C1 protein)",
+        "aa_length": 1278,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5F1B",
+          "resolution_A": 2.3,
+          "partner_mode": "viral",
+          "partner_organism": "Ebola virus - Zaire (1995)",
+          "partner_desc": "gp2",
+          "n_resolved": 215,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 9,
+          "n_gt8A": 191,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "SCARB2",
+        "uniprot": "Q14108",
+        "protein_name": "Lysosome membrane protein 2 (85 kDa lysosomal membrane sialoglycoprotein) (LGP85) (CD36 antigen-like 2) (Lysosome membrane protein II) (LIMP II) (Scavenger receptor class B member 2) (CD antigen CD36)",
+        "aa_length": 478,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6I2K",
+          "resolution_A": 3.4,
+          "partner_mode": "viral",
+          "partner_organism": "Enterovirus A71",
+          "partner_desc": "polyprotein",
+          "n_resolved": 392,
+          "n_contact_4p5A": 15,
+          "n_proximal_4p5_8p0A": 13,
+          "n_gt8A": 364,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "SLC10A1",
+        "uniprot": "Q14973",
+        "protein_name": "Hepatic sodium/bile acid cotransporter (Cell growth-inhibiting gene 29 protein) (Na(+)/bile acid cotransporter) (Na(+)/taurocholate transport protein) (Sodium/taurocholate cotransporting polypeptide) (NTCP) (Solute carrier family 10 member 1) (SLC10A1)",
+        "aa_length": 349,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8HRX",
+          "resolution_A": 2.89,
+          "partner_mode": "viral",
+          "partner_organism": "Hepatitis B virus",
+          "partner_desc": "pres1 protein (fragment)",
+          "n_resolved": 302,
+          "n_contact_4p5A": 54,
+          "n_proximal_4p5_8p0A": 58,
+          "n_gt8A": 190,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TFRC",
+        "uniprot": "P02786",
+        "protein_name": "Transferrin receptor protein 1 (TR) (TfR) (TfR1) (Trfr) (T9) (Transferrin receptor 1) (p90) (CD antigen CD71) [Cleaved into: Transferrin receptor protein 1, serum form (sTfR)]",
+        "aa_length": 760,
+        "arm": "Viral_Entry_Receptor",
+        "keywords": [
+          "KW-0945",
+          "KW-1183"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3KAS",
+          "resolution_A": 2.4,
+          "partner_mode": "viral",
+          "partner_organism": "Mammarenavirus machupoense",
+          "partner_desc": "glycoprotein",
+          "n_resolved": 633,
+          "n_contact_4p5A": 24,
+          "n_proximal_4p5_8p0A": 26,
+          "n_gt8A": 583,
+          "used_assembly1": false
+        }
+      }
+    ],
+    "Antiviral_Effector_Sensor": [
+      {
+        "gene": "APOBEC3B",
+        "uniprot": "Q9UH17",
+        "protein_name": "DNA dC->dU-editing enzyme APOBEC-3B (A3B) (EC 3.5.4.38) (Phorbolin-1-related protein) (Phorbolin-2/3)",
+        "aa_length": 382,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7RW6",
+          "resolution_A": 2.55,
+          "partner_mode": "viral",
+          "partner_organism": "human gammaherpesvirus 4",
+          "partner_desc": "maltose/maltodextrin-binding periplasmic protein,r",
+          "n_resolved": 175,
+          "n_contact_4p5A": 21,
+          "n_proximal_4p5_8p0A": 22,
+          "n_gt8A": 132,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "APOBEC3G",
+        "uniprot": "Q9HC16",
+        "protein_name": "DNA dC->dU-editing enzyme APOBEC-3G (EC 3.5.4.38) (APOBEC-related cytidine deaminase) (APOBEC-related protein) (ARCD) (APOBEC-related protein 9) (ARP-9) (CEM-15) (CEM15) (Deoxycytidine deaminase) (A3G)",
+        "aa_length": 384,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8J62",
+          "resolution_A": 2.5,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "viral infectivity factor",
+          "n_resolved": 175,
+          "n_contact_4p5A": 29,
+          "n_proximal_4p5_8p0A": 34,
+          "n_gt8A": 112,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "APOBEC3H",
+        "uniprot": "Q6NTF7",
+        "protein_name": "DNA dC->dU-editing enzyme APOBEC-3H (EC 3.5.4.38) (APOBEC-related protein 10) (ARP-10) (Apolipoprotein B mRNA-editing enzyme catalytic polypeptide-like 3H) (A3H)",
+        "aa_length": 200,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8FVI",
+          "resolution_A": 3.24,
+          "partner_mode": "viral",
+          "partner_organism": "Human immunodeficiency virus 1",
+          "partner_desc": "virion infectivity factor",
+          "n_resolved": 179,
+          "n_contact_4p5A": 13,
+          "n_proximal_4p5_8p0A": 22,
+          "n_gt8A": 144,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "CGAS",
+        "uniprot": "Q8N884",
+        "protein_name": "Cyclic GMP-AMP synthase (cGAMP synthase) (cGAS) (h-cGAS) (EC 2.7.7.86) (2'3'-cGAMP synthase) (Mab-21 domain-containing protein 1)",
+        "aa_length": 522,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7FTN",
+          "resolution_A": 2.0,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "dna (5'-d(*tp*cp*gp*tp*cp*tp*tp*cp*gp*gp*cp*ap*ap*",
+          "n_resolved": 353,
+          "n_contact_4p5A": 19,
+          "n_proximal_4p5_8p0A": 43,
+          "n_gt8A": 291,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DDX17",
+        "uniprot": "Q92841",
+        "protein_name": "Probable ATP-dependent RNA helicase DDX17 (EC 3.6.4.13) (DEAD box protein 17) (DEAD box protein p72) (DEAD box protein p82) (RNA-dependent helicase p72)",
+        "aa_length": 729,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6UV3",
+          "resolution_A": 1.6,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "125a-oligo2",
+          "n_resolved": 426,
+          "n_contact_4p5A": 26,
+          "n_proximal_4p5_8p0A": 35,
+          "n_gt8A": 365,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DDX21",
+        "uniprot": "Q9NR30",
+        "protein_name": "Nucleolar RNA helicase 2 (EC 3.6.4.13) (DEAD box protein 21) (Gu-alpha) (Nucleolar RNA helicase Gu) (Nucleolar RNA helicase II) (RH II/Gu)",
+        "aa_length": 783,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6L5N",
+          "resolution_A": 2.24,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "poly(u)-15mer",
+          "n_resolved": 376,
+          "n_contact_4p5A": 35,
+          "n_proximal_4p5_8p0A": 40,
+          "n_gt8A": 301,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "DHX58",
+        "uniprot": "Q96C10",
+        "protein_name": "ATP-dependent RNA helicase DHX58 (EC 3.6.4.13) (ATP-dependent helicase LGP2) (Protein D11Lgp2 homolog) (RIG-I-like receptor 3) (RLR-3) (RIG-I-like receptor LGP2) (RLR)",
+        "aa_length": 678,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9LOV",
+          "resolution_A": 3.07,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (45-mer)",
+          "n_resolved": 658,
+          "n_contact_4p5A": 66,
+          "n_proximal_4p5_8p0A": 80,
+          "n_gt8A": 512,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IFIH1",
+        "uniprot": "Q9BYX4",
+        "protein_name": "Interferon-induced helicase C domain-containing protein 1 (EC 3.6.4.13) (Clinically amyopathic dermatomyositis autoantigen 140 kDa) (CADM-140 autoantigen) (Helicase with 2 CARD domains) (Helicard) (Interferon-induced with helicase C domain protein 1) (Melanoma differentiation-associated protein 5) (MDA-5) (Murabutide down-regulated protein) (RIG-I-like receptor 2) (RLR-2) (RNA helicase-DEAD box protein 116)",
+        "aa_length": 1025,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9LOV",
+          "resolution_A": 3.07,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (45-mer)",
+          "n_resolved": 675,
+          "n_contact_4p5A": 70,
+          "n_proximal_4p5_8p0A": 85,
+          "n_gt8A": 520,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IFIT1",
+        "uniprot": "P09914",
+        "protein_name": "Antiviral innate immune response effector IFIT1 (IFIT-1) (Interferon-induced 56 kDa protein) (IFI-56K) (P56) (Interferon-induced protein with tetratricopeptide repeats 1)",
+        "aa_length": 478,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "6C6K",
+          "resolution_A": 2.54,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (5'-r((m7g)*p*ap*up*ap*gp*gp*cp*gp*gp*cp*g)-3'",
+          "n_resolved": 459,
+          "n_contact_4p5A": 54,
+          "n_proximal_4p5_8p0A": 92,
+          "n_gt8A": 313,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IFIT5",
+        "uniprot": "Q13325",
+        "protein_name": "Interferon-induced protein with tetratricopeptide repeats 5 (IFIT-5) (Interferon-induced 58 kDa protein) (Retinoic acid- and interferon-inducible 58 kDa protein) (P58)",
+        "aa_length": 482,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4HOR",
+          "resolution_A": 1.86,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (5'-r(*(ctp)p*cp*cp*cp*c)-3')",
+          "n_resolved": 482,
+          "n_contact_4p5A": 33,
+          "n_proximal_4p5_8p0A": 57,
+          "n_gt8A": 392,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IFNG",
+        "uniprot": "P01579",
+        "protein_name": "Interferon gamma (IFN-gamma) (Immune interferon)",
+        "aa_length": 166,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3BES",
+          "resolution_A": 2.2,
+          "partner_mode": "viral",
+          "partner_organism": "Ectromelia virus",
+          "partner_desc": "interferon-gamma binding protein c4r",
+          "n_resolved": 132,
+          "n_contact_4p5A": 16,
+          "n_proximal_4p5_8p0A": 13,
+          "n_gt8A": 103,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "IRF3",
+        "uniprot": "Q14653",
+        "protein_name": "Interferon regulatory factor 3 (IRF-3)",
+        "aa_length": 427,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5JEO",
+          "resolution_A": 1.72,
+          "partner_mode": "viral",
+          "partner_organism": "Rotavirus A",
+          "partner_desc": "rotavirus nsp1 peptide",
+          "n_resolved": 234,
+          "n_contact_4p5A": 18,
+          "n_proximal_4p5_8p0A": 20,
+          "n_gt8A": 196,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "ISG15",
+        "uniprot": "P05161",
+        "protein_name": "Ubiquitin-like protein ISG15 (Interferon-induced 15 kDa protein) (Interferon-induced 17 kDa protein) (IP17) (Ubiquitin cross-reactive protein) (hUCRP)",
+        "aa_length": 165,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "3RT3",
+          "resolution_A": 2.01,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza B virus (B/Lee/1940)",
+          "partner_desc": "non-structural protein 1",
+          "n_resolved": 153,
+          "n_contact_4p5A": 12,
+          "n_proximal_4p5_8p0A": 13,
+          "n_gt8A": 128,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "OAS1",
+        "uniprot": "P00973",
+        "protein_name": "2'-5'-oligoadenylate synthase 1 ((2-5')oligo(A) synthase 1) (2-5A synthase 1) (EC 2.7.7.84) (E18/E16) (p46/p42 OAS)",
+        "aa_length": 400,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4IG8",
+          "resolution_A": 2.7,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (5'-r(*gp*cp*ap*up*ap*ap*ap*gp*gp*up*cp*ap*ap*",
+          "n_resolved": 338,
+          "n_contact_4p5A": 37,
+          "n_proximal_4p5_8p0A": 48,
+          "n_gt8A": 253,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "OAS3",
+        "uniprot": "Q9Y6K5",
+        "protein_name": "2'-5'-oligoadenylate synthase 3 ((2-5')oligo(A) synthase 3) (2-5A synthase 3) (EC 2.7.7.84) (p100 OAS) (p100OAS)",
+        "aa_length": 1087,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4S3N",
+          "resolution_A": 2.0,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (5'-r(*up*up*cp*ap*up*ap*ap*ap*gp*gp*up*cp*ap*",
+          "n_resolved": 343,
+          "n_contact_4p5A": 29,
+          "n_proximal_4p5_8p0A": 44,
+          "n_gt8A": 270,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "RIGI",
+        "uniprot": "O95786",
+        "protein_name": "Antiviral innate immune response receptor RIG-I (ATP-dependent RNA helicase DDX58) (EC 3.6.4.13) (DEAD box protein 58) (RIG-I-like receptor 1) (RLR-1) (RNA sensor RIG-I) (Retinoic acid-inducible gene 1 protein) (RIG-1) (Retinoic acid-inducible gene I protein) (RIG-I)",
+        "aa_length": 925,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "9KU4",
+          "resolution_A": 2.4,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (60-mer)",
+          "n_resolved": 675,
+          "n_contact_4p5A": 58,
+          "n_proximal_4p5_8p0A": 83,
+          "n_gt8A": 534,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "RNASEL",
+        "uniprot": "Q05823",
+        "protein_name": "2-5A-dependent ribonuclease (2-5A-dependent RNase) (EC 3.1.26.-) (Ribonuclease 4) (Ribonuclease L) (RNase L)",
+        "aa_length": 741,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "4OAV",
+          "resolution_A": 2.1,
+          "partner_mode": "nucleic_acid",
+          "partner_organism": "Viral_Nucleic_Acid_Mimic",
+          "partner_desc": "rna (5'-r(p*(po4)p*(po4)p*ap*ap*ap*ap*(po4))-2')",
+          "n_resolved": 677,
+          "n_contact_4p5A": 33,
+          "n_proximal_4p5_8p0A": 58,
+          "n_gt8A": 586,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "STAT1",
+        "uniprot": "P42224",
+        "protein_name": "Signal transducer and activator of transcription 1-alpha/beta (Transcription factor ISGF-3 components p91/p84)",
+        "aa_length": 750,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7NUF",
+          "resolution_A": 2.0,
+          "partner_mode": "viral",
+          "partner_organism": "Vaccinia virus WR",
+          "partner_desc": "uncharacterized protein 18",
+          "n_resolved": 522,
+          "n_contact_4p5A": 16,
+          "n_proximal_4p5_8p0A": 25,
+          "n_gt8A": 481,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "STAT2",
+        "uniprot": "P52630",
+        "protein_name": "Signal transducer and activator of transcription 2 (p113)",
+        "aa_length": 851,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "8T12",
+          "resolution_A": 3.34,
+          "partner_mode": "viral",
+          "partner_organism": "dengue virus type 2",
+          "partner_desc": "non-structural protein 5",
+          "n_resolved": 467,
+          "n_contact_4p5A": 36,
+          "n_proximal_4p5_8p0A": 41,
+          "n_gt8A": 390,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TRIM25",
+        "uniprot": "Q14258",
+        "protein_name": "E3 ubiquitin/ISG15 ligase TRIM25 (EC 6.3.2.n3) (Estrogen-responsive finger protein) (RING finger protein 147) (RING-type E3 ubiquitin transferase) (EC 2.3.2.27) (RING-type E3 ubiquitin transferase TRIM25) (Tripartite motif-containing protein 25) (Ubiquitin/ISG15-conjugating enzyme TRIM25) (Zinc finger protein 147)",
+        "aa_length": 630,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051",
+          "KW-0945"
+        ],
+        "verified_pdb": {
+          "pdb_id": "5NT1",
+          "resolution_A": 2.82,
+          "partner_mode": "viral",
+          "partner_organism": "Influenza A virus (A/Puerto Rico/8/1934(H1N1))",
+          "partner_desc": "non-structural protein 1",
+          "n_resolved": 173,
+          "n_contact_4p5A": 20,
+          "n_proximal_4p5_8p0A": 28,
+          "n_gt8A": 125,
+          "used_assembly1": false
+        }
+      },
+      {
+        "gene": "TRIM7",
+        "uniprot": "Q9C029",
+        "protein_name": "E3 ubiquitin-protein ligase TRIM7 (EC 2.3.2.27) (Glycogenin-interacting protein) (RING finger protein 90) (Tripartite motif-containing protein 7)",
+        "aa_length": 511,
+        "arm": "Antiviral_Effector_Sensor",
+        "keywords": [
+          "KW-0051"
+        ],
+        "verified_pdb": {
+          "pdb_id": "7W0Q",
+          "resolution_A": 1.1,
+          "partner_mode": "viral",
+          "partner_organism": "Coxsackievirus",
+          "partner_desc": "peptide",
+          "n_resolved": 173,
+          "n_contact_4p5A": 16,
+          "n_proximal_4p5_8p0A": 28,
+          "n_gt8A": 129,
+          "used_assembly1": false
+        }
+      }
+    ]
+  }
+}

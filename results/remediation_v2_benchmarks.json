@@ -1,0 +1,2777 @@
+{
+  "neutral_indel_calibration": {
+    "walrus": {
+      "total_codons": 6249,
+      "tests": {
+        "fel_div_q": {
+          "fp": 0,
+          "fpr_pct": 0.0,
+          "fwer_genes": 0,
+          "fwer_pct": 0.0
+        },
+        "meme_div_q": {
+          "fp": 8,
+          "fpr_pct": 0.128,
+          "fwer_genes": 6,
+          "fwer_pct": 24.0
+        },
+        "rate_2test_q": {
+          "fp": 6,
+          "fpr_pct": 0.096,
+          "fwer_genes": 4,
+          "fwer_pct": 16.0
+        },
+        "exch_raw_q": {
+          "fp": 582,
+          "fpr_pct": 9.3135,
+          "fwer_genes": 24,
+          "fwer_pct": 96.0
+        },
+        "simes3_raw_q": {
+          "fp": 156,
+          "fpr_pct": 2.4964,
+          "fwer_genes": 23,
+          "fwer_pct": 92.0
+        },
+        "exch_sidak210_q": {
+          "fp": 11,
+          "fpr_pct": 0.176,
+          "fwer_genes": 10,
+          "fwer_pct": 40.0
+        },
+        "simes3_sidak210_q": {
+          "fp": 13,
+          "fpr_pct": 0.208,
+          "fwer_genes": 10,
+          "fwer_pct": 40.0
+        }
+      }
+    },
+    "mafft": {
+      "total_codons": 6253,
+      "tests": {
+        "fel_div_q": {
+          "fp": 0,
+          "fpr_pct": 0.0,
+          "fwer_genes": 0,
+          "fwer_pct": 0.0
+        },
+        "meme_div_q": {
+          "fp": 30,
+          "fpr_pct": 0.4798,
+          "fwer_genes": 11,
+          "fwer_pct": 44.0
+        },
+        "rate_2test_q": {
+          "fp": 20,
+          "fpr_pct": 0.3198,
+          "fwer_genes": 9,
+          "fwer_pct": 36.0
+        },
+        "exch_raw_q": {
+          "fp": 666,
+          "fpr_pct": 10.6509,
+          "fwer_genes": 24,
+          "fwer_pct": 96.0
+        },
+        "simes3_raw_q": {
+          "fp": 224,
+          "fpr_pct": 3.5823,
+          "fwer_genes": 22,
+          "fwer_pct": 88.0
+        },
+        "exch_sidak210_q": {
+          "fp": 38,
+          "fpr_pct": 0.6077,
+          "fwer_genes": 9,
+          "fwer_pct": 36.0
+        },
+        "simes3_sidak210_q": {
+          "fp": 54,
+          "fpr_pct": 0.8636,
+          "fwer_genes": 14,
+          "fwer_pct": 56.0
+        }
+      }
+    },
+    "walrus_sprime_shrinkage_0p5": {
+      "total_codons": 6249,
+      "strict_changing_fp": 0,
+      "strict_changing_fpr_pct": 0.0,
+      "strict_changing_fwer_genes": 0,
+      "strict_conserved_fp": 0,
+      "strict_conserved_fpr_pct": 0.0,
+      "marginal_changing_fp": 31,
+      "marginal_changing_fpr_pct": 0.4961
+    },
+    "mafft_vs_walrus_fisher": {
+      "fel_div_q": {
+        "mafft_vs_walrus_or": null,
+        "fisher_p_two_sided": 1.0
+      },
+      "meme_div_q": {
+        "mafft_vs_walrus_or": 3.761,
+        "fisher_p_two_sided": 0.00046309152343336143
+      },
+      "rate_2test_q": {
+        "mafft_vs_walrus_or": 3.339,
+        "fisher_p_two_sided": 0.00928418190655789
+      },
+      "exch_raw_q": {
+        "mafft_vs_walrus_or": 1.161,
+        "fisher_p_two_sided": 0.013255287151371559
+      },
+      "simes3_raw_q": {
+        "mafft_vs_walrus_or": 1.451,
+        "fisher_p_two_sided": 0.00046778953189398955
+      },
+      "exch_sidak210_q": {
+        "mafft_vs_walrus_or": 3.467,
+        "fisher_p_two_sided": 0.00013792885434765588
+      },
+      "simes3_sidak210_q": {
+        "mafft_vs_walrus_or": 4.179,
+        "fisher_p_two_sided": 4.1773467173389065e-07
+      }
+    },
+    "replicates": [
+      {
+        "gene_template": "TRIM5",
+        "walrus_codons": 260,
+        "mafft_codons": 255,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 7,
+        "mafft_simes3_raw_fp": 8,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "MX1",
+        "walrus_codons": 275,
+        "mafft_codons": 274,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 3,
+        "walrus_rate_2test_fp": 1,
+        "mafft_rate_2test_fp": 4,
+        "walrus_simes3_raw_fp": 3,
+        "mafft_simes3_raw_fp": 6,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 2
+      },
+      {
+        "gene_template": "APOBEC3G",
+        "walrus_codons": 230,
+        "mafft_codons": 230,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 0,
+        "mafft_simes3_raw_fp": 0,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "APOBEC3H",
+        "walrus_codons": 244,
+        "mafft_codons": 249,
+        "walrus_simes3_sidak210_fp": 2,
+        "mafft_simes3_sidak210_fp": 1,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 4,
+        "mafft_simes3_raw_fp": 1,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "ISG15",
+        "walrus_codons": 213,
+        "mafft_codons": 209,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 9,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 5,
+        "mafft_simes3_raw_fp": 19,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "SAMHD1",
+        "walrus_codons": 268,
+        "mafft_codons": 278,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 2,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 12,
+        "mafft_simes3_raw_fp": 12,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 1
+      },
+      {
+        "gene_template": "STAT2",
+        "walrus_codons": 278,
+        "mafft_codons": 282,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 1,
+        "walrus_rate_2test_fp": 1,
+        "mafft_rate_2test_fp": 1,
+        "walrus_simes3_raw_fp": 1,
+        "mafft_simes3_raw_fp": 1,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "IRF3",
+        "walrus_codons": 284,
+        "mafft_codons": 282,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 4,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 2,
+        "walrus_simes3_raw_fp": 2,
+        "mafft_simes3_raw_fp": 11,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 2
+      },
+      {
+        "gene_template": "TRIM25",
+        "walrus_codons": 273,
+        "mafft_codons": 268,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 3,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 2,
+        "walrus_simes3_raw_fp": 2,
+        "mafft_simes3_raw_fp": 9,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 1
+      },
+      {
+        "gene_template": "BST2",
+        "walrus_codons": 249,
+        "mafft_codons": 234,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 5,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 4,
+        "walrus_simes3_raw_fp": 5,
+        "mafft_simes3_raw_fp": 10,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 7
+      },
+      {
+        "gene_template": "EIF2AK2",
+        "walrus_codons": 263,
+        "mafft_codons": 266,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 1,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 1,
+        "walrus_simes3_raw_fp": 5,
+        "mafft_simes3_raw_fp": 6,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 3
+      },
+      {
+        "gene_template": "OAS1",
+        "walrus_codons": 283,
+        "mafft_codons": 290,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 0,
+        "mafft_simes3_raw_fp": 0,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 2
+      },
+      {
+        "gene_template": "MAVS",
+        "walrus_codons": 275,
+        "mafft_codons": 275,
+        "walrus_simes3_sidak210_fp": 3,
+        "mafft_simes3_sidak210_fp": 3,
+        "walrus_rate_2test_fp": 3,
+        "mafft_rate_2test_fp": 4,
+        "walrus_simes3_raw_fp": 8,
+        "mafft_simes3_raw_fp": 12,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 4
+      },
+      {
+        "gene_template": "NLRP1",
+        "walrus_codons": 267,
+        "mafft_codons": 263,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 1,
+        "mafft_simes3_raw_fp": 6,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 2
+      },
+      {
+        "gene_template": "ACE2",
+        "walrus_codons": 240,
+        "mafft_codons": 237,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 11,
+        "mafft_simes3_raw_fp": 7,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 1
+      },
+      {
+        "gene_template": "DPP4",
+        "walrus_codons": 237,
+        "mafft_codons": 242,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 18,
+        "mafft_simes3_raw_fp": 15,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "CD4",
+        "walrus_codons": 267,
+        "mafft_codons": 268,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 10,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 1,
+        "walrus_simes3_raw_fp": 4,
+        "mafft_simes3_raw_fp": 18,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 3
+      },
+      {
+        "gene_template": "TFRC",
+        "walrus_codons": 277,
+        "mafft_codons": 284,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 9,
+        "walrus_rate_2test_fp": 1,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 1,
+        "mafft_simes3_raw_fp": 18,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "NPC1",
+        "walrus_codons": 263,
+        "mafft_codons": 261,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 4,
+        "mafft_simes3_raw_fp": 0,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "PRDM9",
+        "walrus_codons": 245,
+        "mafft_codons": 246,
+        "walrus_simes3_sidak210_fp": 1,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 13,
+        "mafft_simes3_raw_fp": 15,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 3
+      },
+      {
+        "gene_template": "PPIA",
+        "walrus_codons": 176,
+        "mafft_codons": 176,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 8,
+        "mafft_simes3_raw_fp": 4,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "ELOB",
+        "walrus_codons": 170,
+        "mafft_codons": 174,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 1,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 1,
+        "walrus_simes3_raw_fp": 6,
+        "mafft_simes3_raw_fp": 9,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "ANP32A",
+        "walrus_codons": 270,
+        "mafft_codons": 268,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 2,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 13,
+        "mafft_simes3_raw_fp": 14,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "RAE1",
+        "walrus_codons": 221,
+        "mafft_codons": 221,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 12,
+        "mafft_simes3_raw_fp": 12,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      },
+      {
+        "gene_template": "YWHAZ",
+        "walrus_codons": 221,
+        "mafft_codons": 221,
+        "walrus_simes3_sidak210_fp": 0,
+        "mafft_simes3_sidak210_fp": 0,
+        "walrus_rate_2test_fp": 0,
+        "mafft_rate_2test_fp": 0,
+        "walrus_simes3_raw_fp": 11,
+        "mafft_simes3_raw_fp": 11,
+        "walrus_sprime_strict_changing_fp": 0,
+        "walrus_sprime_marginal_changing_fp": 0
+      }
+    ]
+  },
+  "planted_power_indel_simulations": {
+    "walrus": {
+      "total_cols": 5549,
+      "mean_homology_purity_pct": 98.13,
+      "hotspot_homology_purity_pct": 95.55,
+      "extant_planted_all": 900,
+      "extant_planted_rate": 600,
+      "extant_planted_toggle": 300,
+      "extant_planted_loop": 450,
+      "tests": {
+        "simes3_sidak210_q": {
+          "tp_cols": 65,
+          "fp_cols": 10,
+          "precision_pct": 86.67,
+          "empirical_fdr_pct": 13.33,
+          "loop_tp_cols": 23,
+          "loop_fp_cols": 9,
+          "loop_precision_pct": 71.88,
+          "loop_empirical_fdr_pct": 28.12,
+          "recall_all_pct": 7.22,
+          "recall_rate_pct": 2.0,
+          "recall_toggle_pct": 17.67,
+          "recall_loop_pct": 5.11,
+          "recovered_all": 65,
+          "recovered_rate": 12,
+          "recovered_toggle": 53,
+          "recovered_loop": 23
+        },
+        "rate_2test_q": {
+          "tp_cols": 9,
+          "fp_cols": 2,
+          "precision_pct": 81.82,
+          "empirical_fdr_pct": 18.18,
+          "loop_tp_cols": 3,
+          "loop_fp_cols": 2,
+          "loop_precision_pct": 60.0,
+          "loop_empirical_fdr_pct": 40.0,
+          "recall_all_pct": 1.0,
+          "recall_rate_pct": 1.5,
+          "recall_toggle_pct": 0.0,
+          "recall_loop_pct": 0.67,
+          "recovered_all": 9,
+          "recovered_rate": 9,
+          "recovered_toggle": 0,
+          "recovered_loop": 3
+        },
+        "simes3_raw_q": {
+          "tp_cols": 168,
+          "fp_cols": 63,
+          "precision_pct": 72.73,
+          "empirical_fdr_pct": 27.27,
+          "loop_tp_cols": 69,
+          "loop_fp_cols": 32,
+          "loop_precision_pct": 68.32,
+          "loop_empirical_fdr_pct": 31.68,
+          "recall_all_pct": 18.67,
+          "recall_rate_pct": 5.0,
+          "recall_toggle_pct": 46.0,
+          "recall_loop_pct": 15.33,
+          "recovered_all": 168,
+          "recovered_rate": 30,
+          "recovered_toggle": 138,
+          "recovered_loop": 69
+        }
+      }
+    },
+    "mafft": {
+      "total_cols": 5567,
+      "mean_homology_purity_pct": 98.25,
+      "hotspot_homology_purity_pct": 95.83,
+      "extant_planted_all": 900,
+      "extant_planted_rate": 600,
+      "extant_planted_toggle": 300,
+      "extant_planted_loop": 450,
+      "tests": {
+        "simes3_sidak210_q": {
+          "tp_cols": 72,
+          "fp_cols": 30,
+          "precision_pct": 70.59,
+          "empirical_fdr_pct": 29.41,
+          "loop_tp_cols": 31,
+          "loop_fp_cols": 28,
+          "loop_precision_pct": 52.54,
+          "loop_empirical_fdr_pct": 47.46,
+          "recall_all_pct": 8.0,
+          "recall_rate_pct": 2.5,
+          "recall_toggle_pct": 19.0,
+          "recall_loop_pct": 6.89,
+          "recovered_all": 72,
+          "recovered_rate": 15,
+          "recovered_toggle": 57,
+          "recovered_loop": 31
+        },
+        "rate_2test_q": {
+          "tp_cols": 15,
+          "fp_cols": 20,
+          "precision_pct": 42.86,
+          "empirical_fdr_pct": 57.14,
+          "loop_tp_cols": 8,
+          "loop_fp_cols": 19,
+          "loop_precision_pct": 29.63,
+          "loop_empirical_fdr_pct": 70.37,
+          "recall_all_pct": 1.67,
+          "recall_rate_pct": 2.33,
+          "recall_toggle_pct": 0.33,
+          "recall_loop_pct": 1.78,
+          "recovered_all": 15,
+          "recovered_rate": 14,
+          "recovered_toggle": 1,
+          "recovered_loop": 8
+        },
+        "simes3_raw_q": {
+          "tp_cols": 176,
+          "fp_cols": 90,
+          "precision_pct": 66.17,
+          "empirical_fdr_pct": 33.83,
+          "loop_tp_cols": 73,
+          "loop_fp_cols": 53,
+          "loop_precision_pct": 57.94,
+          "loop_empirical_fdr_pct": 42.06,
+          "recall_all_pct": 19.44,
+          "recall_rate_pct": 5.67,
+          "recall_toggle_pct": 47.0,
+          "recall_loop_pct": 16.0,
+          "recovered_all": 175,
+          "recovered_rate": 34,
+          "recovered_toggle": 141,
+          "recovered_loop": 72
+        }
+      }
+    },
+    "replicates": [
+      {
+        "gene_template": "TRIM5",
+        "walrus": {
+          "n_cols": 217,
+          "mean_homology_purity": 0.98353871092246,
+          "hotspot_homology_purity": 0.9564378081728516,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 3,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 6,
+            "recovered_rate": 2,
+            "recovered_toggle": 4,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 223,
+          "mean_homology_purity": 0.987132278584593,
+          "hotspot_homology_purity": 0.9673920241405027,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 3,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 3,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 2,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 2,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 7,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 5,
+            "recovered_all": 6,
+            "recovered_rate": 2,
+            "recovered_toggle": 4,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "MX1",
+        "walrus": {
+          "n_cols": 220,
+          "mean_homology_purity": 0.9768386053904754,
+          "hotspot_homology_purity": 0.9400528610106423,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 0,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 0,
+            "recovered_all": 6,
+            "recovered_rate": 1,
+            "recovered_toggle": 5,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 218,
+          "mean_homology_purity": 0.9740526899955243,
+          "hotspot_homology_purity": 0.9329134909922604,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 2,
+            "recovered_rate": 1,
+            "recovered_toggle": 1,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 1,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 1,
+            "recovered_rate": 1,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 2,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 2,
+            "recovered_all": 6,
+            "recovered_rate": 1,
+            "recovered_toggle": 5,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "APOBEC3G",
+        "walrus": {
+          "n_cols": 198,
+          "mean_homology_purity": 1.0,
+          "hotspot_homology_purity": 1.0,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          }
+        },
+        "mafft": {
+          "n_cols": 198,
+          "mean_homology_purity": 0.9992424242424243,
+          "hotspot_homology_purity": 0.9976190476190475,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          }
+        }
+      },
+      {
+        "gene_template": "APOBEC3H",
+        "walrus": {
+          "n_cols": 235,
+          "mean_homology_purity": 0.9713724452982361,
+          "hotspot_homology_purity": 0.9370962085362169,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 1,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 1,
+            "recovered_rate": 1,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 1,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 1,
+            "recovered_rate": 1,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 5,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 5,
+            "recovered_rate": 2,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          }
+        },
+        "mafft": {
+          "n_cols": 241,
+          "mean_homology_purity": 0.9758047656975617,
+          "hotspot_homology_purity": 0.9471021616049745,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 1,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 1,
+            "recovered_rate": 1,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 1,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 1,
+            "recovered_rate": 1,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 2,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 4,
+            "recovered_rate": 1,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          }
+        }
+      },
+      {
+        "gene_template": "ISG15",
+        "walrus": {
+          "n_cols": 247,
+          "mean_homology_purity": 0.9669072855389044,
+          "hotspot_homology_purity": 0.9270187457866911,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 3,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 3,
+            "recovered_rate": 1,
+            "recovered_toggle": 2,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 4,
+            "recovered_rate": 1,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          }
+        },
+        "mafft": {
+          "n_cols": 244,
+          "mean_homology_purity": 0.9633016845430837,
+          "hotspot_homology_purity": 0.9185964638955676,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 1,
+            "fp_cols": 3,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 3,
+            "recovered_all": 1,
+            "recovered_rate": 0,
+            "recovered_toggle": 1,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 3,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 3,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 3,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 3,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 1
+          }
+        }
+      },
+      {
+        "gene_template": "SAMHD1",
+        "walrus": {
+          "n_cols": 234,
+          "mean_homology_purity": 0.9776206131121536,
+          "hotspot_homology_purity": 0.9471032673559995,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 6,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 0,
+            "recovered_all": 8,
+            "recovered_rate": 1,
+            "recovered_toggle": 7,
+            "recovered_loop": 4
+          }
+        },
+        "mafft": {
+          "n_cols": 230,
+          "mean_homology_purity": 0.972738648979522,
+          "hotspot_homology_purity": 0.9342912320322929,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 3,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 3,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 3,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 3,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 9,
+            "fp_cols": 9,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 3,
+            "recovered_all": 9,
+            "recovered_rate": 2,
+            "recovered_toggle": 7,
+            "recovered_loop": 4
+          }
+        }
+      },
+      {
+        "gene_template": "STAT2",
+        "walrus": {
+          "n_cols": 233,
+          "mean_homology_purity": 0.9851500526048297,
+          "hotspot_homology_purity": 0.9646934924176053,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 4,
+            "recovered_rate": 1,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          }
+        },
+        "mafft": {
+          "n_cols": 235,
+          "mean_homology_purity": 0.9882570698469599,
+          "hotspot_homology_purity": 0.9728207808070226,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 3,
+            "fp_cols": 2,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 0
+          }
+        }
+      },
+      {
+        "gene_template": "IRF3",
+        "walrus": {
+          "n_cols": 224,
+          "mean_homology_purity": 0.9831229753758466,
+          "hotspot_homology_purity": 0.957679049135714,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 5,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 5,
+            "recovered_rate": 0,
+            "recovered_toggle": 5,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 9,
+            "fp_cols": 1,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 0,
+            "recovered_all": 9,
+            "recovered_rate": 1,
+            "recovered_toggle": 8,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 222,
+          "mean_homology_purity": 0.9828142127192582,
+          "hotspot_homology_purity": 0.956470457779884,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 5,
+            "fp_cols": 3,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 3,
+            "recovered_all": 5,
+            "recovered_rate": 0,
+            "recovered_toggle": 5,
+            "recovered_loop": 2
+          },
+          "rate_2test_q": {
+            "tp_cols": 1,
+            "fp_cols": 3,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 3,
+            "recovered_all": 1,
+            "recovered_rate": 0,
+            "recovered_toggle": 1,
+            "recovered_loop": 1
+          },
+          "simes3_raw_q": {
+            "tp_cols": 12,
+            "fp_cols": 5,
+            "loop_tp_cols": 5,
+            "loop_fp_cols": 4,
+            "recovered_all": 12,
+            "recovered_rate": 2,
+            "recovered_toggle": 10,
+            "recovered_loop": 5
+          }
+        }
+      },
+      {
+        "gene_template": "TRIM25",
+        "walrus": {
+          "n_cols": 217,
+          "mean_homology_purity": 0.9764853225329884,
+          "hotspot_homology_purity": 0.940211158410469,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 2,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 2,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 4,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 4,
+            "recovered_all": 8,
+            "recovered_rate": 0,
+            "recovered_toggle": 8,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 222,
+          "mean_homology_purity": 0.9761381045566068,
+          "hotspot_homology_purity": 0.9415958940970797,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 3,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 2,
+            "recovered_all": 8,
+            "recovered_rate": 0,
+            "recovered_toggle": 8,
+            "recovered_loop": 3
+          }
+        }
+      },
+      {
+        "gene_template": "BST2",
+        "walrus": {
+          "n_cols": 240,
+          "mean_homology_purity": 0.9503543835006155,
+          "hotspot_homology_purity": 0.8865243051442644,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 6,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 6,
+            "recovered_rate": 3,
+            "recovered_toggle": 3,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 3,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 3,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 12,
+            "fp_cols": 4,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 2,
+            "recovered_all": 12,
+            "recovered_rate": 4,
+            "recovered_toggle": 8,
+            "recovered_loop": 4
+          }
+        },
+        "mafft": {
+          "n_cols": 247,
+          "mean_homology_purity": 0.9730250311924634,
+          "hotspot_homology_purity": 0.9398077215564103,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 5,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 5,
+            "recovered_rate": 3,
+            "recovered_toggle": 2,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 3,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 3,
+            "recovered_rate": 3,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 12,
+            "fp_cols": 3,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 1,
+            "recovered_all": 12,
+            "recovered_rate": 4,
+            "recovered_toggle": 8,
+            "recovered_loop": 4
+          }
+        }
+      },
+      {
+        "gene_template": "EIF2AK2",
+        "walrus": {
+          "n_cols": 237,
+          "mean_homology_purity": 0.994440339003633,
+          "hotspot_homology_purity": 0.9870819641555003,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 8,
+            "fp_cols": 1,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 8,
+            "recovered_rate": 1,
+            "recovered_toggle": 7,
+            "recovered_loop": 3
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 10,
+            "fp_cols": 5,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 4,
+            "recovered_all": 10,
+            "recovered_rate": 2,
+            "recovered_toggle": 8,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 229,
+          "mean_homology_purity": 0.9780969112362626,
+          "hotspot_homology_purity": 0.9462438760916981,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 6,
+            "fp_cols": 3,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 3,
+            "recovered_all": 6,
+            "recovered_rate": 0,
+            "recovered_toggle": 6,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 4,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 3,
+            "recovered_all": 8,
+            "recovered_rate": 0,
+            "recovered_toggle": 8,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "OAS1",
+        "walrus": {
+          "n_cols": 235,
+          "mean_homology_purity": 0.9724645802081298,
+          "hotspot_homology_purity": 0.9352917634891047,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 9,
+            "fp_cols": 0,
+            "loop_tp_cols": 6,
+            "loop_fp_cols": 0,
+            "recovered_all": 9,
+            "recovered_rate": 3,
+            "recovered_toggle": 6,
+            "recovered_loop": 6
+          },
+          "rate_2test_q": {
+            "tp_cols": 3,
+            "fp_cols": 0,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 3,
+            "recovered_toggle": 0,
+            "recovered_loop": 2
+          },
+          "simes3_raw_q": {
+            "tp_cols": 14,
+            "fp_cols": 3,
+            "loop_tp_cols": 8,
+            "loop_fp_cols": 2,
+            "recovered_all": 14,
+            "recovered_rate": 4,
+            "recovered_toggle": 10,
+            "recovered_loop": 8
+          }
+        },
+        "mafft": {
+          "n_cols": 239,
+          "mean_homology_purity": 0.97931007876193,
+          "hotspot_homology_purity": 0.9525865164710593,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 11,
+            "fp_cols": 1,
+            "loop_tp_cols": 8,
+            "loop_fp_cols": 1,
+            "recovered_all": 11,
+            "recovered_rate": 5,
+            "recovered_toggle": 6,
+            "recovered_loop": 8
+          },
+          "rate_2test_q": {
+            "tp_cols": 5,
+            "fp_cols": 1,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 1,
+            "recovered_all": 5,
+            "recovered_rate": 5,
+            "recovered_toggle": 0,
+            "recovered_loop": 4
+          },
+          "simes3_raw_q": {
+            "tp_cols": 16,
+            "fp_cols": 5,
+            "loop_tp_cols": 10,
+            "loop_fp_cols": 3,
+            "recovered_all": 16,
+            "recovered_rate": 6,
+            "recovered_toggle": 10,
+            "recovered_loop": 10
+          }
+        }
+      },
+      {
+        "gene_template": "MAVS",
+        "walrus": {
+          "n_cols": 231,
+          "mean_homology_purity": 0.9584394647830105,
+          "hotspot_homology_purity": 0.8999949621341187,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 4,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 0,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 0,
+            "recovered_all": 6,
+            "recovered_rate": 0,
+            "recovered_toggle": 6,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 234,
+          "mean_homology_purity": 0.9648992761354763,
+          "hotspot_homology_purity": 0.917034652683853,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 7,
+            "fp_cols": 3,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 3,
+            "recovered_all": 7,
+            "recovered_rate": 1,
+            "recovered_toggle": 6,
+            "recovered_loop": 3
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 9,
+            "fp_cols": 5,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 3,
+            "recovered_all": 9,
+            "recovered_rate": 1,
+            "recovered_toggle": 8,
+            "recovered_loop": 4
+          }
+        }
+      },
+      {
+        "gene_template": "NLRP1",
+        "walrus": {
+          "n_cols": 239,
+          "mean_homology_purity": 0.9741814122321137,
+          "hotspot_homology_purity": 0.9406668992641843,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 7,
+            "fp_cols": 3,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 2,
+            "recovered_all": 7,
+            "recovered_rate": 0,
+            "recovered_toggle": 7,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 242,
+          "mean_homology_purity": 0.9881077902537659,
+          "hotspot_homology_purity": 0.973103600387022,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 4,
+            "fp_cols": 2,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 2,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 2
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 10,
+            "fp_cols": 4,
+            "loop_tp_cols": 5,
+            "loop_fp_cols": 3,
+            "recovered_all": 9,
+            "recovered_rate": 2,
+            "recovered_toggle": 7,
+            "recovered_loop": 4
+          }
+        }
+      },
+      {
+        "gene_template": "ACE2",
+        "walrus": {
+          "n_cols": 212,
+          "mean_homology_purity": 0.9867095525943129,
+          "hotspot_homology_purity": 0.9664744968974734,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 3,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 7,
+            "fp_cols": 7,
+            "loop_tp_cols": 4,
+            "loop_fp_cols": 2,
+            "recovered_all": 7,
+            "recovered_rate": 0,
+            "recovered_toggle": 7,
+            "recovered_loop": 4
+          }
+        },
+        "mafft": {
+          "n_cols": 212,
+          "mean_homology_purity": 0.9932694028450246,
+          "hotspot_homology_purity": 0.9849910679682412,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 3,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 6,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 6,
+            "recovered_rate": 0,
+            "recovered_toggle": 6,
+            "recovered_loop": 3
+          }
+        }
+      },
+      {
+        "gene_template": "DPP4",
+        "walrus": {
+          "n_cols": 192,
+          "mean_homology_purity": 0.9974382172665622,
+          "hotspot_homology_purity": 0.9956810306282138,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 3,
+            "fp_cols": 2,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 1,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 192,
+          "mean_homology_purity": 0.9988612351268223,
+          "hotspot_homology_purity": 0.9961641604271915,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 3,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 1,
+            "recovered_all": 4,
+            "recovered_rate": 1,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "CD4",
+        "walrus": {
+          "n_cols": 223,
+          "mean_homology_purity": 0.9789091816954056,
+          "hotspot_homology_purity": 0.9499352478815465,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 10,
+            "fp_cols": 1,
+            "loop_tp_cols": 5,
+            "loop_fp_cols": 1,
+            "recovered_all": 10,
+            "recovered_rate": 3,
+            "recovered_toggle": 7,
+            "recovered_loop": 5
+          },
+          "rate_2test_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 2,
+            "recovered_toggle": 0,
+            "recovered_loop": 1
+          },
+          "simes3_raw_q": {
+            "tp_cols": 15,
+            "fp_cols": 2,
+            "loop_tp_cols": 7,
+            "loop_fp_cols": 2,
+            "recovered_all": 15,
+            "recovered_rate": 3,
+            "recovered_toggle": 12,
+            "recovered_loop": 7
+          }
+        },
+        "mafft": {
+          "n_cols": 223,
+          "mean_homology_purity": 0.9728950753021629,
+          "hotspot_homology_purity": 0.9313136567316174,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 9,
+            "fp_cols": 2,
+            "loop_tp_cols": 5,
+            "loop_fp_cols": 2,
+            "recovered_all": 9,
+            "recovered_rate": 2,
+            "recovered_toggle": 7,
+            "recovered_loop": 5
+          },
+          "rate_2test_q": {
+            "tp_cols": 2,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 2,
+            "recovered_rate": 2,
+            "recovered_toggle": 0,
+            "recovered_loop": 1
+          },
+          "simes3_raw_q": {
+            "tp_cols": 15,
+            "fp_cols": 5,
+            "loop_tp_cols": 7,
+            "loop_fp_cols": 5,
+            "recovered_all": 15,
+            "recovered_rate": 3,
+            "recovered_toggle": 12,
+            "recovered_loop": 7
+          }
+        }
+      },
+      {
+        "gene_template": "TFRC",
+        "walrus": {
+          "n_cols": 247,
+          "mean_homology_purity": 0.9618462781506968,
+          "hotspot_homology_purity": 0.9158574169930543,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 3,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 3,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 0,
+            "recovered_all": 4,
+            "recovered_rate": 1,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 255,
+          "mean_homology_purity": 0.9616482912592368,
+          "hotspot_homology_purity": 0.9181679070401014,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 5,
+            "fp_cols": 0,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 0,
+            "recovered_all": 5,
+            "recovered_rate": 2,
+            "recovered_toggle": 3,
+            "recovered_loop": 3
+          },
+          "rate_2test_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 2,
+            "recovered_toggle": 0,
+            "recovered_loop": 2
+          },
+          "simes3_raw_q": {
+            "tp_cols": 5,
+            "fp_cols": 3,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 5,
+            "recovered_rate": 2,
+            "recovered_toggle": 3,
+            "recovered_loop": 3
+          }
+        }
+      },
+      {
+        "gene_template": "NPC1",
+        "walrus": {
+          "n_cols": 220,
+          "mean_homology_purity": 0.9753878005007071,
+          "hotspot_homology_purity": 0.9362978365900653,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 3,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 2,
+            "recovered_all": 8,
+            "recovered_rate": 2,
+            "recovered_toggle": 6,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 219,
+          "mean_homology_purity": 0.9787103090239272,
+          "hotspot_homology_purity": 0.944494734240953,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 1,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 1,
+            "recovered_rate": 0,
+            "recovered_toggle": 1,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 7,
+            "fp_cols": 4,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 3,
+            "recovered_all": 7,
+            "recovered_rate": 2,
+            "recovered_toggle": 5,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "PRDM9",
+        "walrus": {
+          "n_cols": 221,
+          "mean_homology_purity": 0.9852816594090508,
+          "hotspot_homology_purity": 0.9621772875511653,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 7,
+            "fp_cols": 1,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 7,
+            "recovered_rate": 0,
+            "recovered_toggle": 7,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 221,
+          "mean_homology_purity": 0.9773935397578636,
+          "hotspot_homology_purity": 0.941906654494045,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 7,
+            "fp_cols": 4,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 2,
+            "recovered_all": 7,
+            "recovered_rate": 0,
+            "recovered_toggle": 7,
+            "recovered_loop": 3
+          }
+        }
+      },
+      {
+        "gene_template": "PPIA",
+        "walrus": {
+          "n_cols": 181,
+          "mean_homology_purity": 1.0,
+          "hotspot_homology_purity": 1.0,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 3,
+            "fp_cols": 0,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 3,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 3
+          }
+        },
+        "mafft": {
+          "n_cols": 181,
+          "mean_homology_purity": 1.0,
+          "hotspot_homology_purity": 1.0,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 3,
+            "fp_cols": 0,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 0,
+            "recovered_all": 3,
+            "recovered_rate": 0,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 2,
+            "loop_tp_cols": 3,
+            "loop_fp_cols": 1,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 3
+          }
+        }
+      },
+      {
+        "gene_template": "ELOB",
+        "walrus": {
+          "n_cols": 233,
+          "mean_homology_purity": 0.9911333978462069,
+          "hotspot_homology_purity": 0.978919201001696,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 5,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 3,
+            "recovered_all": 8,
+            "recovered_rate": 1,
+            "recovered_toggle": 7,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 230,
+          "mean_homology_purity": 0.9942436775680066,
+          "hotspot_homology_purity": 0.9860636404278054,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 1,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 1,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 8,
+            "fp_cols": 5,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 3,
+            "recovered_all": 8,
+            "recovered_rate": 1,
+            "recovered_toggle": 7,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "ANP32A",
+        "walrus": {
+          "n_cols": 226,
+          "mean_homology_purity": 0.9884739669786766,
+          "hotspot_homology_purity": 0.971374907001988,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 2,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 2,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 3,
+            "fp_cols": 2,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 2,
+            "recovered_all": 3,
+            "recovered_rate": 1,
+            "recovered_toggle": 2,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 223,
+          "mean_homology_purity": 0.9831695856196869,
+          "hotspot_homology_purity": 0.9576658564882721,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 1,
+            "fp_cols": 1,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 1,
+            "recovered_all": 1,
+            "recovered_rate": 0,
+            "recovered_toggle": 1,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 3,
+            "fp_cols": 1,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 1,
+            "recovered_all": 3,
+            "recovered_rate": 1,
+            "recovered_toggle": 2,
+            "recovered_loop": 2
+          }
+        }
+      },
+      {
+        "gene_template": "RAE1",
+        "walrus": {
+          "n_cols": 190,
+          "mean_homology_purity": 0.9982456140350877,
+          "hotspot_homology_purity": 0.9939393939393939,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 2,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 1
+          }
+        },
+        "mafft": {
+          "n_cols": 190,
+          "mean_homology_purity": 1.0,
+          "hotspot_homology_purity": 1.0,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 2,
+            "fp_cols": 0,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 2,
+            "recovered_rate": 0,
+            "recovered_toggle": 2,
+            "recovered_loop": 1
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 4,
+            "fp_cols": 2,
+            "loop_tp_cols": 1,
+            "loop_fp_cols": 0,
+            "recovered_all": 4,
+            "recovered_rate": 0,
+            "recovered_toggle": 4,
+            "recovered_loop": 1
+          }
+        }
+      },
+      {
+        "gene_template": "YWHAZ",
+        "walrus": {
+          "n_cols": 197,
+          "mean_homology_purity": 0.9986604624929498,
+          "hotspot_homology_purity": 0.9957437275985663,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 1,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 1,
+            "recovered_all": 6,
+            "recovered_rate": 3,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          }
+        },
+        "mafft": {
+          "n_cols": 197,
+          "mean_homology_purity": 0.9998589960518894,
+          "hotspot_homology_purity": 0.999551971326165,
+          "extant_planted_all": 36,
+          "extant_planted_rate": 24,
+          "extant_planted_toggle": 12,
+          "extant_planted_loop": 18,
+          "simes3_sidak210_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "rate_2test_q": {
+            "tp_cols": 0,
+            "fp_cols": 0,
+            "loop_tp_cols": 0,
+            "loop_fp_cols": 0,
+            "recovered_all": 0,
+            "recovered_rate": 0,
+            "recovered_toggle": 0,
+            "recovered_loop": 0
+          },
+          "simes3_raw_q": {
+            "tp_cols": 6,
+            "fp_cols": 1,
+            "loop_tp_cols": 2,
+            "loop_fp_cols": 1,
+            "recovered_all": 6,
+            "recovered_rate": 3,
+            "recovered_toggle": 3,
+            "recovered_loop": 2
+          }
+        }
+      }
+    ]
+  },
+  "multi_pdb_receptor_union_audit": {
+    "per_receptor": {
+      "ACE2": {
+        "pdbs_used": [
+          "6M0J",
+          "2AJF",
+          "3KBH"
+        ],
+        "single_pdb_contacts": 21,
+        "union_contacts_4p5A": 34,
+        "union_selected_sidak3": 4,
+        "union_selected_sidak3_pct": 11.76,
+        "union_sprime_strict": 6,
+        "union_sprime_strict_pct": 17.65,
+        "accessible_gt8A_total": 244,
+        "accessible_gt8A_selected_sidak3": 13,
+        "accessible_gt8A_selected_sidak3_pct": 5.33,
+        "accessible_gt8A_sprime_strict": 5,
+        "accessible_gt8A_sprime_strict_pct": 2.05
+      },
+      "DPP4": {
+        "pdbs_used": [
+          "4L72",
+          "4QZV"
+        ],
+        "single_pdb_contacts": 23,
+        "union_contacts_4p5A": 26,
+        "union_selected_sidak3": 0,
+        "union_selected_sidak3_pct": 0.0,
+        "union_sprime_strict": 0,
+        "union_sprime_strict_pct": 0.0,
+        "accessible_gt8A_total": 284,
+        "accessible_gt8A_selected_sidak3": 7,
+        "accessible_gt8A_selected_sidak3_pct": 2.46,
+        "accessible_gt8A_sprime_strict": 2,
+        "accessible_gt8A_sprime_strict_pct": 0.7
+      },
+      "CD4": {
+        "pdbs_used": [
+          "1GC1",
+          "2NXY"
+        ],
+        "single_pdb_contacts": 24,
+        "union_contacts_4p5A": 25,
+        "union_selected_sidak3": 2,
+        "union_selected_sidak3_pct": 8.0,
+        "union_sprime_strict": 3,
+        "union_sprime_strict_pct": 12.0,
+        "accessible_gt8A_total": 74,
+        "accessible_gt8A_selected_sidak3": 1,
+        "accessible_gt8A_selected_sidak3_pct": 1.35,
+        "accessible_gt8A_sprime_strict": 1,
+        "accessible_gt8A_sprime_strict_pct": 1.35
+      },
+      "TFRC": {
+        "pdbs_used": [
+          "3KAS"
+        ],
+        "single_pdb_contacts": 24,
+        "union_contacts_4p5A": 24,
+        "union_selected_sidak3": 0,
+        "union_selected_sidak3_pct": 0.0,
+        "union_sprime_strict": 0,
+        "union_sprime_strict_pct": 0.0,
+        "accessible_gt8A_total": 245,
+        "accessible_gt8A_selected_sidak3": 8,
+        "accessible_gt8A_selected_sidak3_pct": 3.27,
+        "accessible_gt8A_sprime_strict": 7,
+        "accessible_gt8A_sprime_strict_pct": 2.86
+      },
+      "NPC1": {
+        "pdbs_used": [
+          "5F1B"
+        ],
+        "single_pdb_contacts": 15,
+        "union_contacts_4p5A": 15,
+        "union_selected_sidak3": 1,
+        "union_selected_sidak3_pct": 6.67,
+        "union_sprime_strict": 1,
+        "union_sprime_strict_pct": 6.67,
+        "accessible_gt8A_total": 96,
+        "accessible_gt8A_selected_sidak3": 1,
+        "accessible_gt8A_selected_sidak3_pct": 1.04,
+        "accessible_gt8A_sprime_strict": 1,
+        "accessible_gt8A_sprime_strict_pct": 1.04
+      }
+    },
+    "pooled_union_contacts": 124,
+    "pooled_union_selected_sidak3": 7,
+    "pooled_union_selected_sidak3_pct": 5.65,
+    "pooled_union_sprime_strict": 10,
+    "pooled_union_sprime_strict_pct": 8.06,
+    "pooled_accessible_gt8A": 943,
+    "pooled_accessible_gt8A_selected_sidak3": 30,
+    "pooled_accessible_gt8A_selected_sidak3_pct": 3.18,
+    "pooled_accessible_gt8A_sprime_strict": 16,
+    "pooled_accessible_gt8A_sprime_strict_pct": 1.7,
+    "cmh_sidak3_union_vs_accessible": {
+      "or": 1.847,
+      "p_two_sided": 0.1758052133658905
+    },
+    "cmh_sprime_union_vs_accessible": {
+      "or": 5.003,
+      "p_two_sided": 8.642587086396258e-05
+    },
+    "glm_sidak3_union_rsa_gene_fe": {
+      "or_contact": 1.972,
+      "beta_contact": 0.6791,
+      "se_contact": 0.4251,
+      "p_contact_two_sided": 0.11020804600268691,
+      "beta_rsa": 0.4279,
+      "se_rsa": 0.5895,
+      "p_rsa_two_sided": 0.46799797593902537
+    }
+  },
+  "toga2_ascertainment_and_missingness": {
+    "completed_transcript_runs": 7423,
+    "runtime_errors": 0,
+    "excluded_lt25_taxa": 293,
+    "excluded_lt50_codons": 85,
+    "passing_transcripts": 7045,
+    "unique_passing_human_genes": 7045,
+    "unique_raw_human_genes": 7423,
+    "kw0051_antiviral_missingness": {
+      "uniprot_total": 137,
+      "in_toga2_7045": 49,
+      "in_raw_7423_but_filtered": 8,
+      "filtered_genes": [
+        "DEFA3",
+        "IFNA10",
+        "IFNA14",
+        "IFNA16",
+        "IFNA17",
+        "IFNA5",
+        "IFNA6",
+        "IFNA7"
+      ],
+      "not_in_completed_7423_batch": 80,
+      "median_aa_included": 200,
+      "median_aa_excluded": 545,
+      "length_mwu_two_sided_p": 1.494541505030291e-10
+    },
+    "kw1183_receptor_missingness": {
+      "uniprot_total": 72,
+      "in_toga2_7045": 17,
+      "in_raw_7423_but_filtered": 0,
+      "filtered_genes": [],
+      "not_in_completed_7423_batch": 55,
+      "median_aa_included": 335,
+      "median_aa_excluded": 641,
+      "length_mwu_two_sided_p": 8.909648716852025e-06
+    }
+  }
+}

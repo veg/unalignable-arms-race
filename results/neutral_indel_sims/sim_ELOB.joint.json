@@ -1,0 +1,381 @@
+{
+  "alignment_quality": {
+    "column_homology_posteriors": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9996153150686542,
+      0.9987879461680469,
+      0.9958039571996138,
+      0.9685985054540576,
+      0.9947037765782656,
+      0.9692723883755209,
+      0.9993801117522647,
+      0.999701343784452,
+      0.9992147007769283,
+      0.9999560860219319,
+      0.9998214289560435,
+      0.9889671340729755,
+      0.9837400432764074,
+      0.9945966589724112,
+      0.994723965901841,
+      0.9913492167948069,
+      0.9752743920656499,
+      0.989393168856614,
+      0.9791476168584976,
+      0.9970150594480192,
+      0.9876064423350156,
+      0.9329855304851028,
+      0.9374114677612568,
+      0.9974369910097689,
+      0.9881587044785528,
+      0.9837198320636742,
+      0.9996881275056927,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9996212314350801,
+      0.9971257539005793,
+      0.7789162749279559,
+      0.8435787920991353,
+      0.9893849347575454,
+      0.9490215790308763,
+      0.8762776772862866,
+      0.9979478799825492,
+      0.9970948340435297,
+      0.8465668357347796,
+      0.9712393408427753,
+      0.9860153426080269,
+      0.8492467701917735,
+      0.9740331906743536,
+      0.996948256881161,
+      0.9996117892621287,
+      0.9923799256937268,
+      0.9950614224441767,
+      0.9913241277493099,
+      0.9989537492820642,
+      0.999286874777895,
+      0.9954172959738875,
+      0.9971744115797715,
+      0.990744176263872,
+      0.9995190997039418,
+      0.9999701232608698,
+      0.9999688322042434,
+      0.9999817312622312,
+      0.9999999504569317,
+      0.9999995046885165,
+      0.9999988044829392,
+      0.9999999992998213,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9998574438761594,
+      0.9965494579243352,
+      0.939808632029547,
+      0.9914481903746323,
+      0.9213914966664851,
+      0.9802339491504536,
+      0.99146765458253,
+      0.9877289836749118,
+      0.9560831662121851,
+      0.9750054114050667,
+      0.9971869325762892,
+      0.9917923925191849,
+      0.9937041740517828,
+      0.994230485298483,
+      0.9985677975479929,
+      0.997715536241897,
+      0.9952990625034038,
+      0.9992718764123961,
+      0.8782257320808475,
+      0.9989712037603427,
+      0.8782932417140815,
+      0.9992088612354786,
+      0.9914473462840472,
+      0.9931304502613083,
+      0.7373992956592519,
+      0.968720323608792,
+      0.7434830490882793,
+      0.9977112716141683,
+      0.9627241677719258,
+      0.943771911743529,
+      0.982816514080619,
+      0.973935772028558,
+      0.9498407582358195,
+      0.9475181764530068,
+      0.9932369937690475,
+      0.9953982356949077,
+      0.9385590053664434,
+      0.9986319470823466,
+      0.9948352067470722,
+      0.9371539663256309,
+      0.9996060568990658,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_column_homology_posterior": 0.983355544443277,
+    "min_column_homology_posterior": 0.7373992956592519,
+    "pp_consensus_track": "*******************************************99****************************78*98**8**8******************************9*9*************8*8***7*7**9**99**9**9******************"
+  },
+  "extended_newick": "((((Manis_javanica:0.00544482,Manis_pentadactyla:0.00006220)Node5:0.01367048,Smutsia_gigantea:0.00006220,Phataginus_tricuspis:0.00281101)Node3:0.00824366[&&NHX:ohmic_busbar=true:degree=3],((((Myrmecophaga_tridactyla:0.00269884,Tamandua_tetradactyla:0.00536029)Node12:0.00624918)#H7:0.0::0.7762,(Choloepus_didactylus:0.00006220,Bradypus_torquatus:0.00269910)Node11:0.00271869)Bridge_7_AB:0.003098,((Tolypeutes_matacus:0.00271573,Dasypus_novemcinctus:0.01375880)Node9:0.01119330,#H7:0.0::0.2238)Bridge_7_Shunt:0.001506)Node8[&&NHX:wheatstone_hub=true:ohmic_support=0.7762:shunt_stress=0.2883:w1=0.7762:w2=0.2238:w3=0.0000]:0.00954621,((((Nycticebus_coucang:0.01395699,((Propithecus_coquereli:0.01733474)#H1:0.0::0.1721,(Saccopteryx_leptura:0.02224089,Otolemur_garnettii:0.05440549)Node27:0.00006220)Bridge_1_AB:0.000062,(((((Phodopus_roborovskii:0.00530786)#H9:0.0::0.8179,Rattus_rattus:0.01624500)Bridge_9_AB:0.008499,(Psammomys_obesus:0.00272586,#H9:0.0::0.1821)Bridge_9_Shunt:0.001892)Node22[&&NHX:wheatstone_hub=true:ohmic_support=0.8179:shunt_stress=0.2226:w1=0.8179:w2=0.1821:w3=0.0000]:0.00939312)#H5:0.0::0.7061,(Dromiciops_gliroides:0.02221401,Macrotis_lagotis:0.01528967)Node24:0.06782231)Bridge_5_AB:0.009279,(Urocitellus_parryii:0.00943884,#H5:0.0::0.2939)Bridge_5_Shunt:0.003862)Node20[&&NHX:wheatstone_hub=true:ohmic_support=0.7061:shunt_stress=0.4162:w1=0.7061:w2=0.2939:w3=0.0000]:0.02648713,#H1:0.0::0.8279)Bridge_1_Shunt:0.004718)Node26[&&NHX:wheatstone_hub=true:ohmic_support=0.1721:shunt_stress=4.8120:w1=0.1721:w2=0.8279:w3=0.0000]:0.00000000)Node19:0.00928351,(Ovis_canadensis:0.00006220,Oryx_dammah:0.00268137)Node17:0.00536285,(Neophocaena_asiaeorientalis:0.00268050,Aethalodelphis_obliquidens:0.00006220,Monodon_monoceros:0.00341179,Phocoena_sinus:0.00006220,Mesoplodon_mirus:0.00312579)Node18:0.01256541[&&NHX:ohmic_busbar=true:degree=5])Node15:0.01557952[&&NHX:ohmic_busbar=true:degree=3])#H2:0.0::0.4808,(Phacochoerus_africanus:0.00546932,Sus_scrofa:0.00271417)Node14:0.00822947)Bridge_2_AB:0.000062,(Sorex_fumeus:0.01644077,#H2:0.0::0.5192)Bridge_2_Shunt:0.005371)Node13[&&NHX:wheatstone_hub=true:ohmic_support=0.4808:shunt_stress=1.0797:w1=0.4808:w2=0.5192:w3=0.0000]:0.00000000)Node6:0.00389314)Node2:0.01292781,(((((((((((Rhinopithecus_roxellana:0.00006220,Piliocolobus_tephrosceles:0.00268161,Theropithecus_gelada:0.00006220,Trachypithecus_francoisi:0.01350899,Papio_anubis:0.02712024)Node62:0.00264306[&&NHX:ohmic_busbar=true:degree=5],(Pan_troglodytes:0.00006220,Homo_sapiens:0.00006220)Node63:0.00523664)Node61:0.00006220)#H11:0.0::0.8916,Node60:0.00006220)Bridge_11_AB:0.002634,(Sapajus_apella:0.00779428,#H11:0.0::0.1084)Bridge_11_Shunt:0.000405)Node58[&&NHX:wheatstone_hub=true:ohmic_support=0.8916:shunt_stress=0.1216:w1=0.8916:w2=0.1084:w3=0.0000]:0.00006220,Saimiri_boliviensis:0.00257613)Node57:0.04835872,Ochotona_princeps:0.04181708,((Rousettus_aegyptiacus:0.00006220,Pteropus_vampyrus:0.00293693)Node42:0.01810254,(((Tupaia_tana:0.00006220,(Tupaia_chinensis:0.00006220,Tupaia_belangeri:0.00006220)Node47:0.00862011)Node46:0.02707035)#H6:0.0::0.7289,((Oryctolagus_cuniculus:0.00006220)#H10:0.0::0.8837,Sylvilagus_floridanus:0.00259573)Bridge_10_AB:0.005379,(Lepus_europaeus:0.00090969,#H10:0.0::0.1163)Bridge_10_Shunt:0.000815)Node44[&&NHX:wheatstone_hub=true:ohmic_support=0.8837:shunt_stress=0.1316:w1=0.8837:w2=0.1163:w3=0.0000]:0.01786672)Bridge_6_AB:0.006508,((Chrysochloris_asiatica:0.01708984,(Loxodonta_africana:0.00006220,Elephas_maximus:0.00006220)Node50:0.00484067,((((Dugong_dugon:0.00006220)#H4:0.0::0.6604,Condylura_cristata:0.14301416)Bridge_4_AB:0.009009,((Hydrodamalis_gigas:0.00006220,Trichechus_inunguis:0.00006220,Trichechus_manatus:0.00552750)Node55:0.01406082[&&NHX:ohmic_busbar=true:degree=3],#H4:0.0::0.3396)Bridge_4_Shunt:0.005789)Node53[&&NHX:wheatstone_hub=true:ohmic_support=0.6604:shunt_stress=0.5141:w1=0.6604:w2=0.3396:w3=0.0000]:0.02279719)#H3:0.0::0.5517,(Echinops_telfairi:0.00006220,Tenrec_ecaudatus:0.00838895)Node56:0.01676114)Bridge_3_AB:0.003254,(Orycteropus_afer:0.02789485,#H3:0.0::0.4483)Bridge_3_Shunt:0.002644)Node51[&&NHX:wheatstone_hub=true:ohmic_support=0.5517:shunt_stress=0.8124:w1=0.5517:w2=0.4483:w3=0.0000]:0.00824524)Node48:0.02620338[&&NHX:ohmic_busbar=true:degree=3],#H6:0.0::0.2711)Bridge_6_Shunt:0.002420)Node43[&&NHX:wheatstone_hub=true:ohmic_support=0.7289:shunt_stress=0.3719:w1=0.7289:w2=0.2711:w3=0.0000]:0.00000000)Node40:0.00006220)Node38:0.02171407[&&NHX:ohmic_busbar=true:degree=3])#H8:0.0::0.7948,Rhinolophus_sinicus:0.01068266)Bridge_8_AB:0.001068,((Ceratotherium_simum:0.00539209,Diceros_bicornis:0.00006220)Node36:0.02735510,#H8:0.0::0.2052)Bridge_8_Shunt:0.001330)Node37[&&NHX:wheatstone_hub=true:ohmic_support=0.7948:shunt_stress=0.2582:w1=0.7948:w2=0.2052:w3=0.0000]:0.00000000,Suricata_suricatta:0.01114093)Node34:0.00741557,(Ursus_maritimus:0.00006220,Vulpes_vulpes:0.00545652,Zalophus_californianus:0.00545321)Node33:0.00544716[&&NHX:ohmic_busbar=true:degree=3],Tapirus_terrestris:0.00272243,Suncus_etruscus:0.02144307)Node30:0.00390717[&&NHX:ohmic_busbar=true:degree=4],Talpa_occidentalis:0.03307658,Equus_quagga:0.00006220)Node28:0.00291155[&&NHX:ohmic_busbar=true:degree=3])Node1;",
+  "false_positive_sites_eliminated": 0,
+  "initial_mg94_log_l": -3203.032293075924,
+  "num_codons": 170,
+  "num_collapsed_polytomies": 6,
+  "num_indel_windows": 9,
+  "num_taxa": 72,
+  "num_wheatstone_bridges": 11,
+  "optimized_tree_newick": "((((Smutsia_gigantea:6.220143e-05,Phataginus_tricuspis:0.0028110087)Node4:6.220143e-05,(Manis_javanica:0.0054448205,Manis_pentadactyla:6.220143e-05)Node5:0.013670478)Node3:0.0082436615,(Sorex_fumeus:0.016440766,((Tolypeutes_matacus:0.0027157266,Dasypus_novemcinctus:0.013758798)Node9:0.011193297,((Choloepus_didactylus:6.220143e-05,Bradypus_torquatus:0.0026990951)Node11:0.0027186892,(Myrmecophaga_tridactyla:0.0026988396,Tamandua_tetradactyla:0.005360287)Node12:0.0062491836)Node10:0.0030984251)Node8:0.0095462065,((Phacochoerus_africanus:0.0054693224,Sus_scrofa:0.0027141664)Node14:0.0082294727,(((Ovis_canadensis:6.220143e-05,Oryx_dammah:0.0026813673)Node17:0.0053628509,(Neophocaena_asiaeorientalis:0.0026805029,Aethalodelphis_obliquidens:6.220143e-05,Monodon_monoceros:0.0034117889,Phocoena_sinus:6.220143e-05,Mesoplodon_mirus:0.0031257942)Node18:0.012565407)Node16:6.220143e-05,((((Psammomys_obesus:0.0027258636,(Rattus_rattus:0.016245005,Phodopus_roborovskii:0.0053078598)Node23:0.0084994328)Node22:0.0093931152,(Dromiciops_gliroides:0.022214011,Macrotis_lagotis:0.015289667)Node24:0.067822311)Node21:0.0092790449,Urocitellus_parryii:0.009438836)Node20:0.026487132,Nycticebus_coucang:0.013956986,(Propithecus_coquereli:0.01733474,(Saccopteryx_leptura:0.022240894,Otolemur_garnettii:0.054405485)Node27:6.220143e-05)Node26:6.220143e-05)Node19:0.0092835132)Node15:0.015579515)Node13:6.220143e-05)Node6:0.0038931427)Node2:0.012927812,((((Rhinolophus_sinicus:0.01068266,((Ochotona_princeps:0.04181708,((((Loxodonta_africana:6.220143e-05,Elephas_maximus:6.220143e-05)Node50:0.0048406676,(Orycteropus_afer:0.027894849,(((Condylura_cristata:0.14301416,Dugong_dugon:6.220143e-05)Node54:0.009009302,(Hydrodamalis_gigas:6.220143e-05,Trichechus_inunguis:6.220143e-05,Trichechus_manatus:0.005527504)Node55:0.014060815)Node53:0.02279719,(Echinops_telfairi:6.220143e-05,Tenrec_ecaudatus:0.0083889486)Node56:0.016761139)Node52:0.0032544387)Node51:0.0082452398)Node49:6.220143e-05,Chrysochloris_asiatica:0.017089835)Node48:0.026203382,(Rousettus_aegyptiacus:6.220143e-05,Pteropus_vampyrus:0.0029369323)Node42:0.018102543,((Lepus_europaeus:0.00090968756,(Sylvilagus_floridanus:0.0025957301,Oryctolagus_cuniculus:6.220143e-05)Node45:0.0053786898)Node44:0.017866719,(Tupaia_tana:6.220143e-05,(Tupaia_chinensis:6.220143e-05,Tupaia_belangeri:6.220143e-05)Node47:0.0086201139)Node46:0.027070354)Node43:0.006508113)Node40:6.220143e-05)Node39:6.220143e-05,((Sapajus_apella:0.0077942757,((Pongo_pygmaeus:6.220143e-05,Symphalangus_syndactylus:6.220143e-05)Node60:6.220143e-05,((Rhinopithecus_roxellana:6.220143e-05,Piliocolobus_tephrosceles:0.0026816067,Theropithecus_gelada:6.220143e-05,Trachypithecus_francoisi:0.013508987,Papio_anubis:0.027120236)Node62:0.0026430611,(Pan_troglodytes:6.220143e-05,Homo_sapiens:6.220143e-05)Node63:0.00523664)Node61:6.220143e-05)Node59:0.0026337207)Node58:6.220143e-05,Saimiri_boliviensis:0.0025761309)Node57:0.048358722)Node38:0.021714074)Node37:0.0010679747,Suricata_suricatta:0.011140928,(Ceratotherium_simum:0.0053920885,Diceros_bicornis:6.220143e-05)Node36:0.027355102)Node34:0.0074155664,(Tapirus_terrestris:0.002722435,Suncus_etruscus:0.021443067)Node32:6.220143e-05,(Ursus_maritimus:6.220143e-05,Vulpes_vulpes:0.0054565168,Zalophus_californianus:0.0054532062)Node33:0.0054471576)Node30:0.0039071693,Talpa_occidentalis:0.033076575,Equus_quagga:6.220143e-05)Node28:0.0029115506)Node1;",
+  "runtime_seconds": 8.876573458,
+  "schema_version": "3.0.0",
+  "software": {
+    "build_type": "Release",
+    "compiler": "Clang 17.0.0",
+    "git_commit": "f7e40e7",
+    "name": "hyphy",
+    "version": "3.0.0"
+  },
+  "stage1_mg94_log_l": -3204.489325525517,
+  "stage2_mg94_log_l": -3204.489325525517,
+  "total_codons_shifted": 4,
+  "total_coupled_moves_accepted": 0,
+  "total_taxa_realigned": 4,
+  "true_positive_sites_rescued": 0,
+  "wheatstone_bridges": [
+    {
+      "branch_lengths": [
+        6.220142998121538e-05,
+        0.004717653583097227,
+        1e-05
+      ],
+      "bridge_index": 0,
+      "hub_node": "Node26",
+      "ohmic_support": 0.1720576144181026,
+      "shunt_stress": 4.8120066547591716,
+      "weights": [
+        0.1720576144181026,
+        0.8279423855818974,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        6.220142998121538e-05,
+        0.005371102329833779,
+        1e-05
+      ],
+      "bridge_index": 1,
+      "hub_node": "Node13",
+      "ohmic_support": 0.48082712490024015,
+      "shunt_stress": 1.0797495569898963,
+      "weights": [
+        0.48082712490024015,
+        0.5191728750997598,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.0032544386827936594,
+        0.002644010304111497,
+        1e-05
+      ],
+      "bridge_index": 2,
+      "hub_node": "Node51",
+      "ohmic_support": 0.5517448213960435,
+      "shunt_stress": 0.8124320541328616,
+      "weights": [
+        0.5517448213960435,
+        0.4482551786039565,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.009009301983017423,
+        0.005789426156258206,
+        1e-05
+      ],
+      "bridge_index": 3,
+      "hub_node": "Node53",
+      "ohmic_support": 0.6604437897850558,
+      "shunt_stress": 0.5141333985825715,
+      "weights": [
+        0.6604437897850558,
+        0.3395562102149441,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.00927904485669081,
+        0.0038623529162070003,
+        1e-05
+      ],
+      "bridge_index": 4,
+      "hub_node": "Node20",
+      "ohmic_support": 0.7060926864132724,
+      "shunt_stress": 0.4162446648182745,
+      "weights": [
+        0.7060926864132724,
+        0.29390731358672756,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.006508113045235736,
+        0.0024200803776854313,
+        1e-05
+      ],
+      "bridge_index": 5,
+      "hub_node": "Node43",
+      "ohmic_support": 0.7289395219112963,
+      "shunt_stress": 0.3718559221181708,
+      "weights": [
+        0.7289395219112963,
+        0.27106047808870365,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.003098425122046838,
+        0.0015060701032393515,
+        1e-05
+      ],
+      "bridge_index": 6,
+      "hub_node": "Node8",
+      "ohmic_support": 0.7762369530713118,
+      "shunt_stress": 0.28826641922074475,
+      "weights": [
+        0.7762369530713118,
+        0.22376304692868831,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.00106797472421319,
+        0.001329693526331523,
+        1e-05
+      ],
+      "bridge_index": 7,
+      "hub_node": "Node37",
+      "ohmic_support": 0.7947803429722332,
+      "shunt_stress": 0.25820927611308114,
+      "weights": [
+        0.7947803429722332,
+        0.2052196570277667,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.008499432819583923,
+        0.0018917758127371912,
+        1e-05
+      ],
+      "bridge_index": 8,
+      "hub_node": "Node22",
+      "ohmic_support": 0.8179445837654575,
+      "shunt_stress": 0.2225767122222869,
+      "weights": [
+        0.8179445837654575,
+        0.18205541623454247,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.005378689790047271,
+        0.000814627193710264,
+        1e-05
+      ],
+      "bridge_index": 9,
+      "hub_node": "Node44",
+      "ohmic_support": 0.8836794339580949,
+      "shunt_stress": 0.13163208463604587,
+      "weights": [
+        0.8836794339580949,
+        0.11632056604190506,
+        0.0
+      ]
+    },
+    {
+      "branch_lengths": [
+        0.0026337207399875304,
+        0.00040451554256172877,
+        1e-05
+      ],
+      "bridge_index": 10,
+      "hub_node": "Node58",
+      "ohmic_support": 0.8915602374736289,
+      "shunt_stress": 0.1216292045881853,
+      "weights": [
+        0.8915602374736289,
+        0.10843976252637108,
+        0.0
+      ]
+    }
+  ]
+}

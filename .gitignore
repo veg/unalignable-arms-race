@@ -19,5 +19,9 @@ __pycache__/
 
 # Raw intermediate download caches (curated *_unaligned.fa and *_manifest.json remain tracked)
 data/raw_cds/ncbi_*_pkg/
+data/raw_cds/ncbi_*_orthologs.zip
 data/raw_cds/toga2_raw/
 data/raw_cds/ENST*.codonified.fa
+
+# Built Zenodo distribution tarballs
+dist/

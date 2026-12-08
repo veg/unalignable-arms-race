@@ -1,0 +1,1002 @@
+H	VN:Z:1.0	bn:Z:HyPhy3_Ohmic_Codon_POA
+S	C1	ATG	RC:i:5	pp:f:0.0688	oc:f:0.0694	om:f:1.0000	aa:Z:M	sel:Z:Neutral
+S	C2	GCG	RC:i:3	pp:f:0.0442	oc:f:0.0417	om:f:2.4541	aa:Z:A/C	sel:Z:Neutral
+S	C3	AGG	RC:i:2	pp:f:0.0511	oc:f:0.0278	om:f:0.0000	aa:Z:R	sel:Z:Neutral
+S	C4	GAC	RC:i:2	pp:f:0.0608	oc:f:0.0278	om:f:65.8945	aa:Z:D/G	sel:Z:Neutral
+S	C5	GGG	RC:i:3	pp:f:0.0527	oc:f:0.0417	om:f:0.0011	aa:Z:C/G	sel:Z:Neutral
+S	C6	ACA	RC:i:4	pp:f:0.0527	oc:f:0.0556	om:f:0.4916	aa:Z:A/E/T	sel:Z:Neutral
+S	C7	CCC	RC:i:3	pp:f:0.0670	oc:f:0.0417	om:f:0.0960	aa:Z:L/P	sel:Z:Neutral
+S	C8	ACC	RC:i:3	pp:f:0.0634	oc:f:0.0417	om:f:1.0037	aa:Z:F/T	sel:Z:Neutral
+S	C9	CCC	RC:i:2	pp:f:0.0645	oc:f:0.0278	om:f:27513.3423	aa:Z:P/Y	sel:Z:Neutral
+S	C10	AAG	RC:i:3	pp:f:0.0657	oc:f:0.0417	om:f:14491.8100	aa:Z:I/K/N	sel:Z:Neutral
+S	C11	AGA	RC:i:3	pp:f:0.0644	oc:f:0.0417	om:f:0.0377	aa:Z:L/R	sel:Z:Neutral
+S	C12	ACC	RC:i:3	pp:f:0.0607	oc:f:0.0417	om:f:0.1334	aa:Z:A/H/T	sel:Z:Neutral
+S	C13	AGC	RC:i:3	pp:f:0.0623	oc:f:0.0417	om:f:0.0018	aa:Z:R/S/W	sel:Z:Neutral
+S	C14	AAT	RC:i:3	pp:f:0.0622	oc:f:0.0417	om:f:14364.3262	aa:Z:N/R	sel:Z:Neutral
+S	C15	AAA	RC:i:3	pp:f:0.0621	oc:f:0.0417	om:f:6893.5547	aa:Z:E/K	sel:Z:Neutral
+S	C16	CGT	RC:i:2	pp:f:0.0646	oc:f:0.0278	om:f:0.0014	aa:Z:G/R	sel:Z:Neutral
+S	C17	CCG	RC:i:2	pp:f:0.0631	oc:f:0.0278	om:f:14.2807	aa:Z:D/P	sel:Z:Neutral
+S	C18	GAA	RC:i:2	pp:f:0.0626	oc:f:0.0278	om:f:0.0014	aa:Z:E/G	sel:Z:Neutral
+S	C19	GAG	RC:i:2	pp:f:0.0679	oc:f:0.0278	om:f:1.0000	aa:Z:E	sel:Z:Neutral
+S	C20	GCT	RC:i:3	pp:f:0.0615	oc:f:0.0417	om:f:0.0000	aa:Z:A	sel:Z:Neutral
+S	C21	AAA	RC:i:3	pp:f:0.0632	oc:f:0.0417	om:f:25321.6808	aa:Z:D/K/Q	sel:Z:Neutral
+S	C22	CCT	RC:i:4	pp:f:0.0606	oc:f:0.0556	om:f:2.2638	aa:Z:A/L/P	sel:Z:Neutral
+S	C23	GAC	RC:i:4	pp:f:0.0607	oc:f:0.0556	om:f:185754.7898	aa:Z:D/G/L	sel:Z:Neutral
+S	C24	AGG	RC:i:4	pp:f:0.0580	oc:f:0.0556	om:f:0.0451	aa:Z:G/R/V	sel:Z:Neutral
+S	C25	TGG	RC:i:4	pp:f:0.0592	oc:f:0.0556	om:f:4350.2613	aa:Z:L/W	sel:Z:Neutral
+S	C26	AGT	RC:i:3	pp:f:0.0589	oc:f:0.0417	om:f:4.2658	aa:Z:A/S	sel:Z:Neutral
+S	C27	ACG	RC:i:3	pp:f:0.0628	oc:f:0.0417	om:f:0.4551	aa:Z:F/L/T	sel:Z:Neutral
+S	C28	CCT	RC:i:2	pp:f:0.0522	oc:f:0.0278	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C29	GTA	RC:i:3	pp:f:0.0484	oc:f:0.0417	om:f:0.0888	aa:Z:F/V	sel:Z:Neutral
+S	C30	CAC	RC:i:3	pp:f:0.0497	oc:f:0.0417	om:f:49.8720	aa:Z:H/L	sel:Z:Neutral
+S	C31	CCA	RC:i:3	pp:f:0.0468	oc:f:0.0417	om:f:0.2965	aa:Z:A/P	sel:Z:Neutral
+S	C32	CTC	RC:i:2	pp:f:0.0407	oc:f:0.0278	om:f:0.0000	aa:Z:L	sel:Z:Neutral
+S	C33	CAG	RC:i:2	pp:f:0.0404	oc:f:0.0278	om:f:2.5721	aa:Z:A/Q	sel:Z:Neutral
+S	C34	TGG	RC:i:1	pp:f:0.0471	oc:f:0.0139	om:f:1.0000	aa:Z:W	sel:Z:Neutral
+S	C35	GTG	RC:i:1	pp:f:0.0462	oc:f:0.0139	om:f:1.0000	aa:Z:V	sel:Z:Neutral
+S	C36	AAG	RC:i:1	pp:f:0.0436	oc:f:0.0139	om:f:1.0000	aa:Z:K	sel:Z:Neutral
+S	C37	CTG	RC:i:2	pp:f:0.4377	oc:f:0.0278	om:f:0.0000	aa:Z:L	sel:Z:Neutral
+S	C38	TGT	RC:i:2	pp:f:0.4929	oc:f:0.0278	om:f:12.3125	aa:Z:C/L	sel:Z:Neutral
+S	C39	CTG	RC:i:2	pp:f:0.4886	oc:f:0.0278	om:f:2.2858	aa:Z:L/V	sel:Z:Neutral
+S	C40	TCC	RC:i:2	pp:f:0.4937	oc:f:0.0278	om:f:0.0000	aa:Z:S	sel:Z:Neutral
+S	C41	AAA	RC:i:2	pp:f:0.4944	oc:f:0.0278	om:f:0.0013	aa:Z:K/Q	sel:Z:Neutral
+S	C42	GCA	RC:i:2	pp:f:0.4939	oc:f:0.0278	om:f:409881.6447	aa:Z:A/G	sel:Z:Neutral
+S	C43	TCA	RC:i:2	pp:f:0.4927	oc:f:0.0278	om:f:0.0000	aa:Z:S	sel:Z:Neutral
+S	C44	GGC	RC:i:1	pp:f:0.4982	oc:f:0.0139	om:f:1.0000	aa:Z:G	sel:Z:Neutral
+S	C45	GGC	RC:i:1	pp:f:0.4983	oc:f:0.0139	om:f:1.0000	aa:Z:G	sel:Z:Neutral
+S	C46	CGC	RC:i:1	pp:f:0.9933	oc:f:0.0139	om:f:1.0000	aa:Z:R	sel:Z:Neutral
+S	C47	TGT	RC:i:1	pp:f:0.9960	oc:f:0.0139	om:f:1.0000	aa:Z:C	sel:Z:Neutral
+S	C48	CGT	RC:i:1	pp:f:0.9972	oc:f:0.0139	om:f:1.0000	aa:Z:R	sel:Z:Neutral
+S	C49	TTC	RC:i:2	pp:f:0.9922	oc:f:0.0278	om:f:0.0000	aa:Z:F	sel:Z:Purifying
+S	C50	GAA	RC:i:2	pp:f:0.9885	oc:f:0.0278	om:f:0.3004	aa:Z:E/G	sel:Z:Neutral
+S	C51	ATC	RC:i:1	pp:f:0.9907	oc:f:0.0139	om:f:1.0000	aa:Z:I	sel:Z:Neutral
+S	C52	CTG	RC:i:1	pp:f:0.9939	oc:f:0.0139	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C53	ATC	RC:i:1	pp:f:0.9923	oc:f:0.0139	om:f:1.0000	aa:Z:I	sel:Z:Neutral
+S	C54	ATG	RC:i:16	pp:f:0.9092	oc:f:0.2222	om:f:1820.3125	aa:Z:M/V	sel:Z:Neutral
+S	C55	ATG	RC:i:66	pp:f:0.9975	oc:f:0.9167	om:f:1192.3838	aa:Z:E/L/M	sel:Z:Neutral
+S	C56	GGG	RC:i:66	pp:f:0.9922	oc:f:0.9167	om:f:0.1993	aa:Z:A/G/S	sel:Z:Purifying
+S	C57	ACA	RC:i:67	pp:f:0.9852	oc:f:0.9306	om:f:0.2417	aa:Z:I/N/S/T/V	sel:Z:Purifying
+S	C58	AAG	RC:i:68	pp:f:0.9846	oc:f:0.9444	om:f:0.3617	aa:Z:A/E/G/K/M/N/Q/R/S	sel:Z:Purifying
+S	C59	GCG	RC:i:68	pp:f:0.9868	oc:f:0.9444	om:f:0.7471	aa:Z:A/E/G/M/S/T	sel:Z:Neutral
+S	C60	AAA	RC:i:68	pp:f:0.9825	oc:f:0.9444	om:f:1.1800	aa:Z:D/E/G/I/K/P/Q/R/T	sel:Z:Neutral
+S	C61	GCC	RC:i:68	pp:f:0.9919	oc:f:0.9444	om:f:1.2432	aa:Z:A/D/F/P/R/T/V	sel:Z:Neutral
+S	C62	GGG	RC:i:67	pp:f:0.9692	oc:f:0.9306	om:f:0.7300	aa:Z:A/D/E/G/S/W	sel:Z:Neutral
+S	C63	CAA	RC:i:7	pp:f:0.9083	oc:f:0.0972	om:f:0.9041	aa:Z:H/K/Q/R/T	sel:Z:Neutral
+S	C64	AGG	RC:i:69	pp:f:0.9975	oc:f:0.9583	om:f:0.5624	aa:Z:E/G/K/R/S/W	sel:Z:Neutral
+S	C65	AAA	RC:i:69	pp:f:0.9970	oc:f:0.9583	om:f:2.1579	aa:Z:E/G/H/K/Q/R/S/T	sel:Z:Neutral
+S	C66	CAG	RC:i:72	pp:f:0.9969	oc:f:1.0000	om:f:0.7699	aa:Z:C/E/H/L/P/Q/R	sel:Z:Neutral
+S	C67	TTG	RC:i:72	pp:f:0.9842	oc:f:1.0000	om:f:0.4314	aa:Z:A/F/G/L/M/S/T/W	sel:Z:Neutral
+S	C68	CTT	RC:i:71	pp:f:0.9683	oc:f:0.9861	om:f:0.7137	aa:Z:C/F/H/I/L/P/Q/R/S	sel:Z:Neutral
+S	C69	CTC	RC:i:72	pp:f:0.9511	oc:f:1.0000	om:f:1.3239	aa:Z:F/K/L/V/Y	sel:Z:Neutral
+S	C70	ATT	RC:i:3	pp:f:0.8984	oc:f:0.0417	om:f:0.8459	aa:Z:A/I/V	sel:Z:Neutral
+S	C71	TTC	RC:i:71	pp:f:0.9549	oc:f:0.9861	om:f:0.3730	aa:Z:F/K/L/V	sel:Z:Neutral
+S	C72	ACG	RC:i:71	pp:f:0.9870	oc:f:0.9861	om:f:0.2686	aa:Z:A/D/E/I/T/V	sel:Z:Purifying
+S	C73	TCG	RC:i:71	pp:f:0.9805	oc:f:0.9861	om:f:0.9147	aa:Z:A/C/L/M/P/S/T	sel:Z:Neutral
+S	C74	GTG	RC:i:70	pp:f:0.9935	oc:f:0.9722	om:f:0.9105	aa:Z:A/E/L/M/S/V	sel:Z:Neutral
+S	C75	ATC	RC:i:71	pp:f:0.9943	oc:f:0.9861	om:f:0.8261	aa:Z:A/I/N/S/T/V	sel:Z:Neutral
+S	C76	CTG	RC:i:72	pp:f:0.9146	oc:f:1.0000	om:f:0.1873	aa:Z:L/P/R/V	sel:Z:Purifying
+S	C77	TTG	RC:i:13	pp:f:0.8394	oc:f:0.1806	om:f:40259.3994	aa:Z:G/L/S	sel:Z:Neutral
+S	C78	TGC	RC:i:72	pp:f:0.7803	oc:f:1.0000	om:f:0.4478	aa:Z:C/G/R/S	sel:Z:Neutral
+S	C79	GGC	RC:i:2	pp:f:0.8069	oc:f:0.0278	om:f:0.0001	aa:Z:G	sel:Z:Neutral
+S	C80	TCC	RC:i:72	pp:f:0.9718	oc:f:1.0000	om:f:0.3789	aa:Z:C/F/L/P/S	sel:Z:Purifying
+S	C81	CTG	RC:i:72	pp:f:0.9978	oc:f:1.0000	om:f:1.4724	aa:Z:L/P/Q/S/T/V	sel:Z:Neutral
+S	C82	GCA	RC:i:71	pp:f:0.9998	oc:f:0.9861	om:f:0.3282	aa:Z:A/E/T/V	sel:Z:Purifying
+S	C83	TTG	RC:i:71	pp:f:0.9988	oc:f:0.9861	om:f:0.4631	aa:Z:A/L/M/Q/S/T/V/W	sel:Z:Purifying
+S	C84	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:4.4705	aa:Z:C/D/G/S/T	sel:Z:Diversifying
+S	C85	AGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3630	aa:Z:E/K/R/S/W	sel:Z:Purifying
+S	C86	GGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1710	aa:Z:A/G/S/V	sel:Z:Purifying
+S	C87	ACA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.5968	aa:Z:A/D/E/G/N/R/S/T/V	sel:Z:Neutral
+S	C88	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0331	aa:Z:L/V	sel:Z:Purifying
+S	C89	TAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6616	aa:Z:D/F/H/Q/S/Y	sel:Z:Neutral
+S	C90	ACT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3605	aa:Z:I/S/T	sel:Z:Purifying
+S	C91	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2459	aa:Z:A/F/N/P/S/Y	sel:Z:Purifying
+S	C92	GAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6680	aa:Z:A/D/E/K/N/Q/S/T/Y	sel:Z:Neutral
+S	C93	CCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5032	aa:Z:G/H/K/P/R/S/T	sel:Z:Neutral
+S	C94	GAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2.3397	aa:Z:D/E/H/K/L/N/V	sel:Z:Neutral
+S	C95	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0719	aa:Z:I/V	sel:Z:Purifying
+S	C96	AGA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2.8251	aa:Z:D/E/K/Q/R/S	sel:Z:Neutral
+S	C97	GTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4506	aa:Z:I/V	sel:Z:Neutral
+S	C98	GCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8516	aa:Z:A/D/G/P	sel:Z:Neutral
+S	C99	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1769	aa:Z:E/Q	sel:Z:Neutral
+S	C100	AAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3305	aa:Z:D/H/N	sel:Z:Neutral
+S	C101	AAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8157	aa:Z:E/K/N/Q/S	sel:Z:Neutral
+S	C102	CCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2518	aa:Z:A/F/M/P/R/S/T	sel:Z:Purifying
+S	C103	GCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.4829	aa:Z:A/I/V	sel:Z:Neutral
+S	C104	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3023	aa:Z:K/M/R/T	sel:Z:Purifying
+S	C105	TTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0000	aa:Z:L	sel:Z:Purifying
+S	C106	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.1282	aa:Z:L/P/S/T/Y	sel:Z:Neutral
+S	C107	TGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:C	sel:Z:Purifying
+S	C108	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.4058	aa:Z:A/H/I/S/T/Y	sel:Z:Neutral
+S	C109	TAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4631	aa:Z:F/H/Y	sel:Z:Neutral
+S	C110	TCG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0333	aa:Z:S/T	sel:Z:Purifying
+S	C111	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3135	aa:Z:D/G/S	sel:Z:Neutral
+S	C112	TTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0852	aa:Z:F/Y	sel:Z:Purifying
+S	C113	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6029	aa:Z:A/D/G/N/R/S/T/V	sel:Z:Neutral
+S	C114	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.0338	aa:Z:N/S/V/Y	sel:Z:Neutral
+S	C115	CCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0532	aa:Z:A/P	sel:Z:Purifying
+S	C116	CGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0000	aa:Z:R	sel:Z:Purifying
+S	C117	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0008	aa:Z:V	sel:Z:Neutral
+S	C118	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:E	sel:Z:Purifying
+S	C119	TGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.0000	aa:Z:W	sel:Z:Neutral
+S	C120	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:K	sel:Z:Purifying
+S	C121	TTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:F	sel:Z:Purifying
+S	C122	GCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4952	aa:Z:A/D/S/T/V	sel:Z:Neutral
+S	C123	CAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8815	aa:Z:H/K/N/Q/R	sel:Z:Neutral
+S	C124	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0106	aa:Z:G/R	sel:Z:Purifying
+S	C125	GAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3198	aa:Z:D/G/N/S/T	sel:Z:Purifying
+S	C126	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5934	aa:Z:D/G/I/T/V	sel:Z:Neutral
+S	C127	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6128	aa:Z:A/K/R/S/T	sel:Z:Neutral
+S	C128	AGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5203	aa:Z:A/G/K/Q/R/S/T	sel:Z:Neutral
+S	C129	CTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0269	aa:Z:F/L	sel:Z:Purifying
+S	C130	GTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0751	aa:Z:I/V	sel:Z:Purifying
+S	C131	TGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2649	aa:Z:C/S	sel:Z:Neutral
+S	C132	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0898	aa:Z:F/H/Y	sel:Z:Purifying
+S	C133	AAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4397	aa:Z:D/H/K/N/S	sel:Z:Neutral
+S	C134	AAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2.9764	aa:Z:G/N/S	sel:Z:Neutral
+S	C135	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0523	aa:Z:K/Q	sel:Z:Purifying
+S	C136	ATC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0963	aa:Z:I/V	sel:Z:Purifying
+S	C137	ACA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0498	aa:Z:I/T	sel:Z:Purifying
+S	C138	GCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0857	aa:Z:A/G	sel:Z:Purifying
+S	C139	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6332	aa:Z:P/S	sel:Z:Neutral
+S	C140	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0662	aa:Z:F/Y	sel:Z:Purifying
+S	C141	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3667	aa:Z:A/E/K/Q/T	sel:Z:Neutral
+S	C142	GAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6841	aa:Z:D/G/N/S	sel:Z:Neutral
+S	C143	CGA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:R	sel:Z:Purifying
+S	C144	GTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:V	sel:Z:Purifying
+S	C145	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5527	aa:Z:A/H/I/K/R/S/T/V	sel:Z:Neutral
+S	C146	TTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2390	aa:Z:F/I/L	sel:Z:Neutral
+S	C147	TCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1878	aa:Z:L/S/T/V	sel:Z:Purifying
+S	C148	CCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2974	aa:Z:A/D/E/G/H/L/N/P/Q/S/T	sel:Z:Purifying
+S	C149	AGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5941	aa:Z:A/D/N/S/T	sel:Z:Neutral
+S	C150	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4575	aa:Z:D/G/N	sel:Z:Neutral
+S	C151	ATC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0804	aa:Z:I/L	sel:Z:Purifying
+S	C152	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8815	aa:Z:A/E/H/S/T/Y	sel:Z:Neutral
+S	C153	TTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2426	aa:Z:F/I	sel:Z:Neutral
+S	C154	CAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6467	aa:Z:H/K/N/Q/R/S/T/Y	sel:Z:Neutral
+S	C155	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1205	aa:Z:E/Q/S/T	sel:Z:Purifying
+S	C156	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1244	aa:Z:A/V	sel:Z:Purifying
+S	C157	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1411	aa:Z:E/T	sel:Z:Purifying
+S	C158	CGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1591	aa:Z:K/R	sel:Z:Purifying
+S	C159	AAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2014	aa:Z:E/G/K/N/R	sel:Z:Purifying
+S	C160	GAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0003	aa:Z:D	sel:Z:Purifying
+S	C161	ACG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1163	aa:Z:N/S/T	sel:Z:Purifying
+S	C162	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:G	sel:Z:Purifying
+S	C163	ATG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3525	aa:Z:A/E/I/K/L/M/S/T/V	sel:Z:Purifying
+S	C164	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0000	aa:Z:Y	sel:Z:Purifying
+S	C165	ACT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0000	aa:Z:T	sel:Z:Purifying
+S	C166	TGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:C	sel:Z:Purifying
+S	C167	ATG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.0000	aa:Z:M	sel:Z:Neutral
+S	C168	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:V	sel:Z:Purifying
+S	C169	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2246	aa:Z:S/T	sel:Z:Purifying
+S	C170	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1193	aa:Z:D/E/G/Q	sel:Z:Purifying
+S	C171	GAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5633	aa:Z:A/D/E/G/H/N/P/S	sel:Z:Neutral
+S	C172	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3407	aa:Z:D/E/G/N/S	sel:Z:Purifying
+S	C173	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:G	sel:Z:Purifying
+S	C174	AAC	RC:i:72	pp:f:0.9931	oc:f:1.0000	om:f:0.8162	aa:Z:E/K/N/Q/T	sel:Z:Neutral
+S	C175	ACC	RC:i:71	pp:f:0.9931	oc:f:0.9861	om:f:1.7631	aa:Z:A/D/E/K/N/Q/S/T	sel:Z:Neutral
+S	C176	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0000	aa:Z:Y	sel:Z:Purifying
+S	C177	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6597	aa:Z:A/E/G/K/R	sel:Z:Neutral
+S	C178	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:E	sel:Z:Purifying
+S	C179	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:4.2452	aa:Z:A/G/I/T/V	sel:Z:Neutral
+S	C180	AGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.3682	aa:Z:E/I/K/N/S/T	sel:Z:Neutral
+S	C181	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6498	aa:Z:I/M/V	sel:Z:Neutral
+S	C182	CAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.4937	aa:Z:D/E/H/K/N/Q/R/Y	sel:Z:Neutral
+S	C183	CTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:L	sel:Z:Purifying
+S	C184	ATT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8457	aa:Z:I/L/T/V	sel:Z:Neutral
+S	C185	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0004	aa:Z:V	sel:Z:Purifying
+S	C186	CTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1128	aa:Z:I/L/R/V	sel:Z:Purifying
+S	C187	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:V	sel:Z:Purifying
+S	C188	CCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0769	aa:Z:A/P	sel:Z:Purifying
+S	C189	CCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:P	sel:Z:Purifying
+S	C190	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:S	sel:Z:Purifying
+S	C191	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0383	aa:Z:K/R	sel:Z:Purifying
+S	C192	CCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:P	sel:Z:Purifying
+S	C193	ACA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1603	aa:Z:A/K/T/V	sel:Z:Purifying
+S	C194	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4619	aa:Z:A/I/L/V	sel:Z:Neutral
+S	C195	AAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6985	aa:Z:A/D/H/N/Q/S	sel:Z:Neutral
+S	C196	ATC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5754	aa:Z:I/L/V	sel:Z:Neutral
+S	C197	CCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:P	sel:Z:Purifying
+S	C198	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1456	aa:Z:A/P/S/T	sel:Z:Purifying
+S	C199	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:S	sel:Z:Purifying
+S	C200	GCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8421	aa:Z:A/I/L/P/T/V	sel:Z:Neutral
+S	C201	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:421.8750	aa:Z:I/T	sel:Z:Neutral
+S	C202	ATT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:I	sel:Z:Purifying
+S	C203	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:G	sel:Z:Purifying
+S	C204	AAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5713	aa:Z:K/N/Q/S/T/Y	sel:Z:Neutral
+S	C205	CGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0467	aa:Z:Q/R	sel:Z:Purifying
+S	C206	GCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2720	aa:Z:A/I/T/V	sel:Z:Purifying
+S	C207	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1321	aa:Z:I/V	sel:Z:Purifying
+S	C208	CTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2000	aa:Z:F/L	sel:Z:Neutral
+S	C209	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1394	aa:Z:I/S/T	sel:Z:Purifying
+S	C210	TGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0003	aa:Z:C	sel:Z:Purifying
+S	C211	TCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0959	aa:Z:L/S	sel:Z:Purifying
+S	C212	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:E	sel:Z:Purifying
+S	C213	AAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.3445	aa:Z:E/K/N/P/Q/R/S/T	sel:Z:Neutral
+S	C214	GAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0239	aa:Z:D/E/N	sel:Z:Purifying
+S	C215	GGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:G	sel:Z:Purifying
+S	C216	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:S	sel:Z:Purifying
+S	C217	CCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:P	sel:Z:Purifying
+S	C218	CCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0929	aa:Z:A/P/S	sel:Z:Purifying
+S	C219	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0737	aa:Z:P/S	sel:Z:Purifying
+S	C220	GAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2147	aa:Z:E/K/Q/T	sel:Z:Purifying
+S	C221	TAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6186	aa:Z:F/Y	sel:Z:Neutral
+S	C222	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:3.1749	aa:Z:D/F/H/K/L/Q/R/S/T/Y	sel:Z:Diversifying
+S	C223	TGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.0000	aa:Z:W	sel:Z:Neutral
+S	C224	TTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8278	aa:Z:F/L/Y	sel:Z:Neutral
+S	C225	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3465	aa:Z:K/R	sel:Z:Purifying
+S	C226	GAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1073	aa:Z:D/N	sel:Z:Purifying
+S	C227	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0003	aa:Z:G	sel:Z:Purifying
+S	C228	GTA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4147	aa:Z:I/K/L/M/T/V	sel:Z:Purifying
+S	C229	CTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2.5663	aa:Z:A/D/E/F/K/L/M/P/Q/R/V	sel:Z:Diversifying
+S	C230	ATG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2007.8125	aa:Z:I/L/M	sel:Z:Neutral
+S	C231	CCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1144	aa:Z:L/P/S	sel:Z:Purifying
+S	C232	ACG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8161	aa:Z:A/D/E/L/M/P/Q/S/T/V	sel:Z:Neutral
+S	C233	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1748	aa:Z:D/E/N	sel:Z:Purifying
+S	C234	CCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4188	aa:Z:A/P	sel:Z:Neutral
+S	C235	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0387	aa:Z:K/T	sel:Z:Purifying
+S	C236	AGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.7383	aa:Z:G/H/K/N/Q/R/S/T	sel:Z:Neutral
+S	C237	AAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.7016	aa:Z:D/N/S/T	sel:Z:Neutral
+S	C238	CGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0960	aa:Z:R/S	sel:Z:Purifying
+S	C239	GCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1790	aa:Z:A/T	sel:Z:Purifying
+S	C240	TTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0006	aa:Z:F	sel:Z:Purifying
+S	C241	AGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:4041.0156	aa:Z:F/I/R/S/V	sel:Z:Diversifying
+S	C242	AAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:N	sel:Z:Purifying
+S	C243	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:S	sel:Z:Purifying
+S	C244	TCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:S	sel:Z:Purifying
+S	C245	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:Y	sel:Z:Purifying
+S	C246	ACC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.2580	aa:Z:I/N/S/T/V	sel:Z:Neutral
+S	C247	CTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3683	aa:Z:I/L/M/V	sel:Z:Neutral
+S	C248	AAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3821	aa:Z:D/F/I/N/Y	sel:Z:Purifying
+S	C249	CCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.7838	aa:Z:E/H/L/P/Q/R/S	sel:Z:Neutral
+S	C250	AAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3866	aa:Z:E/H/K/M/N/Q/T	sel:Z:Neutral
+S	C251	ACA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2945	aa:Z:S/T	sel:Z:Purifying
+S	C252	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:G	sel:Z:Purifying
+S	C253	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0906	aa:Z:D/E/K/Q	sel:Z:Purifying
+S	C254	CTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0005	aa:Z:L	sel:Z:Purifying
+S	C255	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.4040	aa:Z:A/I/T/V	sel:Z:Neutral
+S	C256	TTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:F	sel:Z:Purifying
+S	C257	GAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2175	aa:Z:D/E/N	sel:Z:Purifying
+S	C258	CCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0153	aa:Z:A/P	sel:Z:Purifying
+S	C259	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5784	aa:Z:L/M/V	sel:Z:Neutral
+S	C260	TCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1023	aa:Z:S/T	sel:Z:Purifying
+S	C261	GCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.5737	aa:Z:A/S/T/V	sel:Z:Neutral
+S	C262	TCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.1835	aa:Z:A/F/S/T/V/W/Y	sel:Z:Neutral
+S	C263	GAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:D	sel:Z:Purifying
+S	C264	ACT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.4416	aa:Z:A/S/T	sel:Z:Purifying
+S	C265	GGA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1774	aa:Z:A/G	sel:Z:Purifying
+S	C266	GAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3041	aa:Z:A/D/E/K/Q	sel:Z:Purifying
+S	C267	TAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0341	aa:Z:F/Y	sel:Z:Purifying
+S	C268	ACT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6208	aa:Z:F/I/K/M/S/T/V/Y	sel:Z:Neutral
+S	C269	TGT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:C	sel:Z:Purifying
+S	C270	CAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.7501	aa:Z:E/L/Q/T	sel:Z:Neutral
+S	C271	GCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0257	aa:Z:A/V	sel:Z:Purifying
+S	C272	CAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8349	aa:Z:E/H/Q/R/S/T	sel:Z:Neutral
+S	C273	AAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:N	sel:Z:Purifying
+S	C274	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0507	aa:Z:E/G	sel:Z:Purifying
+S	C275	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8813	aa:Z:F/I/Q/V/Y	sel:Z:Neutral
+S	C276	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.5499	aa:Z:G/K/Q	sel:Z:Neutral
+S	C277	ACA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.9730	aa:Z:A/F/I/L/M/P/Q/S/T/V	sel:Z:Neutral
+S	C278	CCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3423	aa:Z:A/D/P/S	sel:Z:Purifying
+S	C279	ATG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.2327	aa:Z:A/E/M/R/T/V	sel:Z:Neutral
+S	C280	AGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8737	aa:Z:K/L/M/R/T/V	sel:Z:Neutral
+S	C281	TCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:S	sel:Z:Purifying
+S	C282	GAC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1470	aa:Z:D/E/N	sel:Z:Purifying
+S	C283	GCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6538	aa:Z:A/I/P/S/T/V	sel:Z:Neutral
+S	C284	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2871	aa:Z:A/F/L/M/V	sel:Z:Purifying
+S	C285	CGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2.3691	aa:Z:F/H/L/N/R/V	sel:Z:Neutral
+S	C286	ATG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:322.2904	aa:Z:M/V	sel:Z:Neutral
+S	C287	GAA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.3957	aa:Z:D/E/Q/T	sel:Z:Neutral
+S	C288	GCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:A	sel:Z:Purifying
+S	C289	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:5.4986	aa:Z:A/T/V	sel:Z:Diversifying
+S	C290	GAG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:E	sel:Z:Purifying
+S	C291	CTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.8974	aa:Z:L/M/R/V	sel:Z:Neutral
+S	C292	AAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:N	sel:Z:Purifying
+S	C293	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:V	sel:Z:Purifying
+S	C294	GGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0577	aa:Z:G/W	sel:Z:Purifying
+S	C295	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.5223	aa:Z:A/G/V	sel:Z:Neutral
+S	C296	ATC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0000	aa:Z:I	sel:Z:Purifying
+S	C297	GTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0008	aa:Z:V	sel:Z:Neutral
+S	C298	GCA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0294	aa:Z:A/V	sel:Z:Purifying
+S	C299	GCT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0574	aa:Z:A/G	sel:Z:Purifying
+S	C300	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:V	sel:Z:Purifying
+S	C301	CTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0694	aa:Z:F/I/L	sel:Z:Purifying
+S	C302	GTA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0305	aa:Z:I/V	sel:Z:Purifying
+S	C303	ACA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0315	aa:Z:S/T	sel:Z:Purifying
+S	C304	CTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0958	aa:Z:A/L	sel:Z:Purifying
+S	C305	ATT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2268	aa:Z:F/I/L/V	sel:Z:Purifying
+S	C306	CTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:L	sel:Z:Purifying
+S	C307	CTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:L	sel:Z:Purifying
+S	C308	GGA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0002	aa:Z:G	sel:Z:Purifying
+S	C309	GTC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.0037	aa:Z:A/F/I/L/V	sel:Z:Neutral
+S	C310	TTG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0001	aa:Z:L	sel:Z:Purifying
+S	C311	ATT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.6303	aa:Z:A/I/M/V	sel:Z:Neutral
+S	C312	TTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2351	aa:Z:A/F/G/L	sel:Z:Purifying
+S	C313	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1506	aa:Z:A/G	sel:Z:Purifying
+S	C314	ATC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:2543.0903	aa:Z:A/I/V	sel:Z:Neutral
+S	C315	TGG	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.0000	aa:Z:W	sel:Z:Neutral
+S	C316	TTT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0400	aa:Z:F/Y	sel:Z:Purifying
+S	C317	GCC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.2293	aa:Z:A/S	sel:Z:Neutral
+S	C318	TAT	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0951	aa:Z:H/Y	sel:Z:Purifying
+S	C319	AGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:1.6803	aa:Z:H/K/N/R/S/T	sel:Z:Neutral
+S	C320	CGA	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.1197	aa:Z:H/R	sel:Z:Purifying
+S	C321	GGC	RC:i:72	pp:f:1.0000	oc:f:1.0000	om:f:0.0003	aa:Z:G	sel:Z:Purifying
+S	C322	TAC	RC:i:72	pp:f:0.9954	oc:f:1.0000	om:f:0.1984	aa:Z:F/H/Y	sel:Z:Purifying
+S	C323	TTT	RC:i:72	pp:f:0.9525	oc:f:1.0000	om:f:0.2300	aa:Z:C/F/L	sel:Z:Neutral
+S	C324	GAG	RC:i:15	pp:f:0.9984	oc:f:0.2083	om:f:0.4773	aa:Z:E/N	sel:Z:Neutral
+S	C325	AGT	RC:i:3	pp:f:0.9992	oc:f:0.0417	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C326	AAG	RC:i:3	pp:f:0.9994	oc:f:0.0417	om:f:1.0000	aa:Z:K	sel:Z:Neutral
+S	C327	TAT	RC:i:3	pp:f:0.9945	oc:f:0.0417	om:f:1.0000	aa:Z:Y	sel:Z:Neutral
+S	C328	TTG	RC:i:3	pp:f:0.9908	oc:f:0.0417	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C329	CCC	RC:i:3	pp:f:0.9994	oc:f:0.0417	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C330	CTA	RC:i:3	pp:f:0.9969	oc:f:0.0417	om:f:0.0001	aa:Z:L	sel:Z:Neutral
+S	C331	AAG	RC:i:3	pp:f:0.0417	oc:f:0.0417	om:f:1.0000	aa:Z:K	sel:Z:Neutral
+S	C332	GCT	RC:i:3	pp:f:0.0417	oc:f:0.0417	om:f:12699.2188	aa:Z:A/T	sel:Z:Neutral
+S	C333	CTC	RC:i:3	pp:f:0.0417	oc:f:0.0417	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C334	CTT	RC:i:3	pp:f:0.0417	oc:f:0.0417	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C335	TGT	RC:i:3	pp:f:0.0417	oc:f:0.0417	om:f:1.0000	aa:Z:C	sel:Z:Neutral
+S	C336	ATC	RC:i:3	pp:f:0.0416	oc:f:0.0417	om:f:1.0000	aa:Z:I	sel:Z:Neutral
+S	C337	GTT	RC:i:3	pp:f:0.0406	oc:f:0.0417	om:f:2.3284	aa:Z:C/V	sel:Z:Neutral
+S	C338	CCA	RC:i:3	pp:f:0.0404	oc:f:0.0417	om:f:0.0000	aa:Z:P	sel:Z:Neutral
+S	C339	TTC	RC:i:3	pp:f:0.0363	oc:f:0.0417	om:f:0.8967	aa:Z:F/H	sel:Z:Neutral
+S	C340	CAG	RC:i:3	pp:f:0.0351	oc:f:0.0417	om:f:0.2084	aa:Z:L/Q	sel:Z:Neutral
+S	C341	GGT	RC:i:3	pp:f:0.0297	oc:f:0.0417	om:f:68159.1797	aa:Z:G/P	sel:Z:Neutral
+S	C342	ATG	RC:i:3	pp:f:0.0298	oc:f:0.0417	om:f:0.9194	aa:Z:A/M	sel:Z:Neutral
+S	C343	GTT	RC:i:3	pp:f:0.0309	oc:f:0.0417	om:f:0.7585	aa:Z:P/V	sel:Z:Neutral
+S	C344	TAT	RC:i:3	pp:f:0.0309	oc:f:0.0417	om:f:0.2033	aa:Z:C/Y	sel:Z:Neutral
+S	C345	GGT	RC:i:3	pp:f:0.0317	oc:f:0.0417	om:f:20022.0603	aa:Z:C/G	sel:Z:Neutral
+S	C346	CCT	RC:i:2	pp:f:0.0337	oc:f:0.0278	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C347	CAT	RC:i:2	pp:f:0.0368	oc:f:0.0278	om:f:1.0000	aa:Z:H	sel:Z:Neutral
+S	C348	TTG	RC:i:2	pp:f:0.0369	oc:f:0.0278	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C349	AGT	RC:i:2	pp:f:0.0369	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C350	TCT	RC:i:2	pp:f:0.0338	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C351	GGC	RC:i:2	pp:f:0.0340	oc:f:0.0278	om:f:1.0000	aa:Z:G	sel:Z:Neutral
+S	C352	CCA	RC:i:2	pp:f:0.0341	oc:f:0.0278	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C353	GAT	RC:i:2	pp:f:0.0358	oc:f:0.0278	om:f:1.0000	aa:Z:D	sel:Z:Neutral
+S	C354	ACT	RC:i:2	pp:f:0.0366	oc:f:0.0278	om:f:1.0000	aa:Z:T	sel:Z:Neutral
+S	C355	ATG	RC:i:2	pp:f:0.0408	oc:f:0.0278	om:f:1.0000	aa:Z:M	sel:Z:Neutral
+S	C356	CCC	RC:i:2	pp:f:0.0394	oc:f:0.0278	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C357	AGG	RC:i:2	pp:f:0.0414	oc:f:0.0278	om:f:1485665.1306	aa:Z:M/R	sel:Z:Neutral
+S	C358	TGT	RC:i:2	pp:f:0.0549	oc:f:0.0278	om:f:1.0000	aa:Z:C	sel:Z:Neutral
+S	C359	TCT	RC:i:2	pp:f:0.0545	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C360	GGG	RC:i:2	pp:f:0.0550	oc:f:0.0278	om:f:1.0000	aa:Z:G	sel:Z:Neutral
+S	C361	GTT	RC:i:2	pp:f:0.0549	oc:f:0.0278	om:f:1.0000	aa:Z:V	sel:Z:Neutral
+S	C362	TTC	RC:i:2	pp:f:0.0549	oc:f:0.0278	om:f:1.0000	aa:Z:F	sel:Z:Neutral
+S	C363	TCC	RC:i:2	pp:f:0.0543	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C364	AGG	RC:i:2	pp:f:0.0545	oc:f:0.0278	om:f:1.0000	aa:Z:R	sel:Z:Neutral
+S	C365	AGT	RC:i:2	pp:f:0.0535	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C366	ACC	RC:i:2	pp:f:0.0512	oc:f:0.0278	om:f:1.0000	aa:Z:T	sel:Z:Neutral
+S	C367	ACT	RC:i:2	pp:f:0.0520	oc:f:0.0278	om:f:1.0000	aa:Z:T	sel:Z:Neutral
+S	C368	TGC	RC:i:2	pp:f:0.0548	oc:f:0.0278	om:f:1.0000	aa:Z:C	sel:Z:Neutral
+S	C369	CCC	RC:i:2	pp:f:0.0544	oc:f:0.0278	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C370	TCT	RC:i:2	pp:f:0.0545	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C371	AAC	RC:i:4	pp:f:0.0327	oc:f:0.0556	om:f:5849.6094	aa:Z:N/T	sel:Z:Neutral
+S	C372	ATA	RC:i:2	pp:f:0.0545	oc:f:0.0278	om:f:1.0000	aa:Z:I	sel:Z:Neutral
+S	C373	TAT	RC:i:2	pp:f:0.0543	oc:f:0.0278	om:f:1.0000	aa:Z:Y	sel:Z:Neutral
+S	C374	CAA	RC:i:2	pp:f:0.0548	oc:f:0.0278	om:f:1.0000	aa:Z:Q	sel:Z:Neutral
+S	C375	CTG	RC:i:2	pp:f:0.0551	oc:f:0.0278	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C376	CTA	RC:i:2	pp:f:0.7854	oc:f:0.0278	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C377	CAT	RC:i:2	pp:f:0.7743	oc:f:0.0278	om:f:1.0000	aa:Z:H	sel:Z:Neutral
+S	C378	ACT	RC:i:2	pp:f:0.7867	oc:f:0.0278	om:f:1.0000	aa:Z:T	sel:Z:Neutral
+S	C379	AGC	RC:i:2	pp:f:0.7835	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C380	TCC	RC:i:2	pp:f:0.7871	oc:f:0.0278	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C381	CCC	RC:i:2	pp:f:0.7865	oc:f:0.0278	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C382	ATC	RC:i:2	pp:f:0.7857	oc:f:0.0278	om:f:1.0000	aa:Z:I	sel:Z:Neutral
+S	C383	TTC	RC:i:2	pp:f:0.7821	oc:f:0.0278	om:f:1.0000	aa:Z:F	sel:Z:Neutral
+S	C384	CTG	RC:i:2	pp:f:0.7817	oc:f:0.0278	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C385	TAC	RC:i:3	pp:f:0.7827	oc:f:0.0417	om:f:1.0000	aa:Z:Y	sel:Z:Neutral
+S	C386	CAT	RC:i:2	pp:f:0.7882	oc:f:0.0278	om:f:1.0000	aa:Z:H	sel:Z:Neutral
+S	C387	GCT	RC:i:2	pp:f:0.7924	oc:f:0.0278	om:f:1.0000	aa:Z:A	sel:Z:Neutral
+S	C388	GTC	RC:i:3	pp:f:0.7807	oc:f:0.0417	om:f:1.0000	aa:Z:V	sel:Z:Neutral
+S	C389	TTC	RC:i:3	pp:f:0.8006	oc:f:0.0417	om:f:0.2622	aa:Z:F/L	sel:Z:Neutral
+S	C390	TGT	RC:i:3	pp:f:0.7983	oc:f:0.0417	om:f:0.6276	aa:Z:C/L	sel:Z:Neutral
+S	C391	CCT	RC:i:3	pp:f:0.8012	oc:f:0.0417	om:f:12685.5469	aa:Z:P/S	sel:Z:Neutral
+S	C392	GCT	RC:i:3	pp:f:0.7962	oc:f:0.0417	om:f:13727.0408	aa:Z:A/V	sel:Z:Neutral
+S	C393	GAC	RC:i:56	pp:f:0.6913	oc:f:0.7778	om:f:1795.0347	aa:Z:D/E	sel:Z:Neutral
+S	C394	ACT	RC:i:3	pp:f:0.9913	oc:f:0.0417	om:f:1.0000	aa:Z:T	sel:Z:Neutral
+S	C395	CAC	RC:i:3	pp:f:0.9918	oc:f:0.0417	om:f:0.0000	aa:Z:H	sel:Z:Purifying
+S	C396	CAT	RC:i:3	pp:f:0.9912	oc:f:0.0417	om:f:42729.1491	aa:Z:G/H	sel:Z:Neutral
+S	C397	CCC	RC:i:3	pp:f:0.9919	oc:f:0.0417	om:f:1.0000	aa:Z:P	sel:Z:Neutral
+S	C398	ATC	RC:i:3	pp:f:0.9925	oc:f:0.0417	om:f:0.0000	aa:Z:I	sel:Z:Purifying
+S	C399	TCT	RC:i:3	pp:f:0.9913	oc:f:0.0417	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C400	TCT	RC:i:3	pp:f:0.9912	oc:f:0.0417	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C401	CTT	RC:i:3	pp:f:0.9952	oc:f:0.0417	om:f:1.0000	aa:Z:L	sel:Z:Neutral
+S	C402	TCA	RC:i:3	pp:f:0.9968	oc:f:0.0417	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C403	AGA	RC:i:72	pp:f:0.9953	oc:f:1.0000	om:f:0.2368	aa:Z:G/K/R	sel:Z:Purifying
+S	C404	GCA	RC:i:72	pp:f:0.9911	oc:f:1.0000	om:f:3.1430	aa:Z:A/I/K/M/T/V	sel:Z:Diversifying
+S	C405	AAG	RC:i:72	pp:f:0.9966	oc:f:1.0000	om:f:0.2242	aa:Z:K/S	sel:Z:Neutral
+S	C406	AAA	RC:i:72	pp:f:0.9976	oc:f:1.0000	om:f:0.1533	aa:Z:K/P	sel:Z:Purifying
+S	C407	GGG	RC:i:71	pp:f:0.9983	oc:f:0.9861	om:f:0.1380	aa:Z:G/S	sel:Z:Purifying
+S	C408	ACC	RC:i:39	pp:f:0.7315	oc:f:0.5417	om:f:0.2320	aa:Z:P/S/T	sel:Z:Purifying
+S	C409	TCG	RC:i:61	pp:f:0.6311	oc:f:0.8472	om:f:0.3556	aa:Z:A/E/G/L/N/S/T	sel:Z:Purifying
+S	C410	AGT	RC:i:9	pp:f:0.8345	oc:f:0.1250	om:f:0.8944	aa:Z:A/S	sel:Z:Neutral
+S	C411	TCG	RC:i:44	pp:f:0.8775	oc:f:0.6111	om:f:0.0952	aa:Z:P/S/T	sel:Z:Purifying
+S	C412	AGT	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.6753	aa:Z:D/G/N/S/T	sel:Z:Neutral
+S	C413	AAG	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:K	sel:Z:Purifying
+S	C414	AAG	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:K	sel:Z:Purifying
+S	C415	GTG	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:V	sel:Z:Purifying
+S	C416	ATT	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:I	sel:Z:Purifying
+S	C417	TAC	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:Y	sel:Z:Purifying
+S	C418	AGC	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0487	aa:Z:N/S	sel:Z:Purifying
+S	C419	CAG	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:Q	sel:Z:Purifying
+S	C420	CCC	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0457	aa:Z:P/S	sel:Z:Purifying
+S	C421	ACT	RC:i:69	pp:f:0.9721	oc:f:0.9583	om:f:0.6551	aa:Z:A/N/S/T	sel:Z:Neutral
+S	C422	GCT	RC:i:69	pp:f:0.9718	oc:f:0.9583	om:f:0.1717	aa:Z:A/G/T	sel:Z:Purifying
+S	C423	CGA	RC:i:69	pp:f:0.9583	oc:f:0.9583	om:f:0.0001	aa:Z:R	sel:Z:Purifying
+S	C424	AGT	RC:i:1	pp:f:0.8625	oc:f:0.0139	om:f:1.0000	aa:Z:S	sel:Z:Neutral
+S	C425	AGT	RC:i:69	pp:f:0.8776	oc:f:0.9583	om:f:0.1564	aa:Z:N/R/S/T	sel:Z:Purifying
+S	C426	GAA	RC:i:69	pp:f:0.9713	oc:f:0.9583	om:f:0.2593	aa:Z:A/D/E/Q	sel:Z:Purifying
+S	C427	GGG	RC:i:69	pp:f:0.9620	oc:f:0.9583	om:f:0.0001	aa:Z:G	sel:Z:Purifying
+S	C428	GAA	RC:i:69	pp:f:0.9720	oc:f:0.9583	om:f:0.1013	aa:Z:D/E/Q	sel:Z:Purifying
+S	C429	TTC	RC:i:69	pp:f:0.9722	oc:f:0.9583	om:f:1.0000	aa:Z:F	sel:Z:Neutral
+S	C430	AGA	RC:i:69	pp:f:0.9720	oc:f:0.9583	om:f:0.1845	aa:Z:K/R	sel:Z:Purifying
+S	C431	CAG	RC:i:69	pp:f:0.9721	oc:f:0.9583	om:f:0.0001	aa:Z:Q	sel:Z:Purifying
+S	C432	ACC	RC:i:69	pp:f:0.9722	oc:f:0.9583	om:f:0.0001	aa:Z:T	sel:Z:Purifying
+S	C433	TCG	RC:i:69	pp:f:0.9722	oc:f:0.9583	om:f:0.0000	aa:Z:S	sel:Z:Purifying
+S	C434	TCA	RC:i:69	pp:f:0.9722	oc:f:0.9583	om:f:0.0001	aa:Z:S	sel:Z:Purifying
+S	C435	TTC	RC:i:69	pp:f:0.9722	oc:f:0.9583	om:f:0.0006	aa:Z:F	sel:Z:Purifying
+S	C436	CTG	RC:i:69	pp:f:0.9722	oc:f:0.9583	om:f:0.0004	aa:Z:L	sel:Z:Purifying
+S	C437	GTG	RC:i:70	pp:f:0.9604	oc:f:0.9722	om:f:488.2812	aa:Z:G/V	sel:Z:Neutral
+L	C1	+	C2	+	0M	ew:f:0.0483	sk:Z:colinear
+L	C1	+	C5	+	0M	ew:f:0.0125	sk:Z:bubble_indel
+L	C2	+	C3	+	0M	ew:f:0.0318	sk:Z:colinear
+L	C2	+	C6	+	0M	ew:f:0.0132	sk:Z:bubble_indel
+L	C3	+	C4	+	0M	ew:f:0.0172	sk:Z:colinear
+L	C3	+	C22	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C4	+	C5	+	0M	ew:f:0.0197	sk:Z:colinear
+L	C5	+	C6	+	0M	ew:f:0.0352	sk:Z:colinear
+L	C6	+	C7	+	0M	ew:f:0.0387	sk:Z:colinear
+L	C6	+	C15	+	0M	ew:f:0.0125	sk:Z:bubble_indel
+L	C7	+	C8	+	0M	ew:f:0.0397	sk:Z:colinear
+L	C8	+	C9	+	0M	ew:f:0.0297	sk:Z:colinear
+L	C8	+	C10	+	0M	ew:f:0.0102	sk:Z:bubble_indel
+L	C9	+	C10	+	0M	ew:f:0.0296	sk:Z:colinear
+L	C10	+	C11	+	0M	ew:f:0.0398	sk:Z:colinear
+L	C11	+	C12	+	0M	ew:f:0.0414	sk:Z:colinear
+L	C12	+	C13	+	0M	ew:f:0.0415	sk:Z:colinear
+L	C13	+	C14	+	0M	ew:f:0.0416	sk:Z:colinear
+L	C14	+	C15	+	0M	ew:f:0.0277	sk:Z:colinear
+L	C14	+	C25	+	0M	ew:f:0.0138	sk:Z:bubble_indel
+L	C15	+	C16	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C15	+	C20	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C16	+	C17	+	0M	ew:f:0.0283	sk:Z:colinear
+L	C17	+	C18	+	0M	ew:f:0.0290	sk:Z:colinear
+L	C18	+	C19	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C19	+	C20	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C20	+	C21	+	0M	ew:f:0.0416	sk:Z:colinear
+L	C21	+	C22	+	0M	ew:f:0.0416	sk:Z:colinear
+L	C22	+	C23	+	0M	ew:f:0.0555	sk:Z:colinear
+L	C23	+	C24	+	0M	ew:f:0.0485	sk:Z:colinear
+L	C24	+	C25	+	0M	ew:f:0.0416	sk:Z:colinear
+L	C24	+	C65	+	0M	ew:f:0.0127	sk:Z:bubble_indel
+L	C25	+	C26	+	0M	ew:f:0.0401	sk:Z:colinear
+L	C25	+	C30	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C26	+	C27	+	0M	ew:f:0.0387	sk:Z:colinear
+L	C27	+	C28	+	0M	ew:f:0.0296	sk:Z:colinear
+L	C27	+	C29	+	0M	ew:f:0.0106	sk:Z:bubble_indel
+L	C28	+	C29	+	0M	ew:f:0.0296	sk:Z:colinear
+L	C29	+	C30	+	0M	ew:f:0.0273	sk:Z:colinear
+L	C29	+	C34	+	0M	ew:f:0.0127	sk:Z:bubble_indel
+L	C29	+	C37	+	0M	ew:f:0.0138	sk:Z:bubble_indel
+L	C30	+	C31	+	0M	ew:f:0.0414	sk:Z:colinear
+L	C31	+	C32	+	0M	ew:f:0.0302	sk:Z:colinear
+L	C31	+	C36	+	0M	ew:f:0.0114	sk:Z:bubble_indel
+L	C31	+	C41	+	0M	ew:f:0.0138	sk:Z:bubble_indel
+L	C32	+	C33	+	0M	ew:f:0.0140	sk:Z:colinear
+L	C33	+	C34	+	0M	ew:f:0.0140	sk:Z:colinear
+L	C33	+	C62	+	0M	ew:f:0.0138	sk:Z:bubble_indel
+L	C34	+	C35	+	0M	ew:f:0.0267	sk:Z:colinear
+L	C35	+	C36	+	0M	ew:f:0.0152	sk:Z:colinear
+L	C36	+	C37	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C37	+	C38	+	0M	ew:f:0.0276	sk:Z:colinear
+L	C38	+	C39	+	0M	ew:f:0.0276	sk:Z:colinear
+L	C39	+	C40	+	0M	ew:f:0.0276	sk:Z:colinear
+L	C40	+	C41	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C41	+	C42	+	0M	ew:f:0.0277	sk:Z:colinear
+L	C42	+	C43	+	0M	ew:f:0.0277	sk:Z:colinear
+L	C43	+	C44	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C44	+	C45	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C45	+	C46	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C46	+	C47	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C47	+	C48	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C48	+	C49	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C49	+	C50	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C50	+	C51	+	0M	ew:f:0.0139	sk:Z:colinear
+L	C50	+	C57	+	0M	ew:f:0.0126	sk:Z:bubble_indel
+L	C51	+	C52	+	0M	ew:f:0.0140	sk:Z:colinear
+L	C52	+	C53	+	0M	ew:f:0.0141	sk:Z:colinear
+L	C53	+	C54	+	0M	ew:f:0.0141	sk:Z:colinear
+L	C54	+	C55	+	0M	ew:f:0.1944	sk:Z:colinear
+L	C54	+	C58	+	0M	ew:f:0.0278	sk:Z:bubble_indel
+L	C55	+	C56	+	0M	ew:f:0.9167	sk:Z:colinear
+L	C56	+	C57	+	0M	ew:f:0.9028	sk:Z:colinear
+L	C56	+	C60	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C57	+	C58	+	0M	ew:f:0.9054	sk:Z:colinear
+L	C57	+	C66	+	0M	ew:f:0.0126	sk:Z:bubble_indel
+L	C58	+	C59	+	0M	ew:f:0.9332	sk:Z:colinear
+L	C59	+	C60	+	0M	ew:f:0.9305	sk:Z:colinear
+L	C60	+	C61	+	0M	ew:f:0.9444	sk:Z:colinear
+L	C61	+	C62	+	0M	ew:f:0.9166	sk:Z:colinear
+L	C61	+	C63	+	0M	ew:f:0.0278	sk:Z:bubble_indel
+L	C62	+	C63	+	0M	ew:f:0.0931	sk:Z:colinear
+L	C62	+	C64	+	0M	ew:f:0.8370	sk:Z:bubble_indel
+L	C63	+	C64	+	0M	ew:f:0.1069	sk:Z:colinear
+L	C63	+	C65	+	0M	ew:f:0.0183	sk:Z:bubble_indel
+L	C64	+	C65	+	0M	ew:f:0.9262	sk:Z:colinear
+L	C64	+	C66	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C65	+	C66	+	0M	ew:f:0.9651	sk:Z:colinear
+L	C66	+	C67	+	0M	ew:f:0.9951	sk:Z:colinear
+L	C67	+	C68	+	0M	ew:f:0.9844	sk:Z:colinear
+L	C67	+	C69	+	0M	ew:f:0.0145	sk:Z:bubble_indel
+L	C68	+	C69	+	0M	ew:f:0.9763	sk:Z:colinear
+L	C69	+	C70	+	0M	ew:f:0.0709	sk:Z:colinear
+L	C69	+	C71	+	0M	ew:f:0.9066	sk:Z:bubble_indel
+L	C69	+	C75	+	0M	ew:f:0.0105	sk:Z:bubble_indel
+L	C70	+	C71	+	0M	ew:f:0.0633	sk:Z:colinear
+L	C70	+	C72	+	0M	ew:f:0.0161	sk:Z:bubble_indel
+L	C71	+	C72	+	0M	ew:f:0.9630	sk:Z:colinear
+L	C72	+	C73	+	0M	ew:f:0.9674	sk:Z:colinear
+L	C72	+	C77	+	0M	ew:f:0.0102	sk:Z:bubble_indel
+L	C73	+	C74	+	0M	ew:f:0.9656	sk:Z:colinear
+L	C74	+	C75	+	0M	ew:f:0.9720	sk:Z:colinear
+L	C75	+	C76	+	0M	ew:f:0.9610	sk:Z:colinear
+L	C75	+	C77	+	0M	ew:f:0.0208	sk:Z:bubble_indel
+L	C76	+	C77	+	0M	ew:f:0.2663	sk:Z:colinear
+L	C76	+	C78	+	0M	ew:f:0.5269	sk:Z:bubble_indel
+L	C76	+	C79	+	0M	ew:f:0.1701	sk:Z:bubble_indel
+L	C77	+	C78	+	0M	ew:f:0.2393	sk:Z:colinear
+L	C77	+	C80	+	0M	ew:f:0.0505	sk:Z:bubble_indel
+L	C78	+	C79	+	0M	ew:f:0.0344	sk:Z:colinear
+L	C78	+	C80	+	0M	ew:f:0.7172	sk:Z:bubble_indel
+L	C78	+	C81	+	0M	ew:f:0.0185	sk:Z:bubble_indel
+L	C79	+	C80	+	0M	ew:f:0.2125	sk:Z:colinear
+L	C80	+	C81	+	0M	ew:f:0.9802	sk:Z:colinear
+L	C81	+	C82	+	0M	ew:f:0.9854	sk:Z:colinear
+L	C81	+	C84	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C82	+	C83	+	0M	ew:f:0.9860	sk:Z:colinear
+L	C83	+	C84	+	0M	ew:f:0.9860	sk:Z:colinear
+L	C84	+	C85	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C85	+	C86	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C86	+	C87	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C87	+	C88	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C88	+	C89	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C89	+	C90	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C90	+	C91	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C91	+	C92	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C92	+	C93	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C93	+	C94	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C94	+	C95	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C95	+	C96	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C96	+	C97	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C97	+	C98	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C98	+	C99	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C99	+	C100	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C100	+	C101	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C101	+	C102	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C102	+	C103	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C103	+	C104	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C104	+	C105	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C105	+	C106	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C106	+	C107	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C107	+	C108	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C108	+	C109	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C109	+	C110	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C110	+	C111	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C111	+	C112	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C112	+	C113	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C113	+	C114	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C114	+	C115	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C115	+	C116	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C116	+	C117	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C117	+	C118	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C118	+	C119	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C119	+	C120	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C120	+	C121	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C121	+	C122	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C122	+	C123	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C123	+	C124	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C124	+	C125	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C125	+	C126	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C126	+	C127	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C127	+	C128	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C128	+	C129	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C129	+	C130	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C130	+	C131	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C131	+	C132	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C132	+	C133	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C133	+	C134	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C134	+	C135	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C135	+	C136	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C136	+	C137	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C137	+	C138	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C138	+	C139	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C139	+	C140	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C140	+	C141	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C141	+	C142	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C142	+	C143	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C143	+	C144	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C144	+	C145	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C145	+	C146	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C146	+	C147	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C147	+	C148	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C148	+	C149	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C149	+	C150	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C150	+	C151	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C151	+	C152	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C152	+	C153	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C153	+	C154	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C154	+	C155	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C155	+	C156	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C156	+	C157	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C157	+	C158	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C158	+	C159	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C159	+	C160	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C160	+	C161	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C161	+	C162	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C162	+	C163	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C163	+	C164	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C164	+	C165	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C165	+	C166	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C166	+	C167	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C167	+	C168	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C168	+	C169	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C169	+	C170	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C170	+	C171	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C171	+	C172	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C172	+	C173	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C173	+	C174	+	0M	ew:f:0.9931	sk:Z:colinear
+L	C174	+	C175	+	0M	ew:f:0.9862	sk:Z:colinear
+L	C175	+	C176	+	0M	ew:f:0.9930	sk:Z:colinear
+L	C176	+	C177	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C177	+	C178	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C178	+	C179	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C179	+	C180	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C180	+	C181	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C181	+	C182	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C182	+	C183	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C183	+	C184	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C184	+	C185	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C185	+	C186	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C186	+	C187	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C187	+	C188	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C188	+	C189	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C189	+	C190	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C190	+	C191	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C191	+	C192	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C192	+	C193	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C193	+	C194	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C194	+	C195	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C195	+	C196	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C196	+	C197	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C197	+	C198	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C198	+	C199	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C199	+	C200	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C200	+	C201	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C201	+	C202	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C202	+	C203	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C203	+	C204	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C204	+	C205	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C205	+	C206	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C206	+	C207	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C207	+	C208	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C208	+	C209	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C209	+	C210	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C210	+	C211	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C211	+	C212	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C212	+	C213	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C213	+	C214	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C214	+	C215	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C215	+	C216	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C216	+	C217	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C217	+	C218	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C218	+	C219	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C219	+	C220	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C220	+	C221	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C221	+	C222	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C222	+	C223	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C223	+	C224	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C224	+	C225	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C225	+	C226	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C226	+	C227	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C227	+	C228	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C228	+	C229	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C229	+	C230	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C230	+	C231	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C231	+	C232	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C232	+	C233	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C233	+	C234	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C234	+	C235	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C235	+	C236	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C236	+	C237	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C237	+	C238	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C238	+	C239	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C239	+	C240	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C240	+	C241	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C241	+	C242	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C242	+	C243	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C243	+	C244	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C244	+	C245	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C245	+	C246	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C246	+	C247	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C247	+	C248	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C248	+	C249	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C249	+	C250	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C250	+	C251	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C251	+	C252	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C252	+	C253	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C253	+	C254	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C254	+	C255	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C255	+	C256	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C256	+	C257	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C257	+	C258	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C258	+	C259	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C259	+	C260	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C260	+	C261	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C261	+	C262	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C262	+	C263	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C263	+	C264	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C264	+	C265	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C265	+	C266	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C266	+	C267	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C267	+	C268	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C268	+	C269	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C269	+	C270	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C270	+	C271	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C271	+	C272	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C272	+	C273	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C273	+	C274	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C274	+	C275	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C275	+	C276	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C276	+	C277	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C277	+	C278	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C278	+	C279	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C279	+	C280	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C280	+	C281	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C281	+	C282	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C282	+	C283	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C283	+	C284	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C284	+	C285	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C285	+	C286	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C286	+	C287	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C287	+	C288	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C288	+	C289	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C289	+	C290	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C290	+	C291	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C291	+	C292	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C292	+	C293	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C293	+	C294	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C294	+	C295	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C295	+	C296	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C296	+	C297	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C297	+	C298	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C298	+	C299	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C299	+	C300	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C300	+	C301	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C301	+	C302	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C302	+	C303	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C303	+	C304	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C304	+	C305	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C305	+	C306	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C306	+	C307	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C307	+	C308	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C308	+	C309	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C309	+	C310	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C310	+	C311	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C311	+	C312	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C312	+	C313	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C313	+	C314	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C314	+	C315	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C315	+	C316	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C316	+	C317	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C317	+	C318	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C318	+	C319	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C319	+	C320	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C320	+	C321	+	0M	ew:f:1.0000	sk:Z:colinear
+L	C321	+	C322	+	0M	ew:f:0.9999	sk:Z:colinear
+L	C322	+	C323	+	0M	ew:f:0.9818	sk:Z:colinear
+L	C322	+	C335	+	0M	ew:f:0.0103	sk:Z:bubble_indel
+L	C323	+	C324	+	0M	ew:f:0.2083	sk:Z:colinear
+L	C323	+	C366	+	0M	ew:f:0.0104	sk:Z:bubble_indel
+L	C323	+	C371	+	0M	ew:f:0.0142	sk:Z:bubble_indel
+L	C323	+	C385	+	0M	ew:f:0.0134	sk:Z:bubble_indel
+L	C323	+	C393	+	0M	ew:f:0.7308	sk:Z:bubble_indel
+L	C324	+	C325	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C324	+	C403	+	0M	ew:f:0.1667	sk:Z:bubble_indel
+L	C325	+	C326	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C326	+	C327	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C327	+	C328	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C328	+	C329	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C329	+	C330	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C330	+	C331	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C331	+	C332	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C332	+	C333	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C333	+	C334	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C334	+	C335	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C335	+	C336	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C336	+	C337	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C337	+	C338	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C338	+	C339	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C339	+	C340	+	0M	ew:f:0.0416	sk:Z:colinear
+L	C340	+	C341	+	0M	ew:f:0.0312	sk:Z:colinear
+L	C340	+	C350	+	0M	ew:f:0.0104	sk:Z:bubble_indel
+L	C341	+	C342	+	0M	ew:f:0.0311	sk:Z:colinear
+L	C342	+	C343	+	0M	ew:f:0.0311	sk:Z:colinear
+L	C343	+	C344	+	0M	ew:f:0.0311	sk:Z:colinear
+L	C344	+	C345	+	0M	ew:f:0.0310	sk:Z:colinear
+L	C345	+	C346	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C346	+	C347	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C347	+	C348	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C348	+	C349	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C349	+	C350	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C350	+	C351	+	0M	ew:f:0.0381	sk:Z:colinear
+L	C351	+	C352	+	0M	ew:f:0.0381	sk:Z:colinear
+L	C352	+	C353	+	0M	ew:f:0.0382	sk:Z:colinear
+L	C353	+	C354	+	0M	ew:f:0.0383	sk:Z:colinear
+L	C354	+	C355	+	0M	ew:f:0.0279	sk:Z:colinear
+L	C355	+	C356	+	0M	ew:f:0.0280	sk:Z:colinear
+L	C356	+	C357	+	0M	ew:f:0.0280	sk:Z:colinear
+L	C357	+	C358	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C358	+	C359	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C359	+	C360	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C360	+	C361	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C361	+	C362	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C362	+	C363	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C363	+	C364	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C364	+	C365	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C365	+	C366	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C366	+	C367	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C367	+	C368	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C368	+	C369	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C369	+	C370	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C370	+	C371	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C371	+	C372	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C371	+	C403	+	0M	ew:f:0.0278	sk:Z:bubble_indel
+L	C372	+	C373	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C373	+	C374	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C374	+	C375	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C375	+	C376	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C376	+	C377	+	0M	ew:f:0.0305	sk:Z:colinear
+L	C377	+	C378	+	0M	ew:f:0.0289	sk:Z:colinear
+L	C378	+	C379	+	0M	ew:f:0.0279	sk:Z:colinear
+L	C379	+	C380	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C380	+	C381	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C381	+	C382	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C382	+	C383	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C383	+	C384	+	0M	ew:f:0.0360	sk:Z:colinear
+L	C384	+	C385	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C385	+	C386	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C385	+	C403	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C386	+	C387	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C387	+	C388	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C388	+	C389	+	0M	ew:f:0.0278	sk:Z:colinear
+L	C388	+	C403	+	0M	ew:f:0.0139	sk:Z:bubble_indel
+L	C389	+	C390	+	0M	ew:f:0.0301	sk:Z:colinear
+L	C390	+	C391	+	0M	ew:f:0.0307	sk:Z:colinear
+L	C391	+	C392	+	0M	ew:f:0.0406	sk:Z:colinear
+L	C392	+	C393	+	0M	ew:f:0.0415	sk:Z:colinear
+L	C393	+	C394	+	0M	ew:f:0.0551	sk:Z:colinear
+L	C393	+	C403	+	0M	ew:f:0.7219	sk:Z:bubble_indel
+L	C394	+	C395	+	0M	ew:f:0.0547	sk:Z:colinear
+L	C395	+	C396	+	0M	ew:f:0.0545	sk:Z:colinear
+L	C396	+	C397	+	0M	ew:f:0.0545	sk:Z:colinear
+L	C397	+	C398	+	0M	ew:f:0.0452	sk:Z:colinear
+L	C398	+	C399	+	0M	ew:f:0.0447	sk:Z:colinear
+L	C399	+	C400	+	0M	ew:f:0.0433	sk:Z:colinear
+L	C400	+	C401	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C401	+	C402	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C402	+	C403	+	0M	ew:f:0.0417	sk:Z:colinear
+L	C403	+	C404	+	0M	ew:f:0.9858	sk:Z:colinear
+L	C404	+	C405	+	0M	ew:f:0.9724	sk:Z:colinear
+L	C405	+	C406	+	0M	ew:f:0.9729	sk:Z:colinear
+L	C406	+	C407	+	0M	ew:f:0.9733	sk:Z:colinear
+L	C406	+	C427	+	0M	ew:f:0.0115	sk:Z:bubble_indel
+L	C407	+	C408	+	0M	ew:f:0.7692	sk:Z:colinear
+L	C407	+	C409	+	0M	ew:f:0.1455	sk:Z:bubble_indel
+L	C407	+	C410	+	0M	ew:f:0.0396	sk:Z:bubble_indel
+L	C408	+	C409	+	0M	ew:f:0.3981	sk:Z:colinear
+L	C408	+	C411	+	0M	ew:f:0.3711	sk:Z:bubble_indel
+L	C409	+	C410	+	0M	ew:f:0.1434	sk:Z:colinear
+L	C409	+	C411	+	0M	ew:f:0.0880	sk:Z:bubble_indel
+L	C409	+	C412	+	0M	ew:f:0.3472	sk:Z:bubble_indel
+L	C410	+	C411	+	0M	ew:f:0.1654	sk:Z:colinear
+L	C411	+	C412	+	0M	ew:f:0.6111	sk:Z:colinear
+L	C412	+	C413	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C413	+	C414	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C414	+	C415	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C415	+	C416	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C416	+	C417	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C417	+	C418	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C418	+	C419	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C419	+	C420	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C420	+	C421	+	0M	ew:f:0.9582	sk:Z:colinear
+L	C421	+	C422	+	0M	ew:f:1.9157	sk:Z:colinear
+L	C422	+	C423	+	0M	ew:f:1.8885	sk:Z:colinear
+L	C422	+	C424	+	0M	ew:f:0.0274	sk:Z:bubble_indel
+L	C423	+	C424	+	0M	ew:f:0.2191	sk:Z:colinear
+L	C423	+	C425	+	0M	ew:f:1.6701	sk:Z:bubble_indel
+L	C424	+	C425	+	0M	ew:f:0.0575	sk:Z:colinear
+L	C424	+	C426	+	0M	ew:f:0.1890	sk:Z:bubble_indel
+L	C425	+	C426	+	0M	ew:f:1.7262	sk:Z:colinear
+L	C426	+	C427	+	0M	ew:f:1.9152	sk:Z:colinear
+L	C427	+	C428	+	0M	ew:f:1.9166	sk:Z:colinear
+L	C428	+	C429	+	0M	ew:f:1.9166	sk:Z:colinear
+L	C429	+	C421	+	0M	ew:f:0.9582	sk:Z:colinear
+L	C429	+	C430	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C430	+	C431	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C431	+	C432	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C432	+	C433	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C433	+	C434	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C434	+	C435	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C435	+	C436	+	0M	ew:f:0.9583	sk:Z:colinear
+L	C436	+	C437	+	0M	ew:f:0.9583	sk:Z:colinear
+P	Homo_sapiens	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Chrysochloris_asiatica	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C63+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Echinops_telfairi	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C63+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Tenrec_ecaudatus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C63+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Oryx_dammah	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Ovis_canadensis	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Phacochoerus_africanus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Sus_scrofa	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Vicugna_pacos	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Puma_concolor	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C69+,C70+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Suricata_suricatta	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Ursus_maritimus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Vulpes_vulpes	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C63+,C64+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Zalophus_californianus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Neophocaena_asiaeorientalis	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Orcinus_orca	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Phocoena_sinus	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Physeter_macrocephalus	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Pseudorca_crassidens	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Tursiops_truncatus	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Pteronotus_mesoamericanus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Pteropus_alecto	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Rhinolophus_sinicus	C1+,C4+,C5+,C6+,C7+,C8+,C9+,C10+,C11+,C12+,C13+,C14+,C15+,C16+,C17+,C18+,C19+,C20+,C21+,C22+,C23+,C24+,C25+,C26+,C27+,C28+,C29+,C30+,C31+,C41+,C42+,C43+,C57+,C58+,C59+,C66+,C67+,C68+,C69+,C70+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C79+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C437+	*
+P	Rousettus_aegyptiacus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Saccopteryx_leptura	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C388+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Sturnira_hondurensis	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Dasypus_novemcinctus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Condylura_cristata	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Erinaceus_europaeus	C1+,C2+,C3+,C22+,C23+,C24+,C25+,C30+,C31+,C32+,C33+,C62+,C63+,C64+,C65+,C66+,C67+,C68+,C69+,C75+,C76+,C77+,C78+,C79+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Sorex_fumeus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Suncus_etruscus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C424+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Talpa_occidentalis	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Lepus_europaeus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Ochotona_curzoniae	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Ochotona_princeps	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Oryctolagus_cuniculus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Aethalodelphis_obliquidens	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Dromiciops_gliroides	C54+,C58+,C59+,C60+,C61+,C62+,C63+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C371+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Macrotis_lagotis	C54+,C58+,C59+,C60+,C61+,C62+,C63+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C371+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Megascapheus_bottae	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C385+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Orycteropus_afer	C1+,C2+,C6+,C7+,C8+,C9+,C10+,C11+,C12+,C13+,C14+,C25+,C26+,C27+,C28+,C29+,C37+,C38+,C39+,C40+,C49+,C50+,C57+,C66+,C67+,C68+,C69+,C70+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Ceratotherium_simum	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Diceros_bicornis	C1+,C2+,C3+,C4+,C5+,C6+,C7+,C8+,C10+,C11+,C12+,C13+,C14+,C15+,C16+,C17+,C18+,C19+,C20+,C21+,C22+,C23+,C24+,C25+,C26+,C27+,C29+,C30+,C31+,C32+,C33+,C34+,C35+,C36+,C37+,C38+,C39+,C40+,C41+,C42+,C43+,C44+,C45+,C46+,C47+,C48+,C49+,C50+,C51+,C52+,C53+,C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C325+,C326+,C327+,C328+,C329+,C330+,C331+,C332+,C333+,C334+,C335+,C336+,C337+,C338+,C339+,C340+,C341+,C342+,C343+,C344+,C345+,C389+,C390+,C391+,C392+,C393+,C394+,C395+,C396+,C397+,C398+,C399+,C400+,C401+,C402+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Equus_asinus	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Equus_caballus	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Equus_quagga	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Manis_javanica	C1+,C5+,C6+,C15+,C20+,C21+,C22+,C23+,C24+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+	*
+P	Manis_pentadactyla	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Choloepus_didactylus	C55+,C56+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Tamandua_tetradactyla	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Macaca_mulatta	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Otolemur_garnettii	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Pan_troglodytes	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Papio_anubis	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Piliocolobus_tephrosceles	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Pongo_pygmaeus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+	*
+P	Propithecus_coquereli	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Rhinopithecus_roxellana	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Saimiri_boliviensis	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Sapajus_apella	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Symphalangus_syndactylus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Theropithecus_gelada	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Trachypithecus_francoisi	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C77+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Elephas_maximus	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C325+,C326+,C327+,C328+,C329+,C330+,C331+,C332+,C333+,C334+,C335+,C336+,C337+,C338+,C339+,C340+,C341+,C342+,C343+,C344+,C345+,C346+,C347+,C348+,C349+,C350+,C351+,C352+,C353+,C354+,C355+,C356+,C357+,C358+,C359+,C360+,C361+,C362+,C363+,C364+,C365+,C366+,C367+,C368+,C369+,C370+,C371+,C372+,C373+,C374+,C375+,C376+,C377+,C378+,C379+,C380+,C381+,C382+,C383+,C384+,C385+,C386+,C387+,C388+,C389+,C390+,C391+,C392+,C393+,C394+,C395+,C396+,C397+,C398+,C399+,C400+,C401+,C402+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Loxodonta_africana	C54+,C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C325+,C326+,C327+,C328+,C329+,C330+,C331+,C332+,C333+,C334+,C335+,C336+,C337+,C338+,C339+,C340+,C341+,C342+,C343+,C344+,C345+,C346+,C347+,C348+,C349+,C350+,C351+,C352+,C353+,C354+,C355+,C356+,C357+,C358+,C359+,C360+,C361+,C362+,C363+,C364+,C365+,C366+,C367+,C368+,C369+,C370+,C371+,C372+,C373+,C374+,C375+,C376+,C377+,C378+,C379+,C380+,C381+,C382+,C383+,C384+,C385+,C386+,C387+,C388+,C389+,C390+,C391+,C392+,C393+,C394+,C395+,C396+,C397+,C398+,C399+,C400+,C401+,C402+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Myodes_glareolus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C408+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Nannospalax_galili	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Onychomys_torridus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Peromyscus_leucopus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Psammomys_obesus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C410+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Tupaia_belangeri	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C393+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*
+P	Trichechus_manatus	C55+,C56+,C57+,C58+,C59+,C60+,C61+,C62+,C64+,C65+,C66+,C67+,C68+,C69+,C71+,C72+,C73+,C74+,C75+,C76+,C78+,C80+,C81+,C82+,C83+,C84+,C85+,C86+,C87+,C88+,C89+,C90+,C91+,C92+,C93+,C94+,C95+,C96+,C97+,C98+,C99+,C100+,C101+,C102+,C103+,C104+,C105+,C106+,C107+,C108+,C109+,C110+,C111+,C112+,C113+,C114+,C115+,C116+,C117+,C118+,C119+,C120+,C121+,C122+,C123+,C124+,C125+,C126+,C127+,C128+,C129+,C130+,C131+,C132+,C133+,C134+,C135+,C136+,C137+,C138+,C139+,C140+,C141+,C142+,C143+,C144+,C145+,C146+,C147+,C148+,C149+,C150+,C151+,C152+,C153+,C154+,C155+,C156+,C157+,C158+,C159+,C160+,C161+,C162+,C163+,C164+,C165+,C166+,C167+,C168+,C169+,C170+,C171+,C172+,C173+,C174+,C175+,C176+,C177+,C178+,C179+,C180+,C181+,C182+,C183+,C184+,C185+,C186+,C187+,C188+,C189+,C190+,C191+,C192+,C193+,C194+,C195+,C196+,C197+,C198+,C199+,C200+,C201+,C202+,C203+,C204+,C205+,C206+,C207+,C208+,C209+,C210+,C211+,C212+,C213+,C214+,C215+,C216+,C217+,C218+,C219+,C220+,C221+,C222+,C223+,C224+,C225+,C226+,C227+,C228+,C229+,C230+,C231+,C232+,C233+,C234+,C235+,C236+,C237+,C238+,C239+,C240+,C241+,C242+,C243+,C244+,C245+,C246+,C247+,C248+,C249+,C250+,C251+,C252+,C253+,C254+,C255+,C256+,C257+,C258+,C259+,C260+,C261+,C262+,C263+,C264+,C265+,C266+,C267+,C268+,C269+,C270+,C271+,C272+,C273+,C274+,C275+,C276+,C277+,C278+,C279+,C280+,C281+,C282+,C283+,C284+,C285+,C286+,C287+,C288+,C289+,C290+,C291+,C292+,C293+,C294+,C295+,C296+,C297+,C298+,C299+,C300+,C301+,C302+,C303+,C304+,C305+,C306+,C307+,C308+,C309+,C310+,C311+,C312+,C313+,C314+,C315+,C316+,C317+,C318+,C319+,C320+,C321+,C322+,C323+,C324+,C403+,C404+,C405+,C406+,C407+,C409+,C411+,C412+,C413+,C414+,C415+,C416+,C417+,C418+,C419+,C420+,C421+,C422+,C423+,C425+,C426+,C427+,C428+,C429+,C430+,C431+,C432+,C433+,C434+,C435+,C436+,C437+	*

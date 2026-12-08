@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, replication workflow, or analysis code, please cite the accompanying manuscript and Zenodo archive."
+title: "Evolutionary arms races across unalignable mammalian host-virus interfaces: Data and Replication Package"
+type: dataset
+version: "1.0.0"
+doi: "10.5281/zenodo.24950759"
+url: "https://doi.org/10.5281/zenodo.24950759"
+date-released: "2026-12-07"
+license: CC-BY-4.0
+repository-code: "https://github.com/veg/unalignable-arms-race"
+authors:
+  - family-names: "Kosakovsky Pond"
+    given-names: "Sergei L."
+    email: "spond@temple.edu"
+    affiliation: "Institute for Genomics and Evolutionary Medicine, Department of Biology, Temple University"
+    orcid: "https://orcid.org/0000-0003-4817-4029"
+  - family-names: "Weaver"
+    given-names: "Steven"
+    affiliation: "Institute for Genomics and Evolutionary Medicine, Department of Biology, Temple University"
+  - family-names: "Nekrutenko"
+    given-names: "Anton"
+    affiliation: "Department of Biochemistry and Molecular Biology, The Pennsylvania State University"
+  - family-names: "Martin"
+    given-names: "Darren P."
+    affiliation: "Institute of Infectious Disease and Molecular Medicine, University of Cape Town"
+keywords:
+  - "host-virus coevolution"
+  - "statistical sequence alignment"
+  - "codon substitution models"
+  - "HyPhy 3"
+  - "WALRUS"
+  - "S-PRIME"
+  - "mammalian comparative genomics"

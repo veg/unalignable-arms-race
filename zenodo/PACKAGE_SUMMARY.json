@@ -1,0 +1,53 @@
+{
+  "package_title": "Replication Package for: Evolutionary arms races across unalignable mammalian host-virus interfaces",
+  "generated_utc": "2026-12-08T02:01:32Z",
+  "total_files": 1410,
+  "total_bytes": 536604473,
+  "total_megabytes": 511.75,
+  "categories": {
+    "CITATION.cff": {
+      "files": 1,
+      "megabytes": 0.0
+    },
+    "README.md": {
+      "files": 1,
+      "megabytes": 0.0
+    },
+    "data": {
+      "files": 249,
+      "megabytes": 42.6
+    },
+    "figures": {
+      "files": 18,
+      "megabytes": 8.98
+    },
+    "manuscript": {
+      "files": 32,
+      "megabytes": 3.52
+    },
+    "results": {
+      "files": 1074,
+      "megabytes": 455.89
+    },
+    "scripts": {
+      "files": 22,
+      "megabytes": 0.57
+    },
+    "zenodo": {
+      "files": 13,
+      "megabytes": 0.18
+    }
+  },
+  "prompts_bundled": [
+    "01_figure_aesthetic_specification.md",
+    "02_prose_revision_specification.md",
+    "03_lint_manuscript_style.py",
+    "04_BARS_adversarial_review_round1.md",
+    "05_BARS_adversarial_review_round2.md",
+    "06_BARS_adversarial_review_round3.md",
+    "07_narrative_revision_guide.md"
+  ],
+  "tarball_path": "dist/unalignable-arms-race-zenodo-v1.0.tar.gz",
+  "tarball_megabytes": 90.24,
+  "tarball_sha256": "69084cdf2a2e3d3947458a99955c510a8fc2bf6cb2390a5e11c4310e85bc0c7d"
+}
