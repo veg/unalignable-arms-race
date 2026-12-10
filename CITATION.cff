@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this dataset, replication workflow, or analysis code, please cite the accompanying manuscript and Zenodo archive."
-title: "Evolutionary arms races across unalignable mammalian host-virus interfaces: Data and Replication Package"
+title: "Mammalian host-virus interfaces split between biophysically remodeling barriers and invariant hijacked cofactors: Data and Replication Package"
 type: dataset
 version: "2.0.0"
 doi: "10.5281/zenodo.25030536"

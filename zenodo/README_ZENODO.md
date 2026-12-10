@@ -1,4 +1,4 @@
-# Zenodo Replication Package — *Evolutionary arms races across unalignable mammalian host–virus interfaces*
+# Zenodo Replication Package — *Mammalian host–virus interfaces split between biophysically remodeling barriers and invariant hijacked cofactors*
 
 **Authors:** Sergei L. Kosakovsky Pond, Steven Weaver, Anton Nekrutenko, and Darren P. Martin  
 **Correspondence:** `spond@temple.edu`  
@@ -11,7 +11,7 @@
 
 This Zenodo replication package contains the complete primary datasets across **80 mammalian host–virus gene families** (`5,526` orthologous coding sequences, `56,020` aligned codon columns), heavy-atom contact and unbound Shrake–Rupley relative solvent accessibility (`RSA`) maps across **74 three-dimensional human–viral Protein Data Bank complexes** (`23,943` resolved human residues, `2,111` direct $\le 4.5$\,\AA\ viral contacts), evolutionary inference outputs (`WALRUS` and `S-PRIME` in HyPhy 3), neutral, Grantham-purifying, and planted-selection indel simulation suites (`75` simulated alignments), quantitative synthesis scripts, figure and LaTeX table generators, manuscript LaTeX sources, and agentic workflow / adversarial peer-review prompts for the study:
 
-> **Evolutionary arms races across unalignable mammalian host–virus interfaces**  
+> **Mammalian host–virus interfaces split between biophysically remodeling barriers and invariant hijacked cofactors**  
 > Sergei L. Kosakovsky Pond, Steven Weaver, Anton Nekrutenko, and Darren P. Martin
 
 Every single statistic, odds ratio, bootstrap standard error, false-positive rate, power/precision metric, regression coefficient, table cell, and plotted glyph in the manuscript and Supporting Information is generated deterministically from the executed data files and scripts included in this archive (zero synthetic curves or hardcoded numbers).

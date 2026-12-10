@@ -1,6 +1,6 @@
 {
   "upload_type": "dataset",
-  "title": "Replication Package for: Evolutionary arms races across unalignable mammalian host-virus interfaces",
+  "title": "Replication Package for: Mammalian host-virus interfaces split between biophysically remodeling barriers and invariant hijacked cofactors",
   "creators": [
     {
       "name": "Kosakovsky Pond, Sergei L.",
@@ -20,7 +20,7 @@
       "affiliation": "Computational Biology Division, Department of Integrative Biomedical Sciences, Institute of Infectious Disease and Molecular Medicine, University of Cape Town, Cape Town, South Africa"
     }
   ],
-  "description": "<p>Complete computational replication package (v2.0.0), curated unaligned mammalian coding sequences across 80 mammalian host&ndash;virus gene families (5,526 coding sequences, 56,020 aligned codon columns; 24 antiviral effectors and innate sensors, 24 viral entry receptors, and 32 hijacked intracellular hubs), heavy-atom contact and unbound Shrake&ndash;Rupley relative solvent accessibility (RSA) maps across 74 three-dimensional human&ndash;viral Protein Data Bank complexes (23,943 resolved human residues, 2,111 direct &le;4.5 &Aring; viral contacts), neutral, Grantham-purifying, and planted positive-selection/toggling indel simulation benchmarks (75 simulated alignments), power-adjusted cohort Negative Binomial regressions, Firth penalized 3D interaction models, 53-contact candidate tables (Table 2 &amp; S5 Table), figure/table generation scripts, manuscript LaTeX sources, and agentic workflow/BARS Rounds 1&ndash;4 prompts for <em>Evolutionary arms races across unalignable mammalian host&ndash;virus interfaces</em>.</p><p>Code components are licensed under MIT; curated datasets, structural annotations, manuscript text, and figures are licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).</p>",
+  "description": "<p>Complete computational replication package (v2.0.0), curated unaligned mammalian coding sequences across 80 mammalian host&ndash;virus gene families (5,526 coding sequences, 56,020 aligned codon columns; 24 antiviral effectors and innate sensors, 24 viral entry receptors, and 32 hijacked intracellular hubs), heavy-atom contact and unbound Shrake&ndash;Rupley relative solvent accessibility (RSA) maps across 74 three-dimensional human&ndash;viral Protein Data Bank complexes (23,943 resolved human residues, 2,111 direct &le;4.5 &Aring; viral contacts), neutral, Grantham-purifying, and planted positive-selection/toggling indel simulation benchmarks (75 simulated alignments), power-adjusted cohort Negative Binomial regressions, Firth penalized 3D interaction models, 53-contact candidate tables (Table 2 &amp; S5 Table), figure/table generation scripts, manuscript LaTeX sources, and agentic workflow/BARS Rounds 1&ndash;4 prompts for <em>Mammalian host&ndash;virus interfaces split between biophysically remodeling barriers and invariant hijacked cofactors</em>.</p><p>Code components are licensed under MIT; curated datasets, structural annotations, manuscript text, and figures are licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0).</p>",
   "access_right": "open",
   "license": "CC-BY-4.0",
   "keywords": [

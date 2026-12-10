@@ -1,4 +1,4 @@
-# Evolutionary Arms Races Across Unalignable Mammalian Host–Virus Interfaces
+# Mammalian Host–Virus Interfaces Split Between Biophysically Remodeling Barriers and Invariant Hijacked Cofactors
 
 Sergei L. Kosakovsky Pond, Steven Weaver, Anton Nekrutenko, and Darren P. Martin
 
