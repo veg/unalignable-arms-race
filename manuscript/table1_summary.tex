@@ -1,26 +1,34 @@
 \begin{table}[htbp]
 \centering
-\caption{Adaptive site selection, structural contact enrichment, and insertion--deletion gap density across 80 mammalian host--virus interface genes and 74 solved three-dimensional (3D) human--viral complexes. Gene-cohort rows report false-discovery-controlled site selection ($q \le 0.10$; Materials and methods), 80-gene Benjamini--Hochberg-adjusted gene-wide episodic selection ($q \le 0.05$), and strict two-stage amino-acid property-shifting sites ($\lambda = 0.5$). Structural rows partition 23,943 resolved human residues by minimum heavy-atom distance to the viral partner ($d_{\min}$) and unbound relative solvent accessibility ($\mathrm{RSA}$); all $p$-values are two-sided.}
+\caption{\textbf{Evolutionary summary across 80 mammalian host--virus gene families and 74 human--viral complexes.} Each gene family spans a median of 72 mammalian species. Panel~A reports gene-wide episodic selection ($q \le 0.05$), mean site-level selection density ($q \le 0.10$), and strict \texttt{S-PRIME} property-shifting site counts ($\lambda = 0.5$). Panel~B partitions resolved human residues by minimum heavy-atom distance to the viral partner and unbound relative solvent accessibility (accessible surface $\mathrm{RSA} \ge 20\%$, buried core $\mathrm{RSA} < 20\%$); full gene-level and statistical test outputs appear in S1--S3~Tables.}
 \label{tab:arms_summary}
 \footnotesize
-\setlength{\tabcolsep}{3.6pt}
-\begin{adjustbox}{max width=\textwidth}
-\begin{tabular}{@{}l r r r r r l@{}}
+\setlength{\tabcolsep}{4pt}
+
+\noindent\textbf{A. Gene-family cohorts (80 mammalian loci, 56,020 aligned codons)}\\[4pt]
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r r@{}}
 \toprule
-Host--virus cohort or 3D structural zone & Loci ($n$) & Species (med.) & Gap (\%) & Selected sites (\%) & Gene-wide (\%) & Property shifts / Key contrast \\
+Cohort & Genes & Codons & Gap (\%) & Gene-wide (\%) & Selected sites (\%) & Shift sites \\
 \midrule
-80-gene panel: Antiviral effectors and sensors & 24 & 72 & 23.10 & 1.28 & 83.3 & 104 shift sites (40 charge) / 5 verified pseudogenes \\
-80-gene panel: Viral entry receptors & 24 & 72 & 16.75 & 1.63 & 70.8 & 154 shift sites (35 charge) / 154 artifacts pruned \\
-80-gene panel: Hijacked cellular hubs & 32 & 72 & 10.35 & 0.30 & 18.8 & 4 shift sites (0 charge) / 0 verified pseudogenes \\
-\midrule
-3D complexes: Viral entry receptor contacts ($\le 4.5$\,\AA) & 24 (619 res.) & 72 & 1.12 & 3.07 & --- & 2.42\% shifts (RSA-adjusted $2.19\times$, $p=0.014$; selection $1.69\times$) \\
-3D complexes: Viral-antagonist effector contacts ($\le 4.5$\,\AA) & 10 (203 res.) & 72 & 1.76 & 2.46 & --- & 0.49\% shifts (stratified contact $2.06\times$; RSA-adjusted $2.25\times$) \\
-3D complexes: All viral-protein defense/receptor ($\le 4.5$\,\AA) & 33 (809 res.) & 72 & 1.10 & 2.97 & --- & 1.98\% shifts (stratified $1.63\times$, $p=0.049$; RSA-adjusted $1.80\times$, $p=0.015$) \\
-3D complexes: Innate nucleic-acid sensor grooves ($\le 4.5$\,\AA) & 8 (366 res.) & 71.5 & 0.72 & 2.46 & --- & 1.37\% shifts (conserved groove $0.88\times$, $p=0.73$ vs.\ 2.85\% outer surface) \\
-3D complexes: Accessible surface ($>8.0$\,\AA, RSA $\ge 20\%$) & 41 (5,228 res.) & 72 & 1.01 & 2.72 & --- & 1.72\% shifts (all 42 defense/receptor contacts: 2.78\%, $33/1{,}188$) \\
-3D complexes: Buried structural core ($>8.0$\,\AA, RSA $< 20\%$) & 41 (5,029 res.) & 72 & 0.52 & 1.47 & --- & 0.48\% shifts (2-test rate selection: 0.08\%) \\
-3D complexes: Hijacked hub viral contacts ($\le 4.5$\,\AA) & 32 (923 res.) & 72 & 0.29 & 0.33 & --- & 0.11\% shifts ($3/923$ selected vs.\ $33/1{,}188$, gene-perm $p=0.0009$; $0/862$ on 30 cofactors) \\
+Antiviral effectors and sensors & 24 & 18,329 & 23.1 & 83.3 & 1.28 & 104 \\
+Viral entry receptors           & 24 & 19,652 & 16.8 & 70.8 & 1.63 & 154 \\
+Hijacked cellular hubs          & 32 & 18,039 & 10.3 & 18.8 & 0.30 & 4 \\
 \bottomrule
-\end{tabular}
-\end{adjustbox}
+\end{tabular*}
+
+\vspace{1.1em}
+\noindent\textbf{B. Three-dimensional structural compartments (74 human--viral complexes, 23,943 resolved residues)}\\[4pt]
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r@{}}
+\toprule
+Structural compartment & Complexes & Residues & Gap (\%) & Selected sites (\%) & Shift sites (\%) \\
+\midrule
+Viral entry receptor contacts ($\le 4.5$\,\AA)         & 24 & 619   & 1.12 & 3.07 & 2.42 \\
+Viral-antagonist effector contacts ($\le 4.5$\,\AA)    & 10 & 203   & 1.76 & 2.46 & 0.49 \\
+Innate nucleic-acid sensor grooves ($\le 4.5$\,\AA)    & 8  & 366   & 0.72 & 2.46 & 1.37 \\
+Defense and receptor accessible surface ($>8.0$\,\AA)  & 41 & 5,228 & 1.01 & 2.72 & 1.72 \\
+Defense and receptor buried core ($>8.0$\,\AA)         & 41 & 5,029 & 0.52 & 1.47 & 0.48 \\
+Hijacked hub contacts ($\le 4.5$\,\AA)                 & 32 & 923   & 0.29 & 0.33 & 0.11 \\
+\quad Cooperative cofactors only ($\le 4.5$\,\AA)      & 30 & 862   & 0.22 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular*}
 \end{table}

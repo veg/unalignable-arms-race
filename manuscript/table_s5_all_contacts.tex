@@ -1,0 +1,73 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.7pt}
+\begin{longtable}{@{}l l l l l l r r r r l l@{}}
+\caption{Complete unfiltered catalog of all $53$ remodeled direct viral-contact residues ($\le 4.5$\,\AA) across $22$ host--virus complexes ($9$ rate-accelerated, $27$ WALRUS toggling, and $17$ strict \texttt{S-PRIME} shifts). Columns report Status (literature Control or newly nominated Candidate), primary Call mode, raw unshrunk positive-selection rate $p_{\mathrm{rate}}$ ($\min[p_{\mathrm{FEL}}, p_{\mathrm{MEME}}]$), two-test rate $q$, three-test WALRUS $q$, Grantham distance $D$ between top-2 mammalian residues, strict \texttt{S-PRIME} property shift with Holm $p_{\mathrm{adj}}$ (and omnibus $q$), and top mammalian states.} \label{tab:s5_all_contacts} \\
+\toprule
+Arm & Gene & Partner (PDB) & Site & Status & Call & Raw $p$ & Rate $q$ & WALRUS $q$ & $D$ & S-PRIME ($p_{\mathrm{adj}}$; o-$q$) & Top states \\
+\midrule
+\endfirsthead
+\multicolumn{12}{@{}l}{\textit{S5 Table continued}} \\
+\toprule
+Arm & Gene & Partner (PDB) & Site & Status & Call & Raw $p$ & Rate $q$ & WALRUS $q$ & $D$ & S-PRIME ($p_{\mathrm{adj}}$; o-$q$) & Top states \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Eff. & \textit{APOBEC3H} & HIV-1 Vif (8FVI) & \texttt{W90} & Control & Rate & $8.2\times 10^{-5}$ & 0.029 & 0.044 & 125 & -- & \texttt{R(24)/G(16)/Q(10)} \\
+Eff. & \textit{APOBEC3H} & HIV-1 Vif (8FVI) & \texttt{K117} & Control & Rate & $3.6\times 10^{-6}$ & 0.0027 & 0.0040 & 103 & -- & \texttt{R(19)/P(19)/K(13)} \\
+Eff. & \textit{CGAS} & Foreign dsDNA (7FTN) & \texttt{K173} & Candidate & Toggle & 0.665 & 1.000 & $5.2\times 10^{-6}$ & 26 & -- & \texttt{R(45)/K(25)/S(1)} \\
+Eff. & \textit{CGAS} & Foreign dsDNA (7FTN) & \texttt{H217} & Candidate & Toggle & 1.000 & 1.000 & 0.044 & 29 & -- & \texttt{R(37)/H(28)/Q(6)} \\
+Eff. & \textit{DHX58} & Viral dsRNA (9LOV) & \texttt{M623} & Candidate & Toggle & 0.470 & 1.000 & $8.9\times 10^{-8}$ & 10 & -- & \texttt{M(50)/I(21)} \\
+Eff. & \textit{IFIT1} & Cap-0 viral RNA (6C6K) & \texttt{R428} & Candidate & Toggle & 0.039 & 0.722 & $6.6\times 10^{-4}$ & 26 & -- & \texttt{K(25)/R(20)} \\
+Eff. & \textit{IRF3} & Rotavirus A NSP1 (5JER) & \texttt{C267} & Candidate & S-PRIME & 0.147 & 1.000 & 1.000 & 112 & Sheet ($1.9\times 10^{-5}$; 0.0038) & \texttt{S(33)/C(29)/G(4)} \\
+Eff. & \textit{OAS1} & Viral dsRNA (4IG8) & \texttt{D35} & Candidate & S-PRIME & 1.000 & 1.000 & 1.000 & 81 & pI ($4.3\times 10^{-7}$; 0.0011) & \texttt{D(37)/H(24)/N(7)} \\
+Eff. & \textit{OAS1} & Viral dsRNA (4IG8) & \texttt{R47} & Candidate & Toggle & 0.080 & 1.000 & 0.0034 & 43 & pI ($2.5\times 10^{-7}$; 0.0053) & \texttt{R(38)/Q(28)/H(1)} \\
+Eff. & \textit{OAS1} & Viral dsRNA (4IG8) & \texttt{K199} & Candidate & Toggle & 0.636 & 1.000 & 0.010 & 26 & -- & \texttt{K(49)/R(22)} \\
+Eff. & \textit{OAS1} & Viral dsRNA (4IG8) & \texttt{Q200} & Candidate & S-PRIME & 0.049 & 1.000 & 1.000 & 61 & Helix (0.0042; 0.058) & \texttt{Q(50)/D(6)/E(5)} \\
+Eff. & \textit{OAS1} & Viral dsRNA (4IG8) & \texttt{T203} & Candidate & S-PRIME & 0.265 & 1.000 & 1.000 & 58 & Helix ($9.8\times 10^{-5}$; 0.0028) & \texttt{T(57)/A(10)/P(4)} \\
+Eff. & \textit{OAS1} & Viral dsRNA (4IG8) & \texttt{T247} & Candidate & S-PRIME & 0.071 & 1.000 & 1.000 & 58 & Sheet (0.0067; 0.077) & \texttt{T(56)/A(4)/S(4)} \\
+Eff. & \textit{RIGI} & 5'-ppp dsRNA (9KU4) & \texttt{K666} & Candidate & Toggle & 0.439 & 1.000 & 0.091 & 26 & -- & \texttt{K(54)/R(18)} \\
+Eff. & \textit{RIGI} & 5'-ppp dsRNA (9KU4) & \texttt{R859} & Candidate & Toggle & 0.032 & 1.000 & 0.058 & 26 & -- & \texttt{R(37)/K(28)/T(4)} \\
+Eff. & \textit{RIGI} & 5'-ppp dsRNA (9KU4) & \texttt{K878} & Candidate & Toggle & 0.608 & 1.000 & 0.064 & 26 & -- & \texttt{K(60)/R(12)} \\
+Eff. & \textit{STAT1} & Vaccinia virus (7NUF) & \texttt{Y634} & Candidate & Toggle & $8.4\times 10^{-5}$ & 0.128 & 0.019 & 92 & -- & \texttt{Y(71)/T(1)} \\
+Eff. & \textit{STAT2} & Dengue virus 2 (8T12) & \texttt{K194} & Candidate & Toggle & 0.554 & 1.000 & 0.058 & 26 & -- & \texttt{R(43)/K(26)/T(2)} \\
+Eff. & \textit{TRIM25} & Influenza A NS1 (5NT1) & \texttt{S211} & Candidate & Toggle & 1.000 & 1.000 & 0.059 & 55 & -- & \texttt{S(47)/G(20)/D(4)} \\
+\midrule
+Rec. & \textit{ACE2} & SARS-CoV-2 RBD (6M0J) & \texttt{Q24} & Control & Rate & $2.3\times 10^{-4}$ & 0.035 & 0.024 & 112 & Hydro (0.0012; 0.0024) & \texttt{L(28)/Q(23)/E(10)} \\
+Rec. & \textit{ACE2} & SARS-CoV-2 RBD (6M0J) & \texttt{D38} & Control & Toggle & 0.625 & 1.000 & 0.034 & 45 & Helix (0.0010; 0.0027) & \texttt{D(47)/E(17)/N(7)} \\
+Rec. & \textit{ACE2} & SARS-CoV-2 RBD (6M0J) & \texttt{Y41} & Control & Toggle & 0.570 & 1.000 & $8.4\times 10^{-4}$ & 83 & -- & \texttt{Y(55)/H(16)} \\
+Rec. & \textit{ACE2} & SARS-CoV-2 RBD (6M0J) & \texttt{L79} & Control & S-PRIME & 0.087 & 1.000 & 1.000 & 5 & Sheet ($6.5\times 10^{-4}$; 0.068) & \texttt{L(38)/I(19)/T(3)} \\
+Rec. & \textit{ACE2} & SARS-CoV-2 RBD (6M0J) & \texttt{Y83} & Control & Toggle & 0.563 & 1.000 & 0.070 & 22 & -- & \texttt{Y(53)/F(18)} \\
+Rec. & \textit{ACE2} & SARS-CoV-2 RBD (6M0J) & \texttt{G354} & Control & S-PRIME & 0.487 & 1.000 & 1.000 & 79 & pI ($5.0\times 10^{-9}$; 0.026) & \texttt{G(51)/N(8)/H(4)} \\
+Rec. & \textit{CD4} & HIV-1 gp120 (1GC1) & \texttt{K60} & Candidate & S-PRIME & 0.435 & 1.000 & 1.000 & 26 & Hydro (0.0019; 0.0069) & \texttt{K(54)/R(5)/T(5)} \\
+Rec. & \textit{CD4} & HIV-1 gp120 (1GC1) & \texttt{S67} & Candidate & Toggle & $3.5\times 10^{-4}$ & 0.173 & 0.040 & 55 & -- & \texttt{S(31)/G(10)/N(7)} \\
+Rec. & \textit{CD4} & HIV-1 gp120 (1GC1) & \texttt{G72} & Candidate & Toggle & $2.7\times 10^{-4}$ & 0.173 & 0.098 & 55 & -- & \texttt{G(63)/S(3)/L(2)} \\
+Rec. & \textit{CD4} & HIV-1 gp120 (1GC1) & \texttt{N77} & Candidate & S-PRIME & $5.8\times 10^{-4}$ & 0.176 & 0.117 & 120 & Vol ($2.8\times 10^{-4}$; 0.085) & \texttt{K(29)/S(15)/N(7)} \\
+Rec. & \textit{CD4} & HIV-1 gp120 (1GC1) & \texttt{S85} & Candidate & S-PRIME & 0.436 & 1.000 & 1.000 & 46 & Helix ($1.5\times 10^{-5}$; $5.1\times 10^{-4}$) & \texttt{N(34)/S(20)/T(5)} \\
+Rec. & \textit{CD46} & Adenovirus 11 (8QK3) & \texttt{F69} & Candidate & S-PRIME & 0.0025 & 0.127 & 0.137 & 116 & Hydro (0.0042; 0.031) & \texttt{Q(15)/F(14)/K(11)} \\
+Rec. & \textit{CD46} & Adenovirus 11 (8QK3) & \texttt{A75} & Candidate & Rate & $7.8\times 10^{-4}$ & 0.068 & 0.070 & 27 & -- & \texttt{P(27)/A(12)/L(11)} \\
+Rec. & \textit{CD46} & Adenovirus 11 (8QK3) & \texttt{T76} & Candidate & S-PRIME & 0.466 & 1.000 & 1.000 & 92 & Vol (0.0063; 0.052) & \texttt{T(40)/L(10)/M(9)} \\
+Rec. & \textit{CD55} & Coxsackievirus B3 (7VY6) & \texttt{T102} & Candidate & S-PRIME & 0.071 & 0.857 & 0.306 & 38 & Sheet ($5.9\times 10^{-4}$; 0.014) & \texttt{T(39)/P(29)/S(1)} \\
+Rec. & \textit{CD55} & Coxsackievirus B3 (7VY6) & \texttt{E136} & Candidate & S-PRIME & 1.000 & 1.000 & 1.000 & 23 & Sheet ($1.7\times 10^{-4}$; 0.014) & \texttt{D(43)/N(9)/V(7)} \\
+Rec. & \textit{CD55} & Coxsackievirus B3 (7VY6) & \texttt{S138} & Candidate & Rate & 0.0011 & 0.075 & 0.093 & 58 & -- & \texttt{S(50)/T(5)/G(5)} \\
+Rec. & \textit{CD55} & Coxsackievirus B3 (7VY6) & \texttt{N148} & Candidate & Toggle & 0.217 & 1.000 & 0.073 & 23 & -- & \texttt{N(51)/D(14)/S(4)} \\
+Rec. & \textit{CR2} & EBV gp350 (8ZNI) & \texttt{G53} & Candidate & Rate & $9.7\times 10^{-5}$ & 0.099 & 0.074 & 46 & -- & \texttt{S(15)/N(7)/G(6)} \\
+Rec. & \textit{F11R} & Orthoreovirus 1 (4ODB) & \texttt{S56} & Candidate & Rate & $2.1\times 10^{-5}$ & 0.0094 & 0.0047 & 58 & pI ($5.2\times 10^{-6}$; $2.3\times 10^{-4}$) & \texttt{S(60)/T(4)/N(3)} \\
+Rec. & \textit{F11R} & Orthoreovirus 1 (4ODB) & \texttt{S57} & Candidate & Rate & $8.3\times 10^{-7}$ & $7.3\times 10^{-4}$ & $3.6\times 10^{-4}$ & 46 & -- & \texttt{S(62)/N(8)/Y(1)} \\
+Rec. & \textit{KIAA0319L} & AAV2 capsid (6NZ0) & \texttt{R406} & Candidate & Toggle & 0.088 & 1.000 & $3.5\times 10^{-10}$ & 43 & pI ($1.4\times 10^{-5}$; 0.097) & \texttt{R(31)/Q(24)} \\
+Rec. & \textit{NPC1} & Ebola GP (5F1B) & \texttt{Q421} & Control & S-PRIME & 0.0098 & 1.000 & 1.000 & 29 & Sheet ($9.1\times 10^{-4}$; 0.023) & \texttt{Q(30)/E(12)/H(6)} \\
+Rec. & \textit{NPC1} & Ebola GP (5F1B) & \texttt{F504} & Control & Toggle & 0.380 & 1.000 & 0.046 & 22 & -- & \texttt{F(44)/Y(10)/P(1)} \\
+Rec. & \textit{SCARB2} & Enterovirus A71 (6I2K) & \texttt{E154} & Control & Toggle & $3.9\times 10^{-4}$ & 0.219 & 0.047 & 45 & -- & \texttt{E(53)/D(4)/M(4)} \\
+Rec. & \textit{SCARB2} & Enterovirus A71 (6I2K) & \texttt{I155} & Control & S-PRIME & 0.019 & 1.000 & 0.729 & 5 & Sheet ($8.7\times 10^{-5}$; 0.0012) & \texttt{I(37)/L(31)/F(3)} \\
+Rec. & \textit{SLC10A1} & HBV preS1 (8HRX) & \texttt{V29} & Candidate & Toggle & 0.394 & 1.000 & 0.0037 & 30 & -- & \texttt{V(46)/I(25)/T(1)} \\
+Rec. & \textit{SLC10A1} & HBV preS1 (8HRX) & \texttt{R84} & Control & Toggle & 0.651 & 1.000 & 0.049 & 43 & -- & \texttt{R(36)/Q(31)/K(4)} \\
+Rec. & \textit{SLC10A1} & HBV preS1 (8HRX) & \texttt{V166} & Candidate & Toggle & 1.000 & 1.000 & $6.5\times 10^{-4}$ & 30 & -- & \texttt{V(47)/I(25)} \\
+Rec. & \textit{SLC10A1} & HBV preS1 (8HRX) & \texttt{V263} & Candidate & Toggle & 0.587 & 1.000 & 0.082 & 30 & -- & \texttt{V(44)/I(25)/L(2)} \\
+\midrule
+Hub & \textit{TP53} & HPV-16 E6 (4XR8) & \texttt{A129} & Control & Rate & $8.7\times 10^{-5}$ & 0.090 & 0.045 & 66 & -- & \texttt{D(17)/S(13)/A(12)} \\
+Hub & \textit{XRCC5} & Vaccinia virus (8AG4) & \texttt{H246} & Candidate & S-PRIME & 0.608 & 1.000 & 1.000 & 76 & Helix ($5.7\times 10^{-4}$; 0.092) & \texttt{P(51)/H(12)/A(7)} \\
+Hub & \textit{XRCC5} & Vaccinia virus (8AG4) & \texttt{R260} & Candidate & Toggle & 0.087 & 1.000 & 0.020 & 26 & -- & \texttt{K(45)/R(25)/E(1)} \\
+Hub & \textit{XRCC5} & Vaccinia virus (8AG4) & \texttt{K399} & Candidate & Toggle & 0.330 & 1.000 & 0.019 & 26 & -- & \texttt{K(37)/R(31)/E(1)} \\
+\end{longtable}
+\endgroup
