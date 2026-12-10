@@ -24,7 +24,7 @@ import shutil
 import tarfile
 from datetime import datetime, timezone
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ZENODO_DIR = os.path.join(ROOT, "zenodo")
 PROMPTS_OUT = os.path.join(ZENODO_DIR, "prompts")
 DIST_DIR = os.path.join(ROOT, "dist")
@@ -37,16 +37,22 @@ EXTERNAL_PROMPTS = [
     (os.path.join(ROOT, "manuscript", "BARS_review_v2.md"), "05_BARS_adversarial_review_round2.md", True),
     (os.path.join(ROOT, "manuscript", "BARS_review_v3.md"), "06_BARS_adversarial_review_round3.md", True),
     ("/Users/sergei/Dropbox/PROMPTS/narrative_revision_guide.md", "07_narrative_revision_guide.md", True),
+    ("/Users/sergei/Dropbox/PROMPTS/clear_compelling_paper_writing_prompt.md", "08_clear_compelling_paper_writing_prompt.md", True),
+    ("/Users/sergei/Dropbox/PROMPTS/science_manuscript_and_figures.md", "09_science_manuscript_and_figures.md", True),
+    (os.path.join(ROOT, "manuscript", "BARS_review_v4.md"), "10_BARS_adversarial_review_round4.md", True),
 ]
 
 EXCLUDE_DIRS = {".git", "__pycache__", "dist", ".pytest_cache", "toga2_raw"}
-EXCLUDE_EXTS = {".aux", ".fls", ".fdb_latexmk", ".log", ".out", ".blg", ".synctex.gz", ".pyc", ".zip", ".codonified.fa"}
+EXCLUDE_EXTS = {".aux", ".fls", ".fdb_latexmk", ".log", ".out", ".blg", ".synctex.gz", ".pyc", ".zip", ".codonified.fa", ".bbl"}
 EXCLUDE_NAMES = {
     ".DS_Store",
     "toga2_completed_summaries.jsonl.gz",
     "tier2_toga2_vip_summary.json",
     "fig4_science_proteome_sieve.png",
     "fig4_science_proteome_sieve.pdf",
+    "main_biorxiv_v1.pdf",
+    "main_biorxiv_v1.tex",
+    "tables_generated.tex",
 }
 
 
@@ -186,8 +192,8 @@ def build_package(build_tar=False):
 
     if build_tar:
         os.makedirs(DIST_DIR, exist_ok=True)
-        tar_path = os.path.join(DIST_DIR, "unalignable-arms-race-zenodo-v1.0.tar.gz")
-        prefix = "unalignable-arms-race-zenodo-v1.0"
+        tar_path = os.path.join(DIST_DIR, "unalignable-arms-race-zenodo-v2.0.tar.gz")
+        prefix = "unalignable-arms-race-zenodo-v2.0"
         all_to_pack = files + ["zenodo/MANIFEST.sha256", "zenodo/PACKAGE_SUMMARY.json"]
         with tarfile.open(tar_path, "w:gz") as tf:
             # Place .zenodo.json at archive root as expected by Zenodo
@@ -197,7 +203,7 @@ def build_package(build_tar=False):
         tar_mb = round(os.path.getsize(tar_path) / (1024.0 * 1024.0), 2)
         tar_sha = sha256_file(tar_path)
         print(f"Built Zenodo archive: {tar_path} ({tar_mb} MB, SHA-256: {tar_sha})")
-        summary["tarball_path"] = "dist/unalignable-arms-race-zenodo-v1.0.tar.gz"
+        summary["tarball_path"] = "dist/unalignable-arms-race-zenodo-v2.0.tar.gz"
         summary["tarball_megabytes"] = tar_mb
         summary["tarball_sha256"] = tar_sha
         with open(summary_path, "w", encoding="utf-8") as f:
@@ -206,7 +212,7 @@ def build_package(build_tar=False):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tar", action="store_true", help="Build compressed dist/unalignable-arms-race-zenodo-v1.0.tar.gz")
+    ap.add_argument("--tar", action="store_true", help="Build compressed dist/unalignable-arms-race-zenodo-v2.0.tar.gz")
     args = ap.parse_args()
     build_package(build_tar=args.tar)
 

@@ -18,7 +18,8 @@ from collections import Counter, defaultdict
 import numpy as np
 from scipy.stats import fisher_exact, mannwhitneyu, norm, wilcoxon
 
-sys.path.insert(0, "/Users/sergei/Projects/unalignable-arms-race/scripts")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from run_v2_remediation import bh_adjust
 from run_v3_remediation import cmh_full, grantham_dist
 from synthesize_full_study import (
@@ -34,7 +35,6 @@ from synthesize_full_study import (
     safe_or_with_flag,
 )
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
 GT_PATH = os.path.join(ROOT, "data", "ground_truth", "option_a_ground_truth.json")
 RSA_PATH = os.path.join(ROOT, "data", "ground_truth", "option_a_rsa.json")
 MAN_PATH = os.path.join(ROOT, "data", "ground_truth", "option_a_cohort_manifest.json")

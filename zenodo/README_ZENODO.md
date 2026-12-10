@@ -2,7 +2,7 @@
 
 **Authors:** Sergei L. Kosakovsky Pond, Steven Weaver, Anton Nekrutenko, and Darren P. Martin  
 **Correspondence:** `spond@temple.edu`  
-**Zenodo DOI:** `10.5281/zenodo.24950759` (`https://doi.org/10.5281/zenodo.24950759`)  
+**Zenodo DOI (Version 2.0.0):** `10.5281/zenodo.25030536` (`https://doi.org/10.5281/zenodo.25030536`) | **Concept DOI (All Versions):** `10.5281/zenodo.24950758` (`https://doi.org/10.5281/zenodo.24950758`)  
 **Code License:** MIT | **Data, Structural Annotations, Figures, and Manuscript License:** CC-BY-4.0
 
 ---
@@ -21,7 +21,7 @@ Every single statistic, odds ratio, bootstrap standard error, false-positive rat
 ## 2. Package Directory Structure
 
 ```text
-unalignable-arms-race-zenodo-v1.0/
+unalignable-arms-race-zenodo-v2.0/
 ├── .zenodo.json                         # Zenodo deposit metadata (creators, license, keywords, identifiers)
 ├── CITATION.cff                         # Citation File Format (v1.2.0) metadata
 ├── README.md                            # Repository quick reference
@@ -50,22 +50,32 @@ unalignable-arms-race-zenodo-v1.0/
 │   ├── neutral_indel_sims/              # 25 strictly neutral (omega = 1.0) indel simulations (WALRUS, MAFFT, S-PRIME)
 │   ├── purifying_indel_sims/            # 25 Grantham-weighted purifying-selection (omega <= 0.49) indel simulations
 │   ├── power_indel_sims/                # 25 planted omega > 1 + two-state toggling indel simulations & origin truths
-│   └── option_a_80gene_master_synthesis.json  # Master 80-gene / 74-PDB ledger consumed by table & figure scripts
+│   ├── option_a_80gene_master_synthesis.json  # Master 80-gene / 74-PDB ledger consumed by table & figure scripts
+│   ├── power_adjusted_cohort_glm.json         # Fourfold T4 & effective-taxa Negative Binomial regressions (80 genes)
+│   ├── sprime_biophysical_validation.json     # S-PRIME symmetry, RSA, and 24-receptor partition metrics
+│   ├── remodeled_viral_contacts_53.json       # Unfiltered catalog of all 53 remodeled <= 4.5 A contacts
+│   └── bars_v4_statistical_audit.json         # Firth penalized models, cluster CIs, contact x partner interaction, & ISG15 split
 ├── scripts/
 │   ├── screen_expanded_arms_race_pdb.py # Pre-inference Swiss-Prot x RCSB PDB heavy-atom structural screen
 │   ├── curate_option_a_panel.py         # Mammalian RefSeq ortholog curation, atomic distances, and unbound RSA
 │   ├── run_option_a_batch.py            # End-to-end HyPhy 3 WALRUS + S-PRIME batch runner
 │   ├── synthesize_option_a.py           # Master quantitative synthesis across all 80 genes, 74 PDBs, & 75 sims
+│   ├── power_adjusted_cohort_glm.py     # Neutral T4-adjusted Negative Binomial & Logit cohort models
+│   ├── sprime_biophysical_validation.py # Formal S-PRIME biophysical axis & 3D compartment validation
+│   ├── bars_v4_statistical_audit.py     # Firth logistic models, cluster bootstraps, LOO, & contact interaction
+│   ├── generate_candidate_tables.py     # Generates Table 2, S5 Table, & remodeled_viral_contacts_53.json
 │   ├── generate_science_tables.py       # Generates manuscript/table1_summary.tex & tables_supplement_generated.tex
 │   ├── generate_science_figures.py      # Generates all 6 Type-42 vector PDF and 280-dpi PNG figures
 │   └── build_zenodo_package.py          # Assembles checksummed Zenodo archive & verifies SHA-256 manifest
 ├── figures/                             # 280-dpi white-background PNG renders of Fig 1-4 and S1-S2 Fig
 └── manuscript/
     ├── main.tex / main.pdf              # PLOS Biology main manuscript source and compiled PDF
-    ├── supplement.tex / supplement.pdf  # Supporting Information (S1 Text, S1-S2 Fig, S1-S4 Table) source & PDF
-    ├── table1_summary.tex               # Auto-generated Table 1
+    ├── supplement.tex / supplement.pdf  # Supporting Information (S1 Text, S1-S2 Fig, S1-S5 Table) source & PDF
+    ├── table1_summary.tex               # Auto-generated Table 1 (streamlined 2-panel format)
+    ├── table2_candidates.tex            # Auto-generated Table 2 (18 newly nominated candidates)
     ├── tables_supplement_generated.tex  # Auto-generated S1-S4 Tables
-    ├── references.bib                   # Complete BibTeX bibliography (65 references)
+    ├── table_s5_all_contacts.tex        # Auto-generated S5 Table (all 53 remodeled contacts + raw p & Grantham D)
+    ├── references.bib                   # Complete BibTeX bibliography
     └── figures/                         # Type-42 TrueType vector PDFs embedded in main.pdf & supplement.pdf
 ```
 
@@ -77,8 +87,11 @@ unalignable-arms-race-zenodo-v1.0/
 - **Python** `>= 3.9` with:
   - `numpy` (`>= 1.22`)
   - `scipy` (`>= 1.8`)
+  - `pandas` (`>= 1.5`)
+  - `statsmodels` (`>= 0.13`)
   - `matplotlib` (`>= 3.5`)
-- **TeX Live** (`2022+` recommended) with `latexmk`, `pdflatex`, `bibtex`, `newtx`, `booktabs`, `adjustbox`, and `lineno` (plus optional Ghostscript `gs` to merge `main.pdf` + `supplement.pdf`).
+  - `pypdf` (`>= 3.0`, fallback PDF merger alongside optional Ghostscript `gs`)
+- **TeX Live** (`2020+` recommended) with `pdflatex`, `bibtex`, `newtx`, `booktabs`, `longtable`, `adjustbox`, and `lineno`.
 
 ### Full Raw-Sequence End-to-End Re-Execution (`--from-scratch`)
 - **HyPhy 3** (`v3.0.0`, commit/tag supporting `walrus` / `characterize`, `joint-align`, and `prime`; open-source C++20 engine at <https://github.com/veg/hyphy-3>)

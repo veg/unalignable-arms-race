@@ -26,7 +26,7 @@ import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import fisher_exact, mannwhitneyu, norm, rankdata, wilcoxon, t as student_t
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 GT_PATH = os.path.join(ROOT, "data", "ground_truth", "tier1_25gene_ground_truth.json")
 RAW_DIR = os.path.join(ROOT, "data", "raw_cds")
 WALRUS_DIR = os.path.join(ROOT, "results", "walrus")

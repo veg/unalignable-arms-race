@@ -1,0 +1,1030 @@
+{
+  "total_contacts": 53,
+  "n_genes": 22,
+  "by_mode": {
+    "Rate": 9,
+    "Toggle": 27,
+    "S-PRIME": 17
+  },
+  "by_status": {
+    "Control": 14,
+    "Candidate": 39
+  },
+  "contacts": [
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "APOBEC3H",
+      "pdb_id": "8FVI",
+      "partner": "HIV-1 Vif",
+      "human_pos": 90,
+      "site_label": "W90",
+      "status": "Control",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.02922295735181543,
+      "walrus_q": 0.04383443602772314,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(24)/G(16)/Q(10)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "APOBEC3H",
+      "pdb_id": "8FVI",
+      "partner": "HIV-1 Vif",
+      "human_pos": 117,
+      "site_label": "K117",
+      "status": "Control",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.002652004215907745,
+      "walrus_q": 0.003978006323861618,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(19)/P(19)/K(13)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "CGAS",
+      "pdb_id": "7FTN",
+      "partner": "Foreign dsDNA",
+      "human_pos": 173,
+      "site_label": "K173",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 5.157041777206381e-06,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(45)/K(25)/S(1)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "CGAS",
+      "pdb_id": "7FTN",
+      "partner": "Foreign dsDNA",
+      "human_pos": 217,
+      "site_label": "H217",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.044363319584635304,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(37)/H(28)/Q(6)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "DHX58",
+      "pdb_id": "9LOV",
+      "partner": "Viral dsRNA",
+      "human_pos": 623,
+      "site_label": "M623",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 8.867139457225513e-08,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "M(50)/I(21)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "IFIT1",
+      "pdb_id": "6C6K",
+      "partner": "Cap-0 viral RNA",
+      "human_pos": 428,
+      "site_label": "R428",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 0.7216408083526868,
+      "walrus_q": 0.000658281298896651,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "K(25)/R(20)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "IRF3",
+      "pdb_id": "5JER",
+      "partner": "Rotavirus A NSP1",
+      "human_pos": 267,
+      "site_label": "C267",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 1.927692793063577e-05,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 1.927692793063577e-05
+        },
+        {
+          "property": "Hydro",
+          "adj_p": 0.00010930601708809251
+        }
+      ],
+      "mammalian_states": "S(33)/C(29)/G(4)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "OAS1",
+      "pdb_id": "4IG8",
+      "partner": "Viral dsRNA",
+      "human_pos": 35,
+      "site_label": "D35",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "pI",
+      "sprime_adj_p": 4.349052573045473e-07,
+      "sprime_all": [
+        {
+          "property": "pI",
+          "adj_p": 4.349052573045473e-07
+        }
+      ],
+      "mammalian_states": "D(37)/H(24)/N(7)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "OAS1",
+      "pdb_id": "4IG8",
+      "partner": "Viral dsRNA",
+      "human_pos": 47,
+      "site_label": "R47",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.0033844934272178897,
+      "sprime_prop": "pI",
+      "sprime_adj_p": 2.4726715166079693e-07,
+      "sprime_all": [
+        {
+          "property": "pI",
+          "adj_p": 2.4726715166079693e-07
+        }
+      ],
+      "mammalian_states": "R(38)/Q(28)/H(1)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "OAS1",
+      "pdb_id": "4IG8",
+      "partner": "Viral dsRNA",
+      "human_pos": 199,
+      "site_label": "K199",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.01000004749245206,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "K(49)/R(22)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "OAS1",
+      "pdb_id": "4IG8",
+      "partner": "Viral dsRNA",
+      "human_pos": 200,
+      "site_label": "Q200",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Helix",
+      "sprime_adj_p": 0.004236286017290569,
+      "sprime_all": [
+        {
+          "property": "Helix",
+          "adj_p": 0.004236286017290569
+        }
+      ],
+      "mammalian_states": "Q(50)/D(6)/E(5)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "OAS1",
+      "pdb_id": "4IG8",
+      "partner": "Viral dsRNA",
+      "human_pos": 203,
+      "site_label": "T203",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Helix",
+      "sprime_adj_p": 9.771598218862078e-05,
+      "sprime_all": [
+        {
+          "property": "Helix",
+          "adj_p": 9.771598218862078e-05
+        }
+      ],
+      "mammalian_states": "T(57)/A(10)/P(4)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "OAS1",
+      "pdb_id": "4IG8",
+      "partner": "Viral dsRNA",
+      "human_pos": 247,
+      "site_label": "T247",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 0.0066879116478393225,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 0.0066879116478393225
+        }
+      ],
+      "mammalian_states": "T(56)/A(4)/S(4)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "RIGI",
+      "pdb_id": "9KU4",
+      "partner": "5'-ppp dsRNA",
+      "human_pos": 666,
+      "site_label": "K666",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.09135292184255682,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "K(54)/R(18)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "RIGI",
+      "pdb_id": "9KU4",
+      "partner": "5'-ppp dsRNA",
+      "human_pos": 859,
+      "site_label": "R859",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.057546735448587454,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(37)/K(28)/T(4)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "RIGI",
+      "pdb_id": "9KU4",
+      "partner": "5'-ppp dsRNA",
+      "human_pos": 878,
+      "site_label": "K878",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.06353896838500679,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "K(60)/R(12)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "STAT1",
+      "pdb_id": "7NUF",
+      "partner": "Vaccinia virus",
+      "human_pos": 634,
+      "site_label": "Y634",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 0.12800025634156567,
+      "walrus_q": 0.01920003845123485,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "Y(71)/T(1)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "STAT2",
+      "pdb_id": "8T12",
+      "partner": "Dengue virus 2",
+      "human_pos": 194,
+      "site_label": "K194",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.058254766220976355,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(43)/K(26)/T(2)"
+    },
+    {
+      "arm": "Antiviral_Effector_Sensor",
+      "gene": "TRIM25",
+      "pdb_id": "5NT1",
+      "partner": "Influenza A NS1",
+      "human_pos": 211,
+      "site_label": "S211",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.0593140979499724,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "S(47)/G(20)/D(4)"
+    },
+    {
+      "arm": "Hijacked_Cellular_Hub",
+      "gene": "TP53",
+      "pdb_id": "4XR8",
+      "partner": "HPV-16 E6",
+      "human_pos": 129,
+      "site_label": "A129",
+      "status": "Control",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.08990021674188652,
+      "walrus_q": 0.044950108370943265,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "D(17)/S(13)/A(12)"
+    },
+    {
+      "arm": "Hijacked_Cellular_Hub",
+      "gene": "XRCC5",
+      "pdb_id": "8AG4",
+      "partner": "Vaccinia virus",
+      "human_pos": 246,
+      "site_label": "H246",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Helix",
+      "sprime_adj_p": 0.0005716589579768115,
+      "sprime_all": [
+        {
+          "property": "Helix",
+          "adj_p": 0.0005716589579768115
+        }
+      ],
+      "mammalian_states": "P(51)/H(12)/A(7)"
+    },
+    {
+      "arm": "Hijacked_Cellular_Hub",
+      "gene": "XRCC5",
+      "pdb_id": "8AG4",
+      "partner": "Vaccinia virus",
+      "human_pos": 260,
+      "site_label": "R260",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.020189856376760885,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "K(45)/R(25)/E(1)"
+    },
+    {
+      "arm": "Hijacked_Cellular_Hub",
+      "gene": "XRCC5",
+      "pdb_id": "8AG4",
+      "partner": "Vaccinia virus",
+      "human_pos": 399,
+      "site_label": "K399",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.01893345160778505,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "K(37)/R(31)/E(1)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "ACE2",
+      "pdb_id": "6M0J",
+      "partner": "SARS-CoV-2 RBD",
+      "human_pos": 24,
+      "site_label": "Q24",
+      "status": "Control",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.03533690571172551,
+      "walrus_q": 0.024294122676811285,
+      "sprime_prop": "Hydro",
+      "sprime_adj_p": 0.0011940720442654915,
+      "sprime_all": [
+        {
+          "property": "Hydro",
+          "adj_p": 0.0011940720442654915
+        }
+      ],
+      "mammalian_states": "L(28)/Q(23)/E(10)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "ACE2",
+      "pdb_id": "6M0J",
+      "partner": "SARS-CoV-2 RBD",
+      "human_pos": 38,
+      "site_label": "D38",
+      "status": "Control",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.03351227475918001,
+      "sprime_prop": "Helix",
+      "sprime_adj_p": 0.0010234968373586467,
+      "sprime_all": [
+        {
+          "property": "Helix",
+          "adj_p": 0.0010234968373586467
+        }
+      ],
+      "mammalian_states": "D(47)/E(17)/N(7)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "ACE2",
+      "pdb_id": "6M0J",
+      "partner": "SARS-CoV-2 RBD",
+      "human_pos": 41,
+      "site_label": "Y41",
+      "status": "Control",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.0008417588786191273,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "Y(55)/H(16)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "ACE2",
+      "pdb_id": "6M0J",
+      "partner": "SARS-CoV-2 RBD",
+      "human_pos": 79,
+      "site_label": "L79",
+      "status": "Control",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 0.0006489659688948589,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 0.0006489659688948589
+        }
+      ],
+      "mammalian_states": "L(38)/I(19)/T(3)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "ACE2",
+      "pdb_id": "6M0J",
+      "partner": "SARS-CoV-2 RBD",
+      "human_pos": 83,
+      "site_label": "Y83",
+      "status": "Control",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.06954820270061202,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "Y(53)/F(18)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "ACE2",
+      "pdb_id": "6M0J",
+      "partner": "SARS-CoV-2 RBD",
+      "human_pos": 354,
+      "site_label": "G354",
+      "status": "Control",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "pI",
+      "sprime_adj_p": 4.956999478920232e-09,
+      "sprime_all": [
+        {
+          "property": "pI",
+          "adj_p": 4.956999478920232e-09
+        }
+      ],
+      "mammalian_states": "G(51)/N(8)/H(4)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD4",
+      "pdb_id": "1GC1",
+      "partner": "HIV-1 gp120",
+      "human_pos": 60,
+      "site_label": "K60",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Hydro",
+      "sprime_adj_p": 0.0019402943145390666,
+      "sprime_all": [
+        {
+          "property": "Hydro",
+          "adj_p": 0.0019402943145390666
+        }
+      ],
+      "mammalian_states": "K(54)/R(5)/T(5)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD4",
+      "pdb_id": "1GC1",
+      "partner": "HIV-1 gp120",
+      "human_pos": 67,
+      "site_label": "S67",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 0.1732177775778444,
+      "walrus_q": 0.039947920694884946,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "S(31)/G(10)/N(7)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD4",
+      "pdb_id": "1GC1",
+      "partner": "HIV-1 gp120",
+      "human_pos": 72,
+      "site_label": "G72",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 0.1732177775778444,
+      "walrus_q": 0.09828414981921085,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "G(63)/S(3)/L(2)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD4",
+      "pdb_id": "1GC1",
+      "partner": "HIV-1 gp120",
+      "human_pos": 77,
+      "site_label": "N77",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 0.1755994391379479,
+      "walrus_q": 0.11706629275863195,
+      "sprime_prop": "Vol",
+      "sprime_adj_p": 0.0002783258470375012,
+      "sprime_all": [
+        {
+          "property": "Vol",
+          "adj_p": 0.0002783258470375012
+        }
+      ],
+      "mammalian_states": "K(29)/S(15)/N(7)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD4",
+      "pdb_id": "1GC1",
+      "partner": "HIV-1 gp120",
+      "human_pos": 85,
+      "site_label": "S85",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Helix",
+      "sprime_adj_p": 1.4815699037967744e-05,
+      "sprime_all": [
+        {
+          "property": "Helix",
+          "adj_p": 1.4815699037967744e-05
+        }
+      ],
+      "mammalian_states": "N(34)/S(20)/T(5)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD46",
+      "pdb_id": "8QK3",
+      "partner": "Adenovirus 11",
+      "human_pos": 69,
+      "site_label": "F69",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 0.12686044332888902,
+      "walrus_q": 0.13743214693962974,
+      "sprime_prop": "Hydro",
+      "sprime_adj_p": 0.004165083470017152,
+      "sprime_all": [
+        {
+          "property": "Hydro",
+          "adj_p": 0.004165083470017152
+        }
+      ],
+      "mammalian_states": "Q(15)/F(14)/K(11)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD46",
+      "pdb_id": "8QK3",
+      "partner": "Adenovirus 11",
+      "human_pos": 75,
+      "site_label": "A75",
+      "status": "Candidate",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.06835127782551746,
+      "walrus_q": 0.06990471595791559,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "P(27)/A(12)/L(11)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD46",
+      "pdb_id": "8QK3",
+      "partner": "Adenovirus 11",
+      "human_pos": 76,
+      "site_label": "T76",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Vol",
+      "sprime_adj_p": 0.006264044813836072,
+      "sprime_all": [
+        {
+          "property": "Vol",
+          "adj_p": 0.006264044813836072
+        }
+      ],
+      "mammalian_states": "T(40)/L(10)/M(9)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD55",
+      "pdb_id": "7VY6",
+      "partner": "Coxsackievirus B3",
+      "human_pos": 102,
+      "site_label": "T102",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 0.8565486031535403,
+      "walrus_q": 0.3059824179255671,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 0.0005857391513223804,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 0.0005857391513223804
+        }
+      ],
+      "mammalian_states": "T(39)/P(29)/S(1)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD55",
+      "pdb_id": "7VY6",
+      "partner": "Coxsackievirus B3",
+      "human_pos": 136,
+      "site_label": "E136",
+      "status": "Candidate",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 0.000173730120106917,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 0.000173730120106917
+        }
+      ],
+      "mammalian_states": "D(43)/N(9)/V(7)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD55",
+      "pdb_id": "7VY6",
+      "partner": "Coxsackievirus B3",
+      "human_pos": 138,
+      "site_label": "S138",
+      "status": "Candidate",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.07462301792768579,
+      "walrus_q": 0.09327877240960723,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "S(50)/T(5)/G(5)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CD55",
+      "pdb_id": "7VY6",
+      "partner": "Coxsackievirus B3",
+      "human_pos": 148,
+      "site_label": "N148",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.07317631038574086,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "N(51)/D(14)/S(4)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "CR2",
+      "pdb_id": "8ZNI",
+      "partner": "EBV gp350",
+      "human_pos": 53,
+      "site_label": "G53",
+      "status": "Candidate",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.09892026073121746,
+      "walrus_q": 0.0741901955484131,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "S(15)/N(7)/G(6)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "F11R",
+      "pdb_id": "4ODB",
+      "partner": "Orthoreovirus 1",
+      "human_pos": 56,
+      "site_label": "S56",
+      "status": "Candidate",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.009371267425563552,
+      "walrus_q": 0.004685633712781777,
+      "sprime_prop": "pI",
+      "sprime_adj_p": 5.207702141311156e-06,
+      "sprime_all": [
+        {
+          "property": "pI",
+          "adj_p": 5.207702141311156e-06
+        }
+      ],
+      "mammalian_states": "S(60)/T(4)/N(3)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "F11R",
+      "pdb_id": "4ODB",
+      "partner": "Orthoreovirus 1",
+      "human_pos": 57,
+      "site_label": "S57",
+      "status": "Candidate",
+      "mode": "Rate acceleration",
+      "mode_short": "Rate",
+      "rate_q": 0.0007258926463353992,
+      "walrus_q": 0.00036294632316769964,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "S(62)/N(8)/Y(1)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "KIAA0319L",
+      "pdb_id": "6NZ0",
+      "partner": "AAV2 capsid",
+      "human_pos": 406,
+      "site_label": "R406",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 3.4973329601891403e-10,
+      "sprime_prop": "pI",
+      "sprime_adj_p": 1.4401678332494961e-05,
+      "sprime_all": [
+        {
+          "property": "pI",
+          "adj_p": 1.4401678332494961e-05
+        }
+      ],
+      "mammalian_states": "R(31)/Q(24)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "NPC1",
+      "pdb_id": "5F1B",
+      "partner": "Ebola GP",
+      "human_pos": 421,
+      "site_label": "Q421",
+      "status": "Control",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 1.0,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 0.0009112674999305279,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 0.0009112674999305279
+        }
+      ],
+      "mammalian_states": "Q(30)/E(12)/H(6)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "NPC1",
+      "pdb_id": "5F1B",
+      "partner": "Ebola GP",
+      "human_pos": 504,
+      "site_label": "F504",
+      "status": "Control",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.04633456297032989,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "F(44)/Y(10)/P(1)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "SCARB2",
+      "pdb_id": "6I2K",
+      "partner": "Enterovirus A71",
+      "human_pos": 154,
+      "site_label": "E154",
+      "status": "Control",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 0.21918312272912105,
+      "walrus_q": 0.047209920936966576,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "E(53)/D(4)/M(4)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "SCARB2",
+      "pdb_id": "6I2K",
+      "partner": "Enterovirus A71",
+      "human_pos": 155,
+      "site_label": "I155",
+      "status": "Control",
+      "mode": "S-PRIME shift",
+      "mode_short": "S-PRIME",
+      "rate_q": 1.0,
+      "walrus_q": 0.7292480685743706,
+      "sprime_prop": "Sheet",
+      "sprime_adj_p": 8.709342034338918e-05,
+      "sprime_all": [
+        {
+          "property": "Sheet",
+          "adj_p": 8.709342034338918e-05
+        }
+      ],
+      "mammalian_states": "I(37)/L(31)/F(3)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "SLC10A1",
+      "pdb_id": "8HRX",
+      "partner": "HBV preS1",
+      "human_pos": 29,
+      "site_label": "V29",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.0036603466221778007,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "V(46)/I(25)/T(1)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "SLC10A1",
+      "pdb_id": "8HRX",
+      "partner": "HBV preS1",
+      "human_pos": 84,
+      "site_label": "R84",
+      "status": "Control",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.04863441303255699,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "R(36)/Q(31)/K(4)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "SLC10A1",
+      "pdb_id": "8HRX",
+      "partner": "HBV preS1",
+      "human_pos": 166,
+      "site_label": "V166",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.0006483288844552947,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "V(47)/I(25)"
+    },
+    {
+      "arm": "Viral_Entry_Receptor",
+      "gene": "SLC10A1",
+      "pdb_id": "8HRX",
+      "partner": "HBV preS1",
+      "human_pos": 263,
+      "site_label": "V263",
+      "status": "Candidate",
+      "mode": "WALRUS toggle",
+      "mode_short": "Toggle",
+      "rate_q": 1.0,
+      "walrus_q": 0.08151354515059861,
+      "sprime_prop": null,
+      "sprime_adj_p": null,
+      "sprime_all": [],
+      "mammalian_states": "V(44)/I(25)/L(2)"
+    }
+  ]
+}

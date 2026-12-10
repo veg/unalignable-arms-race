@@ -28,7 +28,8 @@ import numpy as np
 from scipy.linalg import expm
 from scipy.stats import fisher_exact, mannwhitneyu
 
-sys.path.insert(0, "/Users/sergei/Projects/unalignable-arms-race/scripts")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_atomic_ground_truth import (
     CODON_TABLE,
     compute_structure_contacts,
@@ -43,8 +44,7 @@ from run_remediation_analyses import (
 )
 from synthesize_full_study import ARM_ORDER, cmh_test_two_sided, fit_logistic_contact_rsa_gene_fe, map_msa_to_human
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
-HYPHY3 = "/Users/sergei/Development/hyphy-3/build/hyphy3"
+HYPHY3 = os.environ.get("HYPHY3_BIN", "hyphy3")
 GT = json.load(open(os.path.join(ROOT, "data/ground_truth/tier1_25gene_ground_truth.json")))
 BENCH_V1 = json.load(open(os.path.join(ROOT, "results/remediation_benchmarks.json")))
 RSA_ALL = {g: {int(k): v for k, v in mp.items()} for g, mp in BENCH_V1["unbound_rsa_by_gene"].items()}

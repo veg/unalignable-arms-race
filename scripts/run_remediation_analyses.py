@@ -34,13 +34,13 @@ import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import fisher_exact, mannwhitneyu, norm, wilcoxon
 
-sys.path.insert(0, "/Users/sergei/Projects/unalignable-arms-race/scripts")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_atomic_ground_truth import CODON_TABLE, read_fasta_dict, smith_waterman_map, tokenize_mmcif_line, translate_nt
 from synthesize_full_study import ARM_ORDER, map_msa_to_human, ols_covariate_test
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
-HYPHY3 = "/Users/sergei/Development/hyphy-3/build/hyphy3"
-MAFFT_BIN = "/usr/local/bin/mafft"
+HYPHY3 = os.environ.get("HYPHY3_BIN", "hyphy3")
+MAFFT_BIN = os.environ.get("MAFFT_BIN", "mafft")
 
 GT_PATH = os.path.join(ROOT, "data/ground_truth/tier1_25gene_ground_truth.json")
 GT = json.load(open(GT_PATH))

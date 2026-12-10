@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this dataset, replication workflow, or analysis code, please cite the accompanying manuscript and Zenodo archive."
 title: "Evolutionary arms races across unalignable mammalian host-virus interfaces: Data and Replication Package"
 type: dataset
-version: "1.0.0"
-doi: "10.5281/zenodo.24950759"
-url: "https://doi.org/10.5281/zenodo.24950759"
-date-released: "2026-12-07"
+version: "2.0.0"
+doi: "10.5281/zenodo.25030536"
+url: "https://doi.org/10.5281/zenodo.25030536"
+date-released: "2026-12-09"
 license: CC-BY-4.0
 repository-code: "https://github.com/veg/unalignable-arms-race"
 authors:

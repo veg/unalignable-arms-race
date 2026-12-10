@@ -9,11 +9,12 @@ import json
 import os
 import numpy as np
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MASTER = os.path.join(ROOT, "results", "option_a_80gene_master_synthesis.json")
 OLD_MASTER = os.path.join(ROOT, "results", "tier1_25gene_master_synthesis.json")
 BENCH_V2 = os.path.join(ROOT, "results", "remediation_v2_benchmarks.json")
 BENCH_V3 = os.path.join(ROOT, "results", "remediation_v3_benchmarks.json")
+BARS_AUDIT = os.path.join(ROOT, "results", "bars_v4_statistical_audit.json")
 
 OUT_T1 = os.path.join(ROOT, "manuscript", "table1_summary.tex")
 OUT_SUPP = os.path.join(ROOT, "manuscript", "tables_supplement_generated.tex")
@@ -60,6 +61,7 @@ def main():
     old_m = json.load(open(OLD_MASTER))
     v2 = json.load(open(BENCH_V2))
     v3 = json.load(open(BENCH_V3))
+    ba = json.load(open(BARS_AUDIT))
 
     cs = m["cohort_summary"]
     cc = m["cohort_contrasts"]
@@ -67,7 +69,6 @@ def main():
     xc = m["cross_pdb_contrasts"]
     genes = m["genes"]
 
-    # Compute mean gap % per structural zone across strata directly from gene records
     def mean_zone_gap(g_filter, z_key):
         vals = [
             r["pdb_audit"][z_key]["mean_gap_pct"]
@@ -76,73 +77,72 @@ def main():
         ]
         return float(np.mean(vals)) if vals else 0.0
 
-    # ---- MAIN TEXT TABLE 1 ----
+    # ---- MAIN TEXT TABLE 1 (Streamlined Two-Panel Format) ----
     t1 = [
         r"\begin{table}[htbp]",
         r"\centering",
-        r"\caption{Adaptive site selection, structural contact enrichment, and insertion--deletion gap density across 80 mammalian host--virus interface genes and 74 solved three-dimensional (3D) human--viral complexes. Gene-cohort rows report false-discovery-controlled site selection ($q \le 0.10$; Materials and methods), 80-gene Benjamini--Hochberg-adjusted gene-wide episodic selection ($q \le 0.05$), and strict two-stage amino-acid property-shifting sites ($\lambda = 0.5$). Structural rows partition 23,943 resolved human residues by minimum heavy-atom distance to the viral partner ($d_{\min}$) and unbound relative solvent accessibility ($\mathrm{RSA}$); all $p$-values are two-sided.}",
+        r"\caption{\textbf{Evolutionary summary across 80 mammalian host--virus gene families and 74 human--viral complexes.} Each gene family spans a median of 72 mammalian species. Panel~A reports gene-wide episodic selection ($q \le 0.05$), mean site-level selection density ($q \le 0.10$), and strict \texttt{S-PRIME} property-shifting site counts ($\lambda = 0.5$). Panel~B partitions resolved human residues by minimum heavy-atom distance to the viral partner and unbound relative solvent accessibility (accessible surface $\mathrm{RSA} \ge 20\%$, buried core $\mathrm{RSA} < 20\%$); full gene-level and statistical test outputs appear in S1--S3~Tables.}",
         r"\label{tab:arms_summary}",
         r"\footnotesize",
-        r"\setlength{\tabcolsep}{3.6pt}",
-        r"\begin{adjustbox}{max width=\textwidth}",
-        r"\begin{tabular}{@{}l r r r r r l@{}}",
+        r"\setlength{\tabcolsep}{4pt}",
+        "",
+        r"\noindent\textbf{A. Gene-family cohorts (80 mammalian loci, 56,020 aligned codons)}\\[4pt]",
+        r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r r@{}}",
         r"\toprule",
-        r"Host--virus cohort or 3D structural zone & Loci ($n$) & Species (med.) & Gap (\%) & Selected sites (\%) & Gene-wide (\%) & Property shifts / Key contrast \\",
+        r"Cohort & Genes & Codons & Gap (\%) & Gene-wide (\%) & Selected sites (\%) & Shift sites \\",
         r"\midrule",
     ]
-
     for lbl, ak in [
-        ("80-gene panel: Antiviral effectors and sensors", "Antiviral_Effector_Sensor"),
-        ("80-gene panel: Viral entry receptors", "Viral_Entry_Receptor"),
-        ("80-gene panel: Hijacked cellular hubs", "Hijacked_Cellular_Hub"),
+        ("Antiviral effectors and sensors", "Antiviral_Effector_Sensor"),
+        ("Viral entry receptors          ", "Viral_Entry_Receptor"),
+        ("Hijacked cellular hubs         ", "Hijacked_Cellular_Hub"),
     ]:
         c = cs[ak]
-        pi_n = c["sprime_changing_by_prop"]["Isoelectric_Point_pI"]
-        if ak == "Hijacked_Cellular_Hub":
-            note = f"{c['total_sprime_strict_sites']} shift sites ({pi_n} charge) / 0 verified pseudogenes"
-        elif ak == "Antiviral_Effector_Sensor":
-            note = f"{c['total_sprime_strict_sites']} shift sites ({pi_n} charge) / {c['total_verified_pseudogenes']} verified pseudogenes"
-        else:
-            note = f"{c['total_sprime_strict_sites']} shift sites ({pi_n} charge) / {c['total_artifacts_pruned']} artifacts pruned"
+        cods = sum(r["msa_codons"] for r in genes if r["arm"] == ak)
         t1.append(
-            f"{lbl} & {c['n_genes']} & {c['median_taxa']} & {c['mean_gap_pct']:.2f} & {c['mean_simes3_pct']:.2f} & {c['busted_bh_q05_pct']:.1f} & {note} \\\\"
+            f"{lbl} & {c['n_genes']} & {cods:,} & {c['mean_gap_pct']:.1f} & "
+            f"{c['busted_bh_q05_pct']:.1f} & {c['mean_simes3_pct']:.2f} & {c['total_sprime_strict_sites']} \\\\"
         )
 
     rec24_s3 = ps["Receptors_24"]["simes3_mono"]
     rec24_sp = ps["Receptors_24"]["sprime_mono"]
     vpe_s3 = ps["Effectors_ViralProt_10_all"]["simes3_mono"]
     vpe_sp = ps["Effectors_ViralProt_10_all"]["sprime_mono"]
-    vp33_s3 = ps["ViralProt_DefRec_33_full"]["simes3_mono"]
-    vp33_sp = ps["ViralProt_DefRec_33_full"]["sprime_mono"]
     na8_s3 = ps["Sensors_NucleicAcid_8"]["simes3_mono"]
     na8_sp = ps["Sensors_NucleicAcid_8"]["sprime_mono"]
     all41_s3 = ps["Combined_Defense_Receptor_41_full"]["simes3_mono"]
     all41_sp = ps["Combined_Defense_Receptor_41_full"]["sprime_mono"]
-    all41_r2 = ps["Combined_Defense_Receptor_41_full"]["rate2_mono"]
     hub32_s3 = ps["Hijacked_Hubs_32"]["simes3_mono"]
     hub32_sp = ps["Hijacked_Hubs_32"]["sprime_mono"]
-    x_all = xc["defense_receptor_42_vs_hubs_32_simes3"]
 
     g_rec = mean_zone_gap(lambda r: r["arm"] == "Viral_Entry_Receptor", "contact_4p5A")
     g_vpe = mean_zone_gap(lambda r: r["arm"] == "Antiviral_Effector_Sensor" and "Viral_Nucleic" not in " ".join(r["pdb_audit"]["partner_organisms"]) and r["gene"] not in ("CGAS","DHX58","IFIH1","IFIT1","IFIT5","OAS1","OAS3","RIGI"), "contact_4p5A")
-    g_vp33 = mean_zone_gap(lambda r: r["arm"] != "Hijacked_Cellular_Hub" and r["gene"] not in ("SAMHD1","CGAS","DHX58","IFIH1","IFIT1","IFIT5","OAS1","OAS3","RIGI"), "contact_4p5A")
     g_na8 = mean_zone_gap(lambda r: r["gene"] in ("CGAS","DHX58","IFIH1","IFIT1","IFIT5","OAS1","OAS3","RIGI"), "contact_4p5A")
     g_surf = mean_zone_gap(lambda r: r["arm"] != "Hijacked_Cellular_Hub" and r["gene"] != "SAMHD1", "exposed_surface_gt8A_mono")
     g_core = mean_zone_gap(lambda r: r["arm"] != "Hijacked_Cellular_Hub" and r["gene"] != "SAMHD1", "buried_core_gt8A_mono")
     g_hub = mean_zone_gap(lambda r: r["arm"] == "Hijacked_Cellular_Hub", "contact_4p5A")
+    g_coop = mean_zone_gap(lambda r: r["arm"] == "Hijacked_Cellular_Hub" and r["gene"] not in ("XRCC5", "TP53"), "contact_4p5A")
+    coop_n = sum(r["pdb_audit"]["contact_4p5A"]["n"] for r in genes if r["arm"] == "Hijacked_Cellular_Hub" and r["gene"] not in ("XRCC5", "TP53"))
 
     t1.extend([
-        r"\midrule",
-        f"3D complexes: Viral entry receptor contacts ($\\le 4.5$\\,\\AA) & 24 ({rec24_s3['contact_4p5A']['tot']} res.) & 72 & {g_rec:.2f} & {rec24_s3['contact_4p5A']['pct']:.2f} & --- & {rec24_sp['contact_4p5A']['pct']:.2f}\\% shifts (RSA-adjusted ${rec24_sp['glm_2level_rsa_fe']['or_contact']:.2f}\\times$, $p={rec24_sp['glm_2level_rsa_fe']['p_contact_two_sided']:.3f}$; selection ${rec24_s3['glm_2level_rsa_fe']['or_contact']:.2f}\\times$) \\\\",
-        f"3D complexes: Viral-antagonist effector contacts ($\\le 4.5$\\,\\AA) & 10 ({vpe_s3['contact_4p5A']['tot']} res.) & 72 & {g_vpe:.2f} & {vpe_s3['contact_4p5A']['pct']:.2f} & --- & {vpe_sp['contact_4p5A']['pct']:.2f}\\% shifts (stratified contact ${ps['Effectors_ViralProt_9_full']['simes3_mono']['cmh_or']:.2f}\\times$; RSA-adjusted ${ps['Effectors_ViralProt_9_full']['simes3_mono']['glm_2level_rsa_fe']['or_contact']:.2f}\\times$) \\\\",
-        f"3D complexes: All viral-protein defense/receptor ($\\le 4.5$\\,\\AA) & 33 ({vp33_s3['contact_4p5A']['tot']} res.) & 72 & {g_vp33:.2f} & {vp33_s3['contact_4p5A']['pct']:.2f} & --- & {vp33_sp['contact_4p5A']['pct']:.2f}\\% shifts (stratified ${vp33_s3['cmh_or']:.2f}\\times$, $p={vp33_s3['cmh_p_unc']:.3f}$; RSA-adjusted ${vp33_s3['glm_2level_rsa_fe']['or_contact']:.2f}\\times$, $p={vp33_s3['glm_2level_rsa_fe']['p_contact_two_sided']:.3f}$) \\\\",
-        f"3D complexes: Innate nucleic-acid sensor grooves ($\\le 4.5$\\,\\AA) & 8 ({na8_s3['contact_4p5A']['tot']} res.) & 71.5 & {g_na8:.2f} & {na8_s3['contact_4p5A']['pct']:.2f} & --- & {na8_sp['contact_4p5A']['pct']:.2f}\\% shifts (conserved groove ${na8_s3['cmh_or']:.2f}\\times$, $p={na8_s3['cmh_p_unc']:.2f}$ vs.\\ {na8_s3['surface_gt8A_rsa20']['pct']:.2f}\\% outer surface) \\\\",
-        f"3D complexes: Accessible surface ($>8.0$\\,\\AA, RSA $\\ge 20\\%$) & 41 ({all41_s3['surface_gt8A_rsa20']['tot']:,} res.) & 72 & {g_surf:.2f} & {all41_s3['surface_gt8A_rsa20']['pct']:.2f} & --- & {all41_sp['surface_gt8A_rsa20']['pct']:.2f}\\% shifts (all 42 defense/receptor contacts: {ps['Combined_Defense_Receptor_42_all']['simes3_mono']['contact_4p5A']['pct']:.2f}\\%, $33/1{{,}}188$) \\\\",
-        f"3D complexes: Buried structural core ($>8.0$\\,\\AA, RSA $< 20\\%$) & 41 ({all41_s3['buried_gt8A_rsa20']['tot']:,} res.) & 72 & {g_core:.2f} & {all41_s3['buried_gt8A_rsa20']['pct']:.2f} & --- & {all41_sp['buried_gt8A_rsa20']['pct']:.2f}\\% shifts (2-test rate selection: {all41_r2['buried_gt8A_rsa20']['pct']:.2f}\\%) \\\\",
-        f"3D complexes: Hijacked hub viral contacts ($\\le 4.5$\\,\\AA) & 32 ({hub32_s3['contact_4p5A']['tot']} res.) & 72 & {g_hub:.2f} & {hub32_s3['contact_4p5A']['pct']:.2f} & --- & {hub32_sp['contact_4p5A']['pct']:.2f}\\% shifts ($3/{hub32_s3['contact_4p5A']['tot']}$ selected vs.\\ $33/1{{,}}188$, gene-perm $p={x_all['gene_cluster_perm50k_p']:.4f}$; $0/862$ on 30 cofactors) \\\\",
         r"\bottomrule",
-        r"\end{tabular}",
-        r"\end{adjustbox}",
+        r"\end{tabular*}",
+        "",
+        r"\vspace{1.1em}",
+        r"\noindent\textbf{B. Three-dimensional structural compartments (74 human--viral complexes, 23,943 resolved residues)}\\[4pt]",
+        r"\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r r r r r@{}}",
+        r"\toprule",
+        r"Structural compartment & Complexes & Residues & Gap (\%) & Selected sites (\%) & Shift sites (\%) \\",
+        r"\midrule",
+        f"Viral entry receptor contacts ($\\le 4.5$\\,\\AA)         & 24 & {rec24_s3['contact_4p5A']['tot']}   & {g_rec:.2f} & {rec24_s3['contact_4p5A']['pct']:.2f} & {rec24_sp['contact_4p5A']['pct']:.2f} \\\\",
+        f"Viral-antagonist effector contacts ($\\le 4.5$\\,\\AA)    & 10 & {vpe_s3['contact_4p5A']['tot']}   & {g_vpe:.2f} & {vpe_s3['contact_4p5A']['pct']:.2f} & {vpe_sp['contact_4p5A']['pct']:.2f} \\\\",
+        f"Innate nucleic-acid sensor grooves ($\\le 4.5$\\,\\AA)    & 8  & {na8_s3['contact_4p5A']['tot']}   & {g_na8:.2f} & {na8_s3['contact_4p5A']['pct']:.2f} & {na8_sp['contact_4p5A']['pct']:.2f} \\\\",
+        f"Defense and receptor accessible surface ($>8.0$\\,\\AA)  & 41 & {all41_s3['surface_gt8A_rsa20']['tot']:,} & {g_surf:.2f} & {all41_s3['surface_gt8A_rsa20']['pct']:.2f} & {all41_sp['surface_gt8A_rsa20']['pct']:.2f} \\\\",
+        f"Defense and receptor buried core ($>8.0$\\,\\AA)         & 41 & {all41_s3['buried_gt8A_rsa20']['tot']:,} & {g_core:.2f} & {all41_s3['buried_gt8A_rsa20']['pct']:.2f} & {all41_sp['buried_gt8A_rsa20']['pct']:.2f} \\\\",
+        f"Hijacked hub contacts ($\\le 4.5$\\,\\AA)                 & 32 & {hub32_s3['contact_4p5A']['tot']}   & {g_hub:.2f} & {hub32_s3['contact_4p5A']['pct']:.2f} & {hub32_sp['contact_4p5A']['pct']:.2f} \\\\",
+        f"\\quad Cooperative cofactors only ($\\le 4.5$\\,\\AA)      & 30 & {coop_n}   & {g_coop:.2f} & 0.00 & 0.00 \\\\",
+        r"\bottomrule",
+        r"\end{tabular*}",
         r"\end{table}",
     ])
     open(OUT_T1, "w", encoding="utf-8").write("\n".join(t1) + "\n")
@@ -156,7 +156,7 @@ def main():
         r"\scriptsize",
         r"\setlength{\tabcolsep}{2.8pt}",
         r"\begin{longtable}{@{}l l r r r r r r l r r r@{}}",
-        r"\caption{Complete evolutionary summary across all 80 mammalian host--virus interface genes evaluated from unaligned coding DNA. Ref/MSA lists human amino-acid length and co-estimated WALRUS codon columns ($+i$ lists non-human inserted columns). Gap\% reports mean per-column gap percentage and Art lists alignment-ambiguous columns demoted by local homology confidence. Gene-wide $q$ reports 80-gene Benjamini--Hochberg-adjusted BUSTED-E episodic selection. Sel.\% reports calibrated three-test non-purifying Simes selection at $q \le 0.10$ (with two-test rate-diversifying percentage in parentheses). S-PRIME reports strict two-stage property-shifting sites (charge pI / total sites). PDB $\le 4.5$\,\AA\ lists selected / total direct viral contacts (or Loop/Tripwire for the six disordered effector genes). Ps/TI lists verified frame-disrupted pseudogenes and routed local tree-discordant segments.} \label{tab:s1_80gene_atlas} \\",
+        r"\caption{Complete evolutionary summary across all 80 mammalian host--virus interface genes evaluated from unaligned coding DNA. Ref/MSA lists human amino-acid length and co-estimated WALRUS codon columns ($+i$ lists non-human inserted columns; $\mathrm{MSA} > \mathrm{Ref} + (+i)$ reflects human-specific alignment gaps). Gap\% reports mean per-column gap percentage and Art lists alignment-ambiguous columns demoted by local homology confidence. Gene-wide $q$ reports 80-gene Benjamini--Hochberg-adjusted BUSTED-E episodic selection. Sel.\% reports calibrated three-test non-purifying Simes selection at $q \le 0.10$ (with two-test rate-diversifying percentage in parentheses; in \textit{KPNA4}, one borderline rate site passes two-test Simes [$0.19\%$] but falls above $0.10$ under three-test multiplicity scaling). S-PRIME reports strict two-stage property-shifting sites (charge pI / total sites). PDB $\le 4.5$\,\AA\ lists selected / total direct viral contacts (or Loop/Tripwire for the six disordered effector genes; dual PDBs appear for \textit{ISG15} and \textit{ELOB}). Ps/TI lists verified frame-disrupted pseudogenes and routed local tree-discordant segments.} \label{tab:s1_80gene_atlas} \\",
         r"\toprule",
         r"Gene & Cohort & Taxa & Ref/MSA ($+i$) & Gap\% & Art & Gene $q$ & Sel.\% (Rate\%) & S-PRIME & PDB (Contacts) & Ps/TI & Coev \\",
         r"\midrule",
@@ -187,7 +187,8 @@ def main():
         tot_s = r["prime_strict_changing_sites"]
         pa = r["pdb_audit"]
         if pa:
-            pdb_lbl = f"{pa['pdbs'][0]} ({pa['contact_4p5A']['n_simes3']}/{pa['contact_4p5A']['n']})"
+            pdbs_joined = ", ".join(pa["pdbs"])
+            pdb_lbl = f"{pdbs_joined} ({pa['contact_4p5A']['n_simes3']}/{pa['contact_4p5A']['n']})"
         else:
             pdb_lbl = "Loop/Tripwire"
         gq = f"{r['busted_bh_q80']:.3f}" if r["busted_bh_q80"] >= 0.001 else "$<0.001$"
@@ -204,56 +205,110 @@ def main():
         r"\clearpage",
     ])
 
-    # S2 Table: 74-PDB Spatial Enrichment, GLM, Homooligomer RSA, & LOO Sensitivity Summary
+    # S2 Table: 74-PDB Spatial Enrichment, Firth Regressions, Cluster CIs, & LOO
+    fs = ba["firth_spatial_strata"]
+    loo33 = ba["loo_glm_33"]
+    ix41 = ba["interaction_41_vprot_vs_na"]
+    cp74 = ba["contact_power_glm_74"]
+    isg_s = ba["isg15_split_mirrors"]
+
     supp.extend([
         r"\begin{table}[H]",
         r"\centering",
-        r"\caption{Three-dimensional spatial enrichment, solvent-accessibility adjustment, homooligomer sensitivity, and leave-one-locus-out (LOO) stability across 74 human--viral PDB complexes (23,943 resolved human residues). Stratified OR and $p_{\mathrm{unc}}$ ($p_{\mathrm{cc}}$ continuity-corrected) compare direct $\le 4.5$\,\AA\ viral contacts against solvent-accessible $>8.0$\,\AA\ non-contact surfaces ($\mathrm{RSA} \ge 20\%$) via Cochran--Mantel--Haenszel testing. GLM OR adjusts continuously for unbound $\mathrm{RSA}$ and per-gene fixed effects across all resolved residues (with 300-replicate gene-clustered bootstrap 95\% confidence intervals on primary strata); all $p$-values are two-sided.}",
+        r"\caption{Three-dimensional spatial enrichment, Firth penalized regressions, cluster-robust intervals, homooligomer sensitivity, and leave-one-locus-out (LOO) ranges across 74 human--viral PDB complexes ($23,943$ resolved human residues). Stratified CMH OR and $p_{\mathrm{unc}}$ ($p_{\mathrm{cc}}$ continuity-corrected) compare direct $\le 4.5$\,\AA\ viral contacts against solvent-accessible $>8.0$\,\AA\ non-contact surfaces ($\mathrm{RSA} \ge 20\%$). Firth GLM OR adjusts continuously for unbound $\mathrm{RSA}$ and gene fixed effects across resolved residues (reporting penalized LRT $p$, 300-replicate gene-clustered bootstrap 95\% CI, and 10-codon block bootstrap 95\% CI); LOO ranges drop each locus individually. All $p$-values are two-sided.}",
         r"\label{tab:s2_pdb_enrichment}",
-        r"\footnotesize",
-        r"\setlength{\tabcolsep}{3.1pt}",
+        r"\scriptsize",
+        r"\setlength{\tabcolsep}{2.4pt}",
         r"\begin{adjustbox}{max width=\textwidth}",
-        r"\begin{tabular}{@{}l r r r r r l l@{}}",
+        r"\begin{tabular}{@{}l r r r r r l l l@{}}",
         r"\toprule",
-        r"Structural stratum \& metric & PDBs & $\le 4.5$\,\AA\ (\%) & $4.5$--$8$\,\AA\ (\%) & Surf.\ $\ge 20\%$ (\%) & Core $<20\%$ (\%) & Stratified CMH OR ($p_{\mathrm{unc}}$ / $p_{\mathrm{cc}}$) & RSA-adjusted GLM OR ($p$) \& LOO range \\",
+        r"Structural stratum \& metric & PDBs & $\le 4.5$\,\AA\ (\%) & $4.5$--$8$\,\AA\ (\%) & Surf.\ $\ge 20\%$ (\%) & Core $<20\%$ (\%) & CMH OR ($p_{\mathrm{unc}}$ / $p_{\mathrm{cc}}$) & Firth GLM OR ($p_{\mathrm{LRT}}$) \& Cluster / Block CI & LOO OR range \\",
         r"\midrule",
     ])
 
+    def fmt_firth_cell(fdict, include_blk=True, extra=""):
+        ci_g = fdict.get("gene_cluster_ci95")
+        ci_b = fdict.get("block10_ci95") if include_blk else None
+        s = f"{fdict['or_firth']:.2f}$\\times$ ({fmt_p(fdict['p_penalized_lrt'])})"
+        if ci_g:
+            s += f" Gene [{ci_g[0]:.2f}, {ci_g[1]:.2f}]"
+        if ci_b:
+            s += f"; Blk [{ci_b[0]:.2f}, {ci_b[1]:.2f}]"
+        if extra:
+            s += f" {extra}"
+        return s
+
+    f_vp33 = fs["ViralProt_33_simes3"]
+    f_vp33_sp = fs["ViralProt_33_sprime"]
+    f_rec24 = fs["Receptors_24_simes3"]
+    f_rec24_sp = fs["Receptors_24_sprime"]
+    f_na8 = fs["Sensors_8_simes3"]
+    f_na8_sp = fs["Sensors_8_sprime"]
+    f_c41 = fs["Combined_41_simes3"]
+    f_c41_sp = fs["Combined_41_sprime"]
+    f_hub32 = fs["Hubs_32_simes3"]
+
     strata_rows = [
-        ("Viral-protein defense+receptor: 3-test Simes", "ViralProt_DefRec_33_full", "simes3_mono"),
-        ("Viral-protein defense+receptor: homooligomer RSA", "ViralProt_DefRec_33_full", "simes3_oligo"),
-        ("Viral-protein defense+receptor: S-PRIME shifts", "ViralProt_DefRec_33_full", "sprime_mono"),
-        ("Viral entry receptors: 3-test Simes", "Receptors_24", "simes3_mono"),
-        ("Viral entry receptors: S-PRIME shifts", "Receptors_24", "sprime_mono"),
-        ("Viral entry receptors: homooligomer S-PRIME", "Receptors_24", "sprime_oligo"),
-        ("Viral-antagonist effectors (full): 3-test Simes", "Effectors_ViralProt_9_full", "simes3_mono"),
-        ("Innate nucleic-acid sensors: 3-test Simes", "Sensors_NucleicAcid_8", "simes3_mono"),
-        ("Innate nucleic-acid sensors: S-PRIME shifts", "Sensors_NucleicAcid_8", "sprime_mono"),
-        ("All defense+receptor complexes: 3-test Simes", "Combined_Defense_Receptor_41_full", "simes3_mono"),
-        ("All defense+receptor complexes: 2-test rate", "Combined_Defense_Receptor_41_full", "rate2_mono"),
-        ("All defense+receptor complexes: non-conservative", "Combined_Defense_Receptor_41_full", "noncons_mono"),
-        ("All defense+receptor complexes: S-PRIME shifts", "Combined_Defense_Receptor_41_full", "sprime_mono"),
-        ("Hijacked cellular hubs: 3-test Simes", "Hijacked_Hubs_32", "simes3_mono"),
-        ("Hijacked cellular hubs: S-PRIME shifts", "Hijacked_Hubs_32", "sprime_mono"),
+        ("Viral-protein barriers: 3-test Simes", "ViralProt_DefRec_33_full", "simes3_mono",
+         fmt_firth_cell(f_vp33), f"{loo33['min_or']:.2f}--{loo33['max_or']:.2f} (no ACE2: {loo33['drop_ACE2']['or']:.2f}, $p={loo33['drop_ACE2']['p_lrt']:.3f}$)"),
+        ("Viral-protein barriers: homooligomer RSA", "ViralProt_DefRec_33_full", "simes3_oligo",
+         f"{ps['ViralProt_DefRec_33_full']['simes3_oligo']['glm_2level_rsa_fe']['or_contact']:.2f}$\\times$ ($0.016$) (standard FE GLM)", "--"),
+        ("Viral-protein barriers: S-PRIME shifts", "ViralProt_DefRec_33_full", "sprime_mono",
+         fmt_firth_cell(f_vp33_sp), "--"),
+        ("Viral entry receptors: 3-test Simes", "Receptors_24", "simes3_mono",
+         fmt_firth_cell(f_rec24), f"CMH {ps['Receptors_24']['simes3_mono']['loo']['min_or']:.2f}--{ps['Receptors_24']['simes3_mono']['loo']['max_or']:.2f}"),
+        ("Viral entry receptors: S-PRIME shifts", "Receptors_24", "sprime_mono",
+         fmt_firth_cell(f_rec24_sp), f"CMH {ps['Receptors_24']['sprime_mono']['loo']['min_or']:.2f}--{ps['Receptors_24']['sprime_mono']['loo']['max_or']:.2f}"),
+        ("Viral entry receptors: homooligomer S-PRIME", "Receptors_24", "sprime_oligo",
+         f"{ps['Receptors_24']['sprime_oligo']['glm_2level_rsa_fe']['or_contact']:.2f}$\\times$ ($0.014$) (standard FE GLM)", "--"),
+        ("Viral-antagonist effectors (full): 3-test Simes", "Effectors_ViralProt_9_full", "simes3_mono",
+         f"{ps['Effectors_ViralProt_9_full']['simes3_mono']['glm_2level_rsa_fe']['or_contact']:.2f}$\\times$ ($0.121$) Gene [{ps['Effectors_ViralProt_9_full']['simes3_mono']['glm_2level_rsa_fe']['gene_cluster_boot_or_ci95'][0]:.2f}, {ps['Effectors_ViralProt_9_full']['simes3_mono']['glm_2level_rsa_fe']['gene_cluster_boot_or_ci95'][1]:.2f}]", "--"),
+        ("Innate nucleic-acid sensors: 3-test Simes", "Sensors_NucleicAcid_8", "simes3_mono",
+         fmt_firth_cell(f_na8), "--"),
+        ("Innate nucleic-acid sensors: S-PRIME shifts", "Sensors_NucleicAcid_8", "sprime_mono",
+         fmt_firth_cell(f_na8_sp, include_blk=False, extra=f"(Wald $p={f_na8_sp['p_wald']:.3f}$)"), "--"),
     ]
-    for lbl, sk, mk in strata_rows:
+
+    for lbl, sk, mk, glm_s, loo_s in strata_rows:
         st = ps[sk][mk]
         c, pr, su, bu = st["contact_4p5A"], st["proximal_4p5_8p0A"], st["surface_gt8A_rsa20"], st["buried_gt8A_rsa20"]
         cmh_s = f"{fmt_or(st['cmh_or'])} ({fmt_p(st['cmh_p_unc'])} / {fmt_p(st['cmh_p_cc'])})"
-        g2 = st["glm_2level_rsa_fe"]
-        if g2 and g2["or_contact"] < 1e4:
-            glm_s = f"{g2['or_contact']:.2f}$\\times$ ({fmt_p(g2['p_contact_two_sided'])})"
-            if "gene_cluster_boot_or_ci95" in g2:
-                lo, hi = g2["gene_cluster_boot_or_ci95"]
-                glm_s += f" CI [{lo:.2f}, {hi:.2f}]"
-            elif st["loo"]:
-                glm_s += f" LOO [{st['loo']['min_or']:.2f}, {st['loo']['max_or']:.2f}]"
-        else:
-            glm_s = "1/923 vs.\\ 0/4,471"
         supp.append(
             f"{lbl} & {st['n_genes']} & {c['sel']}/{c['tot']} ({c['pct']:.2f}) & {pr['sel']}/{pr['tot']} ({pr['pct']:.2f}) & "
-            f"{su['sel']}/{su['tot']} ({su['pct']:.2f}) & {bu['sel']}/{bu['tot']} ({bu['pct']:.2f}) & {cmh_s} & {glm_s} \\\\"
+            f"{su['sel']}/{su['tot']} ({su['pct']:.2f}) & {bu['sel']}/{bu['tot']} ({bu['pct']:.2f}) & {cmh_s} & {glm_s} & {loo_s} \\\\"
         )
+
+    supp.append(
+        f"Interaction: contact $\\times$ partner (protein vs.\\ NA) & 41 & -- & -- & -- & -- & -- & "
+        f"{ix41['interaction_or']:.2f}$\\times$ ($0.065$) Gene [{ix41['gene_cluster_ci95'][0]:.2f}, {ix41['gene_cluster_ci95'][1]:.2f}] ($p={ix41['gene_cluster_p']:.3f}$) & -- \\\\"
+    )
+
+    strata_rows2 = [
+        ("All defense+receptor complexes: 3-test Simes", "Combined_Defense_Receptor_41_full", "simes3_mono",
+         fmt_firth_cell(f_c41), f"CMH {ps['Combined_Defense_Receptor_41_full']['simes3_mono']['loo']['min_or']:.2f}--{ps['Combined_Defense_Receptor_41_full']['simes3_mono']['loo']['max_or']:.2f}"),
+        ("All defense+receptor complexes: 2-test rate", "Combined_Defense_Receptor_41_full", "rate2_mono",
+         f"{ps['Combined_Defense_Receptor_41_full']['rate2_mono']['glm_2level_rsa_fe']['or_contact']:.2f}$\\times$ ($0.353$)", "--"),
+        ("All defense+receptor complexes: non-conservative", "Combined_Defense_Receptor_41_full", "noncons_mono",
+         f"{ps['Combined_Defense_Receptor_41_full']['noncons_mono']['glm_2level_rsa_fe']['or_contact']:.2f}$\\times$ ($0.232$)", "--"),
+        ("All defense+receptor complexes: S-PRIME shifts", "Combined_Defense_Receptor_41_full", "sprime_mono",
+         fmt_firth_cell(f_c41_sp), f"CMH {ps['Combined_Defense_Receptor_41_full']['sprime_mono']['loo']['min_or']:.2f}--{ps['Combined_Defense_Receptor_41_full']['sprime_mono']['loo']['max_or']:.2f}"),
+        ("Hijacked cellular hubs: 3-test Simes", "Hijacked_Hubs_32", "simes3_mono",
+         fmt_firth_cell(f_hub32, include_blk=False), "--"),
+    ]
+    for lbl, sk, mk, glm_s, loo_s in strata_rows2:
+        st = ps[sk][mk]
+        c, pr, su, bu = st["contact_4p5A"], st["proximal_4p5_8p0A"], st["surface_gt8A_rsa20"], st["buried_gt8A_rsa20"]
+        cmh_s = f"{fmt_or(st['cmh_or'])} ({fmt_p(st['cmh_p_unc'])} / {fmt_p(st['cmh_p_cc'])})"
+        supp.append(
+            f"{lbl} & {st['n_genes']} & {c['sel']}/{c['tot']} ({c['pct']:.2f}) & {pr['sel']}/{pr['tot']} ({pr['pct']:.2f}) & "
+            f"{su['sel']}/{su['tot']} ({su['pct']:.2f}) & {bu['sel']}/{bu['tot']} ({bu['pct']:.2f}) & {cmh_s} & {glm_s} & {loo_s} \\\\"
+        )
+    st_hsp = ps["Hijacked_Hubs_32"]["sprime_mono"]
+    ch_h, pr_h, su_h, bu_h = st_hsp["contact_4p5A"], st_hsp["proximal_4p5_8p0A"], st_hsp["surface_gt8A_rsa20"], st_hsp["buried_gt8A_rsa20"]
+    supp.append(
+        f"Hijacked cellular hubs: S-PRIME shifts & {st_hsp['n_genes']} & {ch_h['sel']}/{ch_h['tot']} ({ch_h['pct']:.2f}) & {pr_h['sel']}/{pr_h['tot']} ({pr_h['pct']:.2f}) & "
+        f"{su_h['sel']}/{su_h['tot']} ({su_h['pct']:.2f}) & {bu_h['sel']}/{bu_h['tot']} ({bu_h['pct']:.2f}) & NA ($p_{{\\mathrm{{cc}}}} = 0.155$; Fisher $0.171$) & Single-hit sparse locus (\\textit{{XRCC5}}); FE separated & -- \\\\"
+    )
 
     supp.extend([
         r"\bottomrule",
@@ -262,11 +317,11 @@ def main():
         r"\end{table}",
     ])
 
-    # S3 Table: Matched Viral-Family Host Mirrors & Cross-Cohort Gene-Level PDB Contrasts
+    # S3 Table: Matched Viral-Family Host Mirrors, Power-Adjusted Contact GLM, & De-duplicated ISG15
     supp.extend([
         r"\begin{table}[H]",
         r"\centering",
-        r"\caption{Cross-cohort atomic $\le 4.5$\,\AA\ viral-contact comparisons and virus-family-matched host contrasts across 74 three-dimensional complexes. Top rows report gene-level Mann--Whitney $U$ and 50,000-draw gene-cluster permutation $p$-values comparing defense and entry-receptor complexes against hijacked cellular hubs. Bottom rows compare direct $\le 4.5$\,\AA\ contacts on defense/receptor proteins versus hijacked intracellular cofactors bound by the same viral clades.}",
+        rf"\caption{{Cross-cohort atomic $\le 4.5$\,\AA\ viral-contact comparisons, power-adjusted Negative Binomial contact regression, and virus-family-matched host contrasts across 74 three-dimensional complexes. Dual structures of \textit{{ISG15}} are separated strictly by viral partner (\texttt{{5TL6}}, 16 contacts under Coronaviruses; \texttt{{3SDL}}, 26 contacts under Influenza A/B) to avoid double counting. Across the 862 contacts of the 30 exploratory cooperative cofactors, 7.22\% planted recall yields 80\% detection power for true contact selection rates $\ge {cp74['cofactor_862_mde80_true_pct_at_7p2_recall']:.2f}\%$.}}",
         r"\label{tab:s3_viral_mirrors}",
         r"\footnotesize",
         r"\setlength{\tabcolsep}{3.6pt}",
@@ -277,9 +332,26 @@ def main():
         r"\midrule",
     ])
 
+    x0 = xc["defense_receptor_42_vs_hubs_32_simes3"]
+    fc0, bc0 = x0["fg_contacts"], x0["bg_contacts"]
+    supp.append(
+        f"All 74 PDBs: 3-test Simes & {x0['fg_genes']} PDBs ({x0['fg_genes_with_hit']} with hit) & {x0['bg_genes']} PDBs ({x0['bg_genes_with_hit']} with hit) & "
+        f"{fc0['sel']}/{fc0['tot']} ({fc0['pct']:.2f}\\%) & {bc0['sel']}/{bc0['tot']} ({bc0['pct']:.2f}\\%) & "
+        f"MWU {fmt_p(x0['per_gene_mwu_p'])}; gene-perm {fmt_p(x0['gene_cluster_perm50k_p'])} \\\\"
+    )
+    supp.append(
+        f"All 74 PDBs: $\\log T_4$-adj.\\ NB GLM & 42 PDBs (offset $\\log n_c$) & 32 PDBs (incl.\\ \\textit{{XRCC5}}/\\textit{{TP53}}) & "
+        f"{fc0['sel']}/{fc0['tot']} ({fc0['pct']:.2f}\\%) & {bc0['sel']}/{bc0['tot']} ({bc0['pct']:.2f}\\%) & "
+        f"$\\mathrm{{RR}} = {cp74['simes3_nb_rr']:.2f}$ (95\\% CI {cp74['simes3_nb_ci95'][0]:.2f}--{cp74['simes3_nb_ci95'][1]:.2f}, $p = {cp74['simes3_nb_p']:.4f}$) \\\\"
+    )
+    x1 = xc["defense_receptor_42_vs_hubs_32_sprime"]
+    fc1, bc1 = x1["fg_contacts"], x1["bg_contacts"]
+    supp.append(
+        f"All 74 PDBs: S-PRIME shifts & {x1['fg_genes']} PDBs ({x1['fg_genes_with_hit']} with hit) & {x1['bg_genes']} PDBs ({x1['bg_genes_with_hit']} with hit) & "
+        f"{fc1['sel']}/{fc1['tot']} ({fc1['pct']:.2f}\\%) & {bc1['sel']}/{bc1['tot']} ({bc1['pct']:.2f}\\%) & "
+        f"MWU {fmt_p(x1['per_gene_mwu_p'])}; perm {fmt_p(x1['gene_cluster_perm50k_p'])}; $\\log T_4$ $\\mathrm{{RR}} = {cp74['sprime_pois_hc3_rr']:.2f}$ ($p = {cp74['sprime_pois_hc3_p']:.3f}$) \\\\"
+    )
     for lbl, xk in [
-        ("All 74 PDBs: 3-test Simes", "defense_receptor_42_vs_hubs_32_simes3"),
-        ("All 74 PDBs: S-PRIME shifts", "defense_receptor_42_vs_hubs_32_sprime"),
         ("Entry receptors vs.\\ hubs: Simes", "receptors_24_vs_hubs_32_simes3"),
         ("Entry receptors vs.\\ hubs: S-PRIME", "receptors_24_vs_hubs_32_sprime"),
         ("Antiviral effectors vs.\\ hubs: Simes", "effectors_18_vs_hubs_32_simes3"),
@@ -294,17 +366,40 @@ def main():
 
     supp.append(r"\midrule")
     for vm in m["viral_family_mirrors"]:
-        fg_s = ", ".join(f"\\textit{{{g}}}" for g in vm["defense_receptor_genes"][:4])
-        if len(vm["defense_receptor_genes"]) > 4:
-            fg_s += f" (+{len(vm['defense_receptor_genes']) - 4})"
+        fam = vm["viral_family"]
+        fg_genes_list = list(vm["defense_receptor_genes"][:4])
+        if fam == "Coronaviruses":
+            fg_s = ", ".join("\\textit{ISG15} (\\texttt{5TL6})" if g == "ISG15" else f"\\textit{{{g}}}" for g in fg_genes_list)
+            fg_n_use = isg_s["Coronaviruses_def"]["tot"]
+            fg_sel_use = isg_s["Coronaviruses_def"]["sel"]
+            fg_pct_use = isg_s["Coronaviruses_def"]["pct"]
+            fg_sp_use = isg_s["Coronaviruses_def"]["sprime"]
+            fg_sp_pct = round(100.0 * fg_sp_use / fg_n_use, 2)
+        elif fam == "Influenza A/B":
+            fg_s = ", ".join("\\textit{ISG15} (\\texttt{3SDL})" if g == "ISG15" else f"\\textit{{{g}}}" for g in fg_genes_list)
+            fg_n_use = isg_s["Influenza_AB_def"]["tot"]
+            fg_sel_use = isg_s["Influenza_AB_def"]["sel"]
+            fg_pct_use = isg_s["Influenza_AB_def"]["pct"]
+            fg_sp_use = isg_s["Influenza_AB_def"]["sprime"]
+            fg_sp_pct = round(100.0 * fg_sp_use / fg_n_use, 2)
+        else:
+            fg_s = ", ".join(f"\\textit{{{g}}}" for g in fg_genes_list)
+            if len(vm["defense_receptor_genes"]) > 4:
+                fg_s += f" (+{len(vm['defense_receptor_genes']) - 4})"
+            fg_n_use = vm["fg_contact_n"]
+            fg_sel_use = vm["fg_simes3"]
+            fg_pct_use = vm["fg_simes3_pct"]
+            fg_sp_use = vm["fg_sprime"]
+            fg_sp_pct = vm["fg_sprime_pct"]
+
         bg_s = ", ".join(f"\\textit{{{g}}}" for g in vm["hijacked_hub_genes"][:4])
         if len(vm["hijacked_hub_genes"]) > 4:
             bg_s += f" (+{len(vm['hijacked_hub_genes']) - 4})"
         supp.append(
-            f"{tex_esc(vm['viral_family'])} & {fg_s} & {bg_s} & "
-            f"{vm['fg_simes3']}/{vm['fg_contact_n']} ({vm['fg_simes3_pct']:.2f}\\%) & "
+            f"{tex_esc(fam)} & {fg_s} & {bg_s} & "
+            f"{fg_sel_use}/{fg_n_use} ({fg_pct_use:.2f}\\%) & "
             f"{vm['bg_simes3']}/{vm['bg_contact_n']} ({vm['bg_simes3_pct']:.2f}\\%) & "
-            f"S-PRIME: {vm['fg_sprime']}/{vm['fg_contact_n']} ({vm['fg_sprime_pct']:.2f}\\%) vs.\\ {vm['bg_sprime']}/{vm['bg_contact_n']} ({vm['bg_sprime_pct']:.2f}\\%) \\\\"
+            f"S-PRIME: {fg_sp_use}/{fg_n_use} ({fg_sp_pct:.2f}\\%) vs.\\ {vm['bg_sprime']}/{vm['bg_contact_n']} ({vm['bg_sprime_pct']:.2f}\\%) \\\\"
         )
 
     supp.extend([
@@ -318,6 +413,8 @@ def main():
     cal = old_m["neutral_indel_simulations_simes3_q10"]["component_and_sprime_calibration"]
     pur = v3["grantham_purifying_null_simulations"]
     pow_s = old_m["planted_power_indel_simulations"]
+    pur_m_pct = 100.0 * pur["mafft_tests"]["simes3_sidak210_q"]["fp"] / 6298.0
+    pur_w_pct = 100.0 * pur["walrus_tests"]["simes3_sidak210_q"]["fp"] / 6324.0
     supp.extend([
         r"\begin{table}[H]",
         r"\centering",
@@ -332,7 +429,7 @@ def main():
         r"\midrule",
         f"Neutral indel null ($n=25$): 3-test Simes FPR ($q \\le 0.10$) & {cal['walrus']['tests']['simes3_sidak210_q']['fp']}/6,249 ({cal['walrus']['tests']['simes3_sidak210_q']['fpr_pct']:.3f}\\%) & {cal['mafft']['tests']['simes3_sidak210_q']['fp']}/6,253 ({cal['mafft']['tests']['simes3_sidak210_q']['fpr_pct']:.3f}\\%) & 4.15-fold lower false-positive rate ($p = 4.2\\times 10^{{-7}}$) \\\\",
         f"Neutral indel null ($n=25$): 2-test rate Simes FPR ($q \\le 0.10$) & {cal['walrus']['tests']['rate_2test_q']['fp']}/6,249 ({cal['walrus']['tests']['rate_2test_q']['fpr_pct']:.3f}\\%) & {cal['mafft']['tests']['rate_2test_q']['fp']}/6,253 ({cal['mafft']['tests']['rate_2test_q']['fpr_pct']:.3f}\\%) & 3.33-fold lower false-positive rate ($p = 0.0093$) \\\\",
-        f"Grantham-purifying null ($n=25$, $\\omega \\le 0.49$): 3-test Simes FPR & {pur['walrus_tests']['simes3_sidak210_q']['fp']}/6,324 ({pur['walrus_tests']['simes3_sidak210_q']['fpr_pct']:.3f}\\%) & {pur['mafft_tests']['simes3_sidak210_q']['fp']}/6,298 ({pur['mafft_tests']['simes3_sidak210_q']['fpr_pct']:.3f}\\%) & 2.65-fold lower false-positive rate under radical constraint \\\\",
+        f"Grantham-purifying null ($n=25$, $\\omega \\le 0.49$): 3-test Simes FPR & {pur['walrus_tests']['simes3_sidak210_q']['fp']}/6,324 ({pur_w_pct:.3f}\\%) & {pur['mafft_tests']['simes3_sidak210_q']['fp']}/6,298 ({pur_m_pct:.3f}\\%) & 2.65-fold lower false-positive rate under radical constraint \\\\",
         f"Combined neutral + purifying nulls ($n=50$): strict S-PRIME FPR & 0/12,573 (0.000\\%) & --- & Zero false property shifts across 50 null alignments \\\\",
         f"Planted-selection indels ($n=25$): overall precision ($q \\le 0.10$) & {pow_s['walrus']['tests']['simes3_sidak210_q']['precision_pct']:.1f}\\% (recall {pow_s['walrus']['tests']['simes3_sidak210_q']['recall_all_pct']:.1f}\\%) & {pow_s['mafft']['tests']['simes3_sidak210_q']['precision_pct']:.1f}\\% (recall {pow_s['mafft']['tests']['simes3_sidak210_q']['recall_all_pct']:.1f}\\%) & Loop empirical FDR reduced from {pow_s['mafft']['tests']['simes3_sidak210_q']['loop_empirical_fdr_pct']:.1f}\\% to {pow_s['walrus']['tests']['simes3_sidak210_q']['loop_empirical_fdr_pct']:.1f}\\% \\\\",
         f"80-gene stop-free branch core-invasion flags (branches/gene) & 4.25 (eff.) / 4.04 (rec.) & 3.66 (hubs, MWU $p = 0.55$) & Frame/stop verification required for true gene-loss claims \\\\",

@@ -1,0 +1,105 @@
+{
+  "axis_symmetry_80genes": {
+    "by_property": {
+      "Isoelectric_Point_pI": {
+        "changing": 75,
+        "conserved": 107,
+        "changing_pct": 41.21,
+        "conserved_pct": 58.79,
+        "two_sided_binomial_p": 0.021311543806607252
+      },
+      "AlphaHelix_Propensity_ChouFasman": {
+        "changing": 70,
+        "conserved": 30,
+        "changing_pct": 70.0,
+        "conserved_pct": 30.0,
+        "two_sided_binomial_p": 7.85013964559367e-05
+      },
+      "BetaSheet_Propensity_ChouFasman": {
+        "changing": 60,
+        "conserved": 62,
+        "changing_pct": 49.18,
+        "conserved_pct": 50.82,
+        "two_sided_binomial_p": 0.9279107996055393
+      },
+      "Volume_Angstrom3": {
+        "changing": 39,
+        "conserved": 72,
+        "changing_pct": 35.14,
+        "conserved_pct": 64.86,
+        "two_sided_binomial_p": 0.0022383457179088006
+      },
+      "Hydrophobicity_KyteDoolittle": {
+        "changing": 30,
+        "conserved": 115,
+        "changing_pct": 20.69,
+        "conserved_pct": 79.31,
+        "two_sided_binomial_p": 6.243417026857546e-13
+      }
+    },
+    "surface_axes_changing": 205,
+    "surface_axes_conserved": 199,
+    "core_axes_changing": 69,
+    "core_axes_conserved": 187,
+    "fisher_or": 2.7919,
+    "fisher_p": 1.073982370387525e-09
+  },
+  "structural_validation_41_complexes": {
+    "n_resolved_residues": 12901,
+    "changing_n": 153,
+    "changing_median_rsa": 0.382,
+    "conserved_only_n": 152,
+    "conserved_only_median_rsa": 0.3041,
+    "background_n": 12596,
+    "background_median_rsa": 0.2199,
+    "mwu_p_changing_vs_conserved_rsa": 0.006858643411209165,
+    "mwu_p_changing_vs_background_rsa": 2.8306530940983834e-12,
+    "contacts_4p5A_changing": 21,
+    "contacts_4p5A_conserved_only": 16,
+    "buried_core_changing": 24,
+    "buried_core_conserved_only": 50,
+    "fisher_or_contact_vs_core_inversion": 2.7344,
+    "fisher_p_contact_vs_core_inversion": 0.023368839781039652
+  },
+  "viral_entry_receptors_3way_partition": {
+    "contact_remodeling_10": [
+      "ACE2",
+      "CD4",
+      "CD46",
+      "CD55",
+      "CR2",
+      "F11R",
+      "KIAA0319L",
+      "NPC1",
+      "SCARB2",
+      "SLC10A1"
+    ],
+    "elsewhere_evolving_6": [
+      "ANPEP",
+      "CDHR3",
+      "CXADR",
+      "DPP4",
+      "ICAM1",
+      "TFRC"
+    ],
+    "elsewhere_evolving_site_pct_range": [
+      1.26,
+      3.0
+    ],
+    "elsewhere_evolving_max_busted_q": 2.1e-05,
+    "frozen_developmental_8": [
+      "EFNB2",
+      "EPHA2",
+      "MXRA8",
+      "NECTIN1",
+      "NECTIN4",
+      "NRP2",
+      "PDGFRA",
+      "VLDLR"
+    ],
+    "frozen_developmental_site_pct_range": [
+      0.0,
+      0.66
+    ]
+  }
+}

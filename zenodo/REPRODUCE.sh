@@ -35,10 +35,15 @@ else
   echo "[1-2/5] Using pre-computed WALRUS, S-PRIME, MAFFT, and 75 indel simulation outputs in results/ (--from-results)."
 fi
 
-echo "[3/5] Running master quantitative synthesis across all 80 host-virus genes, 74 PDB complexes, and 75 simulations..."
+echo "[3/5] Running master quantitative synthesis, power-adjusted GLMs, S-PRIME validation, and BARS v4 Firth/interaction audits..."
 "${PYTHON_BIN}" scripts/synthesize_option_a.py
+"${PYTHON_BIN}" scripts/power_adjusted_cohort_glm.py
+"${PYTHON_BIN}" scripts/sprime_biophysical_validation.py
+"${PYTHON_BIN}" scripts/generate_candidate_tables.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 "${PYTHON_BIN}" scripts/bars_v4_statistical_audit.py
 
-echo "[4/5] Regenerating LaTeX tables (Table 1, S1-S4 Tables) and all 6 Type-42 vector PDF / 280-dpi PNG figures..."
+echo "[4/5] Regenerating LaTeX tables (Table 1-2, S1-S5 Tables) and all 6 Type-42 vector PDF / 280-dpi PNG figures..."
+"${PYTHON_BIN}" scripts/generate_candidate_tables.py
 "${PYTHON_BIN}" scripts/generate_science_tables.py
 "${PYTHON_BIN}" scripts/generate_science_figures.py
 
@@ -49,24 +54,33 @@ if [[ -f "zenodo/prompts/03_lint_manuscript_style.py" ]]; then
   "${PYTHON_BIN}" zenodo/prompts/03_lint_manuscript_style.py manuscript/supplement.tex
 fi
 
-if command -v latexmk >/dev/null 2>&1; then
+if command -v pdflatex >/dev/null 2>&1; then
   echo "[5/5] Compiling manuscript/main.pdf and manuscript/supplement.pdf..."
   (
     cd manuscript
-    latexmk -pdf -interaction=nonstopmode main.tex
-    latexmk -pdf -interaction=nonstopmode supplement.tex
+    pdflatex -interaction=nonstopmode main.tex > /dev/null
+    bibtex main > /dev/null
+    pdflatex -interaction=nonstopmode main.tex > /dev/null
+    pdflatex -interaction=nonstopmode main.tex > /dev/null
+    pdflatex -interaction=nonstopmode supplement.tex > /dev/null
+    bibtex supplement > /dev/null
+    pdflatex -interaction=nonstopmode supplement.tex > /dev/null
+    pdflatex -interaction=nonstopmode supplement.tex > /dev/null
     if command -v gs >/dev/null 2>&1; then
       gs -dBATCH -dNOPAUSE -q -sDEVICE=pdfwrite -sOutputFile=science_combined.pdf main.pdf supplement.pdf
+    elif "${PYTHON_BIN}" -c "import pypdf" >/dev/null 2>&1; then
+      "${PYTHON_BIN}" -c 'import pypdf; w=pypdf.PdfWriter(); [w.append(p) for p in ("main.pdf","supplement.pdf")]; w.write("science_combined.pdf")'
     fi
   )
 else
-  echo "[5/5] Skipping LaTeX PDF compilation (latexmk not found on PATH)."
+  echo "[5/5] Skipping LaTeX PDF compilation (pdflatex not found on PATH)."
 fi
 
 echo "======================================================================"
 echo "Reproduction complete."
 echo "  Master 80-Gene JSON: results/option_a_80gene_master_synthesis.json"
-echo "  Tables             : manuscript/table1_summary.tex, manuscript/tables_supplement_generated.tex"
+echo "  Audit & GLM JSONs  : results/power_adjusted_cohort_glm.json, results/bars_v4_statistical_audit.json"
+echo "  Tables             : manuscript/table1_summary.tex, manuscript/table2_candidates.tex, manuscript/tables_supplement_generated.tex, manuscript/table_s5_all_contacts.tex"
 echo "  Figures            : manuscript/figures/*.pdf, figures/*.png"
-echo "  Compiled PDFs      : manuscript/main.pdf, manuscript/supplement.pdf"
+echo "  Compiled PDFs      : manuscript/main.pdf, manuscript/supplement.pdf, manuscript/science_combined.pdf"
 echo "======================================================================"

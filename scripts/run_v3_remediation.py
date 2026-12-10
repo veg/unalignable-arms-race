@@ -37,7 +37,8 @@ from collections import Counter, defaultdict
 import numpy as np
 from scipy.stats import fisher_exact, mannwhitneyu, norm, rankdata, t as student_t
 
-sys.path.insert(0, "/Users/sergei/Projects/unalignable-arms-race/scripts")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_atomic_ground_truth import CODON_TABLE, read_fasta_dict
 from run_remediation_analyses import (
     MAX_ASA,
@@ -59,8 +60,7 @@ from synthesize_full_study import (
     map_msa_to_human,
 )
 
-ROOT = "/Users/sergei/Projects/unalignable-arms-race"
-HYPHY3 = "/Users/sergei/Development/hyphy-3/build/hyphy3"
+HYPHY3 = os.environ.get("HYPHY3_BIN", "hyphy3")
 GT = json.load(open(os.path.join(ROOT, "data/ground_truth/tier1_25gene_ground_truth.json")))
 BENCH_V1 = json.load(open(os.path.join(ROOT, "results/remediation_benchmarks.json")))
 BENCH_V2 = json.load(open(os.path.join(ROOT, "results/remediation_v2_benchmarks.json")))
